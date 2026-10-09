@@ -1,18 +1,18 @@
 # Cahier de charges : [Titre du récit]
 
-**Équipe** : [Prénom Nom], [Prénom Nom]
-**Thème** : [une cause / un mini-documentaire / une vitrine / un explicatif]
-**Storyboard Figma** : [lien]
+**Équipe** : Marie-Lili Laprise, Emmanuel Ricard  
+**Thème** : Conte sur Mandalorian  
+**Storyboard Figma** : https://www.figma.com/design/SkeCOxVthmtzL6fiLvzQtx/Storyboard?node-id=2-280&t=8bxQquX5EAbtbXBs-1  
 
 ## 1. Le concept
 
-[En 3 à 5 phrases : de quoi parle votre récit, quelle émotion ou quelle idée le visiteur doit retenir, et à qui il s'adresse.]
+Notre récit raconte l’histoire de Din Djarin, un chasseur de primes surnommé le Mandalorien, qui rencontre Grogu, un petit être mystérieux qu’il décide de protéger. Ensemble, ils vivent de nombreuses aventures dans la galaxie, affrontent des dangers et développent un lien très fort. À travers ce conte, le visiteur doit retenir l’importance de l’amitié, du courage, de la confiance et de la famille, même lorsqu’elle n’est pas liée par le sang. Ce récit s’adresse principalement aux enfants et aux amateurs de contes fantastiques et de science-fiction.
 
-**En une phrase** : [votre récit résumé en une seule phrase]
+**En une phrase** : Les aventures et péripéties de Din Djarin et Grogu
 
 ## 2. Le storyboard
 
-[Le lien Figma, et 2 ou 3 phrases sur le déroulement général : comment le récit commence, où est le point culminant, comment il se termine.]
+L’histoire commence lorsque le Mandalorien rencontre Grogu, un petit être magique qu’il décide de protéger et d’accompagner dans une grande aventure. Après avoir affronté de nombreux dangers et vaincu leurs ennemis, ils retrouvent enfin la paix. Dès lors, ils vécurent heureux ensemble jusqu’à la fin des temps, unis par une amitié plus forte que tout.
 
 ## 3. Les chapitres
 
