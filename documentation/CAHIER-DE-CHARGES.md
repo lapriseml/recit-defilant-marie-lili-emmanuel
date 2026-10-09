@@ -20,8 +20,8 @@ L’histoire commence lorsque le Mandalorien rencontre Grogu, un petit être mag
 
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
-| 1 | [Ex. La forêt s'éveille] | Rencontre de Din Djarin et Grogu | [Ex. Parallaxe des arbres au défilement] | [CSS au défilement] | [Ex. Image en calques, 3 plans] | [Prénom] |
-| 2 | | Se font attaquer/Grogu sauve Din Djarin | | | | |
+| 1 | Une rencontre fatidique | Rencontre de Din Djarin et Grogu | [Ex. Parallaxe des arbres au défilement] | [CSS au défilement] | [Ex. Image en calques, 3 plans] | [Prénom] |
+| 2 |  | Se font attaquer/Grogu sauve Din Djarin | | | | |
 | 3 | | Grogu se fait kinapper | | | | |
 | 4 | | Din Djarin fait appel à ses amis pour l'aider | | | | |
 | 5 | | Din Djarin et ses amis vainquent les méchants | | | | |
