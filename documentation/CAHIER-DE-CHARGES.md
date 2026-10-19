@@ -6,7 +6,7 @@
 
 ## 1. Le concept
 
-Notre récit raconte l’histoire de Din Djarin, un chasseur de primes surnommé le Mandalorien, qui rencontre Grogu, un petit être mystérieux qu’il décide de protéger. Ensemble, ils vivent de nombreuses aventures dans la galaxie, affrontent des dangers et développent un lien très fort. À travers ce conte, le visiteur doit retenir l’importance de l’amitié, du courage, de la confiance et de la famille, même lorsqu’elle n’est pas liée par le sang. Ce récit s’adresse principalement aux enfants et aux amateurs de contes fantastiques et de science-fiction.
+Notre récit raconte l’histoire de Din Djarin, un chasseur de primes surnommé Mando, qui rencontre Grogu, un petit être mystérieux qu’il décide de protéger. Ensemble, ils vivent de nombreuses aventures dans la galaxie, affrontent des dangers et développent un lien très fort. À travers ce conte, le visiteur doit retenir l’importance de l’amitié, du courage, de la confiance et de la famille, même lorsqu’elle n’est pas liée par le sang. Ce récit s’adresse principalement aux enfants et aux amateurs de contes fantastiques et de science-fiction.
 
 **En une phrase** : Les aventures et péripéties de Din Djarin et Grogu
 
@@ -20,14 +20,12 @@ L’histoire commence lorsque le Mandalorien rencontre Grogu, un petit être mag
 
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
-| 1 | Une rencontre fatidique | Rencontre de Din Djarin et Grogu | [Ex. Parallaxe des arbres au défilement] | [CSS au défilement] | [Ex. Image en calques, 3 plans] | [Prénom] |
-| 2 |  | Se font attaquer/Grogu sauve Din Djarin | | | | |
-| 3 | | Grogu se fait kinapper | | | | |
-| 4 | | Din Djarin fait appel à ses amis pour l'aider | | | | |
-| 5 | | Din Djarin et ses amis vainquent les méchants | | | | |
-| 6 | | Din Djarin sauve Grogu et trouvent la paix | | | | |
-| 7 | | | | | | |
-| 8 | | | | | | |
+| 1 | Une rencontre | Rencontre de Din Djarin et Grogu | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3 plans | Marie-Lili Emmanuel |
+| 2 | Une embûche | Se font attaquer/Grogu sauve Din Djarin | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 3-4 plans | Marie-Lili Emmanuel |
+| 3 | L'enlèvement | Grogu se fait kinapper | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3-4 plans | Marie-Lili Emmanuel |
+| 4 | SOS | Din Djarin fait appel à ses amis pour l'aider | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 5 plans | Marie-Lili Emmanuel |
+| 5 | Réunion | Din Djarin et ses amis vainquent les méchants | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3 plans | Marie-Lili Emmanuel |
+| 6 | Fin | Din Djarin sauve Grogu et trouvent la paix | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 3 plans | Marie-Lili Emmanuel |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
 
@@ -35,14 +33,14 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Chapitres [numéros] | [Prénom] | Contenu, intégration, animations |
-| Média animable 1 : [format] | [Prénom] | Préparation et intégration |
-| Média animable 2 : [format] | [Prénom] | Préparation et intégration |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | [Prénom] | |
-| *Fetch* externe et dataviz | [Prénom] | |
-| Chargement des chapitres (JSON) | [Prénom] | |
-| Structure commune (HTML, CSS de base, mise en page) | [Ensemble ou Prénom] | |
+| Chapitres [1-3] | [Emmanue] | Contenu, intégration, animations |
+| Chapitres [4-6] | [Marie-Lili] | Contenu, intégration, animations |
+| Média animable 1 : [Webp] | [Emmanuel] | Préparation et intégration |
+| Média animable 2 : [Webp] | [Marie-Lili] | Préparation et intégration |
+| Composant Vue : [navigateur de chapitres ou barre de progression] | [Prénom] | | Pas vu en classe.
+| *Fetch* externe et dataviz | [Emmanuel] | |
+| Chargement des chapitres (JSON) | [Marie-Lili] | |
+| Structure commune (HTML, CSS de base, mise en page) | [Ensemble] | |
 
 ## 5. Le modèle de données
 
