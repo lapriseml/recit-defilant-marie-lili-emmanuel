@@ -21,10 +21,10 @@ L’histoire commence lorsque le Mandalorien rencontre Grogu, un petit être mag
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
 | 1 | Une rencontre | Rencontre de Din Djarin et Grogu | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3 plans | Marie-Lili Emmanuel |
-| 2 | Une embûche | Se font attaquer/Grogu sauve Din Djarin | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 3-4 plans | Marie-Lili Emmanuel |
+| 2 | Un monstre | Se font attaquer/Grogu sauve Din Djarin | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 3-4 plans | Marie-Lili Emmanuel |
 | 3 | L'enlèvement | Grogu se fait kinapper | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3-4 plans | Marie-Lili Emmanuel |
 | 4 | SOS | Din Djarin fait appel à ses amis pour l'aider | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 5 plans | Marie-Lili Emmanuel |
-| 5 | Réunion | Din Djarin et ses amis vainquent les méchants | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3 plans | Marie-Lili Emmanuel |
+| 5 | La réunion | Din Djarin et ses amis vainquent les méchants | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3 plans | Marie-Lili Emmanuel |
 | 6 | Fin | Din Djarin sauve Grogu et trouvent la paix | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 3 plans | Marie-Lili Emmanuel |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
@@ -49,8 +49,8 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 ```json
 {
   "id": 1,
-  "titre": "La forêt s'éveille",
-  "texte": "...",
+  "titre": "Une rencontre",
+  "texte": "Il était une fois, dans une galaxie lointaine, un courageux chasseur de primes nommé Din Djarin, qui reçut la mission de capturer un mystérieux petit être appelé Grogu. Mais lorsqu’il rencontra cette adorable petite créature aux grandes oreilles, son cœur se remplit de tendresse et il décida de la protéger plutôt que de la livrer.",
   "medias": [
     { "type": "image", "src": "assets/images/foret-fond.webp", "alt": "..." }
   ]
