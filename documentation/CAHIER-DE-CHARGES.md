@@ -33,7 +33,7 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres [1-3] | [Emmanue] | Contenu, intégration, animations |
+| Chapitres [1-3] | [Emmanuel] | Contenu, intégration, animations |
 | Chapitres [4-6] | [Marie-Lili] | Contenu, intégration, animations |
 | Média animable 1 : [Webp] | [Emmanuel] | Préparation et intégration |
 | Média animable 2 : [Webp] | [Marie-Lili] | Préparation et intégration |
