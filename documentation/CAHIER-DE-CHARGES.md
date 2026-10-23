@@ -33,14 +33,14 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres [1-3] | [Emmanuel] | Contenu, intégration, animations |
-| Chapitres [4-6] | [Marie-Lili] | Contenu, intégration, animations |
-| Média animable 1 : [Webp] | [Emmanuel] | Préparation et intégration |
-| Média animable 2 : [Webp] | [Marie-Lili] | Préparation et intégration |
+| Chapitres 1-3 | Emmanuel | Contenu, intégration, animations |
+| Chapitres 4-6 | Marie-Lili | Contenu, intégration, animations |
+| Média animable 1 : Webp | Emmanuel | Préparation et intégration |
+| Média animable 2 : Webp | Marie-Lili | Préparation et intégration |
 | Composant Vue : [navigateur de chapitres ou barre de progression] | [Prénom] | | Pas vu en classe.
-| *Fetch* externe et dataviz | [Emmanuel] | |
-| Chargement des chapitres (JSON) | [Marie-Lili] | |
-| Structure commune (HTML, CSS de base, mise en page) | [Ensemble] | |
+| *Fetch* externe et dataviz | Emmanuel | |
+| Chargement des chapitres (JSON) | Marie-Lili | |
+| Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
 
 ## 5. Le modèle de données
 
@@ -63,40 +63,40 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
-- **Chapitre** : [numéro]
-- **Genre de données souhaitées** : [ex. la température heure par heure dans une ville]
-- **Ce qu'elles racontent dans le récit** : [1 ou 2 phrases]
-- **Pistes d'API, si vous en avez trouvé** : [facultatif]
+- **Chapitre** : 1
+- **Genre de données souhaitées** : la température heure par heure de Laval
+- **Ce qu'elles racontent dans le récit** : Le background changera selon la météo (pluie, soleil, neige)
+- **Pistes d'API, si vous en avez trouvé** : N/A
 
 ## 7. L'inventaire des médias
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
-| | | | | |
+| Tous | Tous | IA (deepai.org) | PNG | Ensemble |
 
 Médias animables choisis :
 
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
-- [Prénom] : [image en calques / spritesheet / SVG préparé pour GSAP], pour le chapitre [numéro]
+- Marie-Lili : image en calques, pour le chapitre 1-2-3
+- Emmanuel : image en calques, pour le chapitre 4-5-6
 
 ## 8. Les choix technologiques
 
 [Pour chaque outil, 1 ou 2 phrases : pourquoi lui, pour ce projet.]
 
-- **GSAP + ScrollTrigger** : [...]
-- **Vue.js (CDN)** : [...]
-- **Hébergement** : [...]
-- **Autres** (Anime.js, Chart.js, etc., s'il y a lieu) : [...]
+- **GSAP + ScrollTrigger** : Nous voulons le ScrollTrigger pour le projet, car cela rajoutera de l'immersion au projet, tout en étant facile à comprendre pour les plus jeunes.
+- **Vue.js (CDN)** : Nous n'avons pas vu cela en classe, nous ne pouvons donc pas décider de son utilisation pour le projet.
+- **Hébergement** : Github Pages, car c'est le plus simple à utiliser et le seul que nous avons déjà perfectionné.
+- **Autres** (Anime.js, Chart.js, etc., s'il y a lieu) : N/A
 
 ## 9. Le calendrier de l'équipe (jusqu'au prototype du 13 nov.)
 
 | Semaine | [Prénom] | [Prénom] |
 |---|---|---|
-| 23 oct. | | |
-| 28 oct. | | |
-| 4 nov. | | |
-| 11 nov. | | |
+| 23 oct. | Marie-Lili | Emmanuel |
+| 28 oct. | Marie-Lili | Emmanuel |
+| 4 nov. | Marie-Lili | Emmanuel |
+| 11 nov. | Marie-Lili | Emmanuel |
 
 ## 10. Les risques et le plan B
 
-[2 ou 3 risques, et ce que vous couperez ou simplifierez si le temps manque. Ex. « Si la spritesheet prend trop de temps, on réduit à 8 images. »]
+Si l'animation des scènes de combat prend trop de temps, nous allons simplifier l'animation, avec un effet d'apparition et de disparition. Si nos décors sont compliqués à générer dans notre esthétique, nous allons procéder à la réutilisation des mêmes décors.
