@@ -40,3 +40,5 @@ async function init() {
 }
 
 init();
+
+gsap.registerPlugin(ScrollTrigger);
