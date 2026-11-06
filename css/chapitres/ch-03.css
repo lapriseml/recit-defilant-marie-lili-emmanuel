@@ -1,1 +1,7 @@
 /* Chapitre 3 : Marie-Lili */
+
+#enlevement {
+    background-image: url('/assets/images/ch-03/desert.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
