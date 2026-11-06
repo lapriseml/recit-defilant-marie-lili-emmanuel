@@ -13,13 +13,36 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
-  const title = section.querySelector("h2");
- 
-  gsap.to(title, {
-    y: 300,
-    duration: 2,
-    repeat: -1,
-    yoyo: true,
-    ease: "elastic.out"
-  });
+
+  gsap.set("#rencontre h2", { autoAlpha: 0, x: "-50vw" });
+  gsap.set("#rencontre p:first-of-type", { autoAlpha: 0, y: "0vw", x: "40vw" });
+  gsap.set("#rencontre p:last-of-type", { autoAlpha: 0, y: "-20vw", x:  "140vw" });
+
+  gsap.set(".din1", { autoAlpha: 0, scale: 0.5, x: "10vw", y: "-30vw" });
+  gsap.set(".din2", { autoAlpha: 0, y: "-100vw", x: "20vw" });
+  gsap.set(".din3", { autoAlpha: 0, y: "0vw", x: "90vw" });
+  gsap.set(".grogu", { y: "-2vw", x: "90vw" });
+
+
+  gsap.timeline({
+    scrollTrigger: {
+      trigger: "#rencontre",
+      start: "top top",
+      end: "+1500%",
+      pin: true,
+      scrub: 1,
+    },
+  })
+    .to("#rencontre h2", { autoAlpha: 1, y: "10vw", duration: 30 })
+    .to("#rencontre h2", { autoAlpha: 0, duration: 30 })
+    .to("#rencontre p:first-of-type", { autoAlpha: 1, y: "10vw", duration: 30 }, "+=0.5" )
+    .to(".din1", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".din1", { y: "-100vw", duration: 30 })
+    .to(".din2", { autoAlpha: 1, y: "0vw", duration: 30 })
+    .to("#rencontre", { x: () => -document.querySelector("#rencontre").offsetWidth/2, duration: 30 })
+    .to(".din2", { x: "110vw", duration: 30, }, "<" )
+    .to("#rencontre p:last-of-type", { autoAlpha: 1, y: "-10vw", duration: 30 }, "+=0.5" )
+    .to(".din2", { autoAlpha: 0, duration: 5 }, "<" )
+    .to(".din3", { autoAlpha: 1, duration: 5 }, "<" )
+    .to({}, { duration: 30 });
 }
