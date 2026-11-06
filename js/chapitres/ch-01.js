@@ -21,7 +21,7 @@ export function animate(section, chapter) {
   gsap.set(".din1", { autoAlpha: 0, scale: 0.5, x: "10vw", y: "-30vw" });
   gsap.set(".din2", { autoAlpha: 0, y: "-100vw", x: "20vw" });
   gsap.set(".din3", { autoAlpha: 0, y: "0vw", x: "90vw" });
-  gsap.set(".grogu", { y: "-2vw", x: "90vw" });
+  gsap.set(".grogu1", { y: "-2vw", x: "90vw" });
 
 
   gsap.timeline({
@@ -44,5 +44,5 @@ export function animate(section, chapter) {
     .to("#rencontre p:last-of-type", { autoAlpha: 1, y: "-10vw", duration: 30 }, "+=0.5" )
     .to(".din2", { autoAlpha: 0, duration: 5 }, "<" )
     .to(".din3", { autoAlpha: 1, duration: 5 }, "<" )
-    .to({}, { duration: 30 });
+    .to({}, { duration: 50 });
 }
