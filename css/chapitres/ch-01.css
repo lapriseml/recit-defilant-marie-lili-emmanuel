@@ -1,1 +1,7 @@
 /* Chapitre 1 : Marie-Lili */
+
+#rencontre {
+    background-image: url('/assets/images/ch-01/sable.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
