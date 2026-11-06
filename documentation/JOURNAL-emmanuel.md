@@ -5,3 +5,15 @@ Inspiration du site internet étudiant de Lilo. Le défilement de souris fera bo
 Certaines sections ont du mouvement sans défilement de souris, avec des déplacements d'image qui se déplace automatiquement.
 
 FigJam: *https://www.figma.com/board/RtwaDd8IguQ8HcUDjn0ONg/Sans-titre?node-id=0-1&t=8bxQquX5EAbtbXBs-1*
+
+
+Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
+J'ai avancé la collecte de médias pour les chapitres, et avancé du code. la plupart des iamges sont faites, surtout pour les personnages principaux, il ne manque que quelques images de fonds, les ennemies et le coéquipier
+Quelle a été ma principale difficulté et comment je l'ai surmontée?
+J'ai eu de la difficulté à faire une animation, mais je l'ai surmonté en fouillant dans les notes de cours de Jean-François, ancien web 3.
+Qu'est-ce que j'ai appris que je ne savais pas avant?
+comment pull et merge des branches, avec difficulté.
+Quelle est ma prochaine étape concrète?
+concrétiser l'application de l'histoire dans un chapitre en code.
+Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
+J'ai préparé le prompt, la façon dont je voulais que les personnages agissent et ressemble, et ça m'a apprit à mieux formuler mes phrases pour mes prompts.
