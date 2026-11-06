@@ -33,3 +33,9 @@ const section1 = document.querySelector("#rencontre");
 if (section1) {
   ch01.animate(section1);
 }
+
+const section2 = document.querySelector("#enlevement");
+ 
+if (section2) {
+  ch02.animate(section2);
+}
