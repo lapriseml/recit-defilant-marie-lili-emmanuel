@@ -4,7 +4,7 @@
 // Retourne le HTML du média de ce chapitre.
 export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-  return `<div class="foret"></div>`;
+  return ``;
 }
  
 // Appelée par main.js, une fois tout le HTML dans la page.
