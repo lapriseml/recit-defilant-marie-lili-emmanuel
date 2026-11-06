@@ -7,10 +7,6 @@ import * as ch06 from "./chapitres/ch-06.js";
 
 const chapterModules = [ch01, ch02, ch03, ch04, ch05, ch06];
 
-if (section) {
-  ch01.animate(section);
-}
-
 async function init() {
   // 1. Charger les chapitres (voir « Du JSON aux chapitres »)
   const chapters = await loadChapters();
