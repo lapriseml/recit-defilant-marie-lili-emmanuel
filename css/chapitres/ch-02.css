@@ -5,3 +5,11 @@
     background-repeat: no-repeat;
     background-size: cover;
 }
+
+#monstre p:first-of-type {
+    width: 50vw;
+}
+
+#monstre p:last-of-type {
+    width: 50vw;
+}
