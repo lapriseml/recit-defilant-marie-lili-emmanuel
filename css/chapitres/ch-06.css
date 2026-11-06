@@ -1,1 +1,7 @@
 /* Chapitre 6 : Emmanuel */
+
+#fin {
+    background-image: url('/assets/images/ch-06/foret.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}

@@ -1,1 +1,7 @@
 /* Chapitre 2 : Emmanuel */
+
+#monstre {
+    background-image: url('/assets/images/ch-02/grotte.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
