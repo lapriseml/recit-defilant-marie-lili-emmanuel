@@ -1,6 +1,7 @@
 /* Chapitre 1 : Marie-Lili */
 #rencontre {
     width: 200vw;
+    position: relative;
     background-image: url('/assets/images/ch-01/sable.jpg');
     background-repeat: no-repeat;
     background-size: cover;
@@ -12,4 +13,34 @@
 
 #rencontre p:last-of-type {
     width: 50vw;
+}
+
+.din1 {
+    position: absolute;
+    width: 20vw;
+    top: 50vh;
+    left: 10vh;
+}
+
+.din2 {
+    position: absolute;
+    width: 20vw;
+    max-width: 250px;
+    top: -100vh;
+    left: 30vh;
+}
+
+.din3 {
+    position: absolute;
+    width: 24vw;
+    max-width: 270px;
+    top: 50vh;
+    right: 60vw;
+}
+
+.grogu1 {
+    position: absolute;
+    width: 10vw;
+    bottom: 10vh;
+    right: 40vw;
 }
