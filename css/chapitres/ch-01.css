@@ -7,19 +7,34 @@
     background-size: cover;
 }
 
-#rencontre p:first-of-type {
+#rencontre h2 {
     width: 50vw;
+    position: absolute;
+    top: 30vh;
+    left: 75vw;
+}
+
+#rencontre p:first-of-type {
+    width: 75vw;
+    position: absolute;
+    top: 5vh;
+    right: 110vw;
+    text-align: center;
 }
 
 #rencontre p:last-of-type {
-    width: 50vw;
+    width: 75vw;
+    position: absolute;
+    top: 5vh;
+    right: 10vw;
+    text-align: center;
 }
 
 .din1 {
     position: absolute;
     width: 20vw;
     top: 50vh;
-    left: 10vh;
+    left: 10vw;
 }
 
 .din2 {
@@ -27,20 +42,21 @@
     width: 20vw;
     max-width: 250px;
     top: -100vh;
-    left: 30vh;
+    left: 30vw;
 }
 
 .din3 {
     position: absolute;
     width: 24vw;
     max-width: 270px;
-    top: 50vh;
-    right: 60vw;
+    top: 49vh;
+    left: 30vw;
 }
 
 .grogu1 {
     position: absolute;
     width: 10vw;
-    bottom: 10vh;
-    right: 40vw;
+    max-width: 150px;
+    bottom: 20vh;
+    right: 35vw;
 }

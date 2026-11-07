@@ -1,7 +1,80 @@
 /* Chapitre 3 : Marie-Lili */
-
 #enlevement {
+    width: 100vw;
+    position: relative;
     background-image: url('/assets/images/ch-03/desert.jpg');
     background-repeat: no-repeat;
     background-size: cover;
+}
+
+#enlevement h2 {
+    width: 50vw;
+    position: absolute;
+    top: 30vh;
+    left: 25vw;
+}
+
+#enlevement p:first-of-type {
+    width: 75vw;
+    position: absolute;
+    top: 5vh;
+    right: 12.5vw;
+    text-align: center;
+}
+
+#enlevement p:last-of-type {
+    width: 75vw;
+    position: absolute;
+    top: 5vh;
+    right: 12.5vw;
+    text-align: center;
+}
+
+.din6 {
+    position: absolute;
+    width: 20vw;
+    max-width: 250px;
+    bottom: 10vh;
+    left: 10vw;
+}
+
+.din7 {
+    position: absolute;
+    width: 15vw;
+    max-width: 190px;
+    bottom: 10vh;
+    left: 13vw;
+}
+
+.grogu4 {
+    position: absolute;
+    width: 10vw;
+    max-width: 150px;
+    bottom: 12vh;
+    left: 25vw;
+}
+
+.grogu5 {
+    position: absolute;
+    width: 10vw;
+    max-width: 150px;
+    bottom: 12vh;
+    left: 25vw;
+    z-index: 1;
+}
+
+.stormtroopers1 {
+    position: absolute;
+    width: 40vw;
+    max-width: 700px;
+    bottom: 10vh;
+    right: 25vw;
+}
+
+.stormtroopers2 {
+    position: absolute;
+    width: 40vw;
+    max-width: 700px;
+    bottom: 10vh;
+    right: 25vw;
 }
