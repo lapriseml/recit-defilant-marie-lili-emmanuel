@@ -45,3 +45,9 @@ const section3 = document.querySelector("#enlevement");
 if (section3) {
   ch03.animate(section3);
 }
+
+const section5 = document.querySelector("#reunion");
+
+if (section5) {
+  ch05.animate(section5);
+}

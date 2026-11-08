@@ -30,3 +30,11 @@ p {
     padding: 30px;
     font-size: clamp(16px, 2.5vw, 30px);
 }
+
+/*#monstre, #sos, #fin {
+    display: none;
+}*/
+
+/*#rencontre, #enlevement, #reunion {
+    display: none;
+}*/

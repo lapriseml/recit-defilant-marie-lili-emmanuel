@@ -1,7 +1,72 @@
 /* Chapitre 5 : Marie-Lili */
 
 #reunion {
+    width: 100vw;
+    position: relative;
     background-image: url('/assets/images/ch-05/desert.jpg');
     background-repeat: no-repeat;
     background-size: cover;
+}
+
+#reunion h2 {
+    width: 50vw;
+    position: absolute;
+    top: 30vh;
+    left: 25vw;
+}
+
+#reunion p:first-of-type {
+    width: 75vw;
+    position: absolute;
+    top: 5vh;
+    right: 12.5vw;
+    text-align: center;
+}
+
+#reunion p:last-of-type {
+    width: 75vw;
+    position: absolute;
+    top: 5vh;
+    right: 12.5vw;
+    text-align: center;
+}
+
+.din10 {
+    position: absolute;
+    width: 23vw;
+    max-width: 250px;
+    bottom: 10vh;
+    left: 18vw;
+}
+
+.din11 {
+    position: absolute;
+    width: 23vw;
+    max-width: 250px;
+    bottom: 9vh;
+    left: 15vw;
+}
+
+.grogu6 {
+    position: absolute;
+    width: 10vw;
+    max-width: 150px;
+    bottom: 15vh;
+    right: 20vw;
+}
+
+.boba1 {
+    position: absolute;
+    width: 25vw;
+    max-width: 250px;
+    bottom: 12vh;
+    left: 5vw;
+}
+
+.stormtroopers3 {
+    position: absolute;
+    width: 40vw;
+    max-width: 700px;
+    bottom: 10vh;
+    right: 10vw;
 }

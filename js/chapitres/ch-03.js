@@ -41,7 +41,7 @@ export function animate(section, chapter) {
     .to(".stormtroopers1", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".grogu4", { autoAlpha: 0, duration: 5 })
     .to(".grogu5", { autoAlpha: 1, duration: 5 }, "<" )
-    .to(".grogu5", { rotation: 360, x: "30vw", y: "-5vh", duration: 30 })
+    .to(".grogu5", { rotation: 360, x: "40vw", y: "-5vh", duration: 30 })
     .to("#enlevement p:first-of-type", { autoAlpha: 0, duration: 30 })
     .to(".stormtroopers1", { autoAlpha: 0, duration: 5 })
     .to(".stormtroopers2", { autoAlpha: 1, duration: 5 }, "<" )
