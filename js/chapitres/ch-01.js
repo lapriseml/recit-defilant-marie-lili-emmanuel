@@ -35,7 +35,7 @@ export function animate(section, chapter) {
     .to("#rencontre p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
     .to(".din1", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".din1", { y: "-100vh", duration: 30 })
-    .to(".din2", { autoAlpha: 1, y: "145vh", duration: 30 })
+    .to(".din2", { autoAlpha: 1, y: "195vh", duration: 30 })
     .to("#rencontre", { x: () => -document.querySelector("#rencontre").offsetWidth/2, duration: 30 })   
     .to(".din2", { x: "100vw", duration: 30, }, "<" )
     .to(".din3", { x: "100vw", duration: 30, }, "<" )
