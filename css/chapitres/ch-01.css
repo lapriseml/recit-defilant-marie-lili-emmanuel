@@ -32,31 +32,26 @@
 
 .din1 {
     position: absolute;
-    width: 20vw;
+    width: 30vw;
+    max-width: 450px;
+    aspect-ratio: 1 / 1;
     top: 50vh;
     left: 10vw;
-}
-
-.din2 {
-    position: absolute;
-    width: 20vw;
-    max-width: 250px;
-    bottom: 200vh;
-    left: 30vw;
-}
-
-.din3 {
-    position: absolute;
-    width: 24vw;
-    max-width: 270px;
-    bottom: 5vh;
-    left: 30vw;
+    background-image: url('/assets/images/ch-01/din1.png');
+    background-repeat: no-repeat;
+    background-size: 400% 100%;
+    background-position: 0% 0%;
 }
 
 .grogu1 {
     position: absolute;
     width: 10vw;
     max-width: 150px;
+    aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 35vw;
+    background-image: url('/assets/images/ch-01/grogu1.png');
+    background-repeat: no-repeat;
+    background-size: 200% 100%;
+    background-position: 0% 0%;
 }
