@@ -17,11 +17,11 @@ export function animate(section, chapter) {
   gsap.set("#reunion h2", { autoAlpha: 0 });
   gsap.set("#reunion p:first-of-type", { autoAlpha: 0 });
   gsap.set("#reunion p:last-of-type", { autoAlpha: 0 });
-  gsap.set(".din10", { autoAlpha: 0 });
-  gsap.set(".din11", { autoAlpha: 0 });
-  gsap.set(".grogu6", { autoAlpha: 0 });
-  gsap.set(".boba1", { autoAlpha: 0 });
-  gsap.set(".stormtroopers3", { autoAlpha: 0 });
+  gsap.set(".din", { autoAlpha: 0 });
+  gsap.set(".din", { autoAlpha: 0 });
+  gsap.set(".grogu", { autoAlpha: 0 });
+  gsap.set(".boba", { autoAlpha: 0 });
+  gsap.set(".stormtroopers", { autoAlpha: 0 });
 
   gsap.timeline({
     scrollTrigger: {
@@ -35,16 +35,16 @@ export function animate(section, chapter) {
     .to("#reunion h2", { autoAlpha: 1, y: "5vh", duration: 30 })
     .to("#reunion h2", { autoAlpha: 0, duration: 30 })
     .to("#reunion p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
-    .to(".din10", { autoAlpha: 1, duration: 30 }, "<" )
-    .to(".grogu6", { autoAlpha: 1, duration: 30 }, "<" )
-    .to(".boba1", { autoAlpha: 1, duration: 30 }, "<" )
-    .to(".stormtroopers3", { autoAlpha: 1, duration: 30 }, "<" )
-    .to(".stormtroopers3", { rotation: 360, x: "50vw", y: "-20vh", duration: 30 })
+    .to(".din", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".grogu", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".boba", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".stormtroopers", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".stormtroopers", { rotation: 360, x: "50vw", y: "-20vh", duration: 30 })
     .to("#reunion p:first-of-type", { autoAlpha: 0, duration: 30 })
     .to("#reunion p:last-of-type", { autoAlpha: 1, y: "10vh", duration: 30 } )
-    .to(".din10", { autoAlpha: 0, duration: 5 })
-    .to(".din11", { autoAlpha: 1, duration: 5 }, "<" )
-    .to(".grogu6", { x: "-27vw", y: "-5vh", duration: 30 })
-    .to(".din11", { x: "20vw", duration: 30 }, "<" )
+    .to(".din", { autoAlpha: 0, duration: 5 })
+    .to(".din", { autoAlpha: 1, duration: 5 }, "<" )
+    .to(".grogu", { x: "-27vw", y: "-5vh", duration: 30 })
+    .to(".din", { x: "20vw", duration: 30 }, "<" )
     .to({}, { duration: 50 });
 }
