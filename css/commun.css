@@ -31,10 +31,10 @@ p {
     font-size: clamp(16px, 2.5vw, 30px);
 }
 
-/*#monstre, #sos, #fin {
+/* #monstre, #sos, #fin {
     display: none;
-}*/
+}
 
-/*#rencontre, #enlevement, #reunion {
+#rencontre, #reunion, #enlevement {
     display: none;
 }*/

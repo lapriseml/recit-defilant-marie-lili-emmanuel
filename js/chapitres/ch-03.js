@@ -19,11 +19,8 @@ export function animate(section, chapter) {
   gsap.set("#enlevement p:last-of-type", { autoAlpha: 0 });
   gsap.set(".din3", { autoAlpha: 0, backgroundPosition: "0% 0%" });
   gsap.set(".grogu3", { autoAlpha: 0, backgroundPosition: "0% 0%" });
-  gsap.set(".stormtroopers31", { autoAlpha: 0, y: "-100vh", backgroundPosition: "0% 0%" });
-  gsap.set(".stormtroopers32", { autoAlpha: 0, y: "-100vh", backgroundPosition: "0% 0%" });
-  gsap.set(".stormtroopers33", { autoAlpha: 0, y: "-100vh", backgroundPosition: "0% 0%" });
-  gsap.set(".stormtroopers34", { autoAlpha: 0, y: "-100vh", backgroundPosition: "0% 0%" });
-
+  gsap.set(".stormtroopers31, .stormtroopers32, .stormtroopers33, .stormtroopers34", { autoAlpha: 0, y: "-100vh", backgroundPosition: "0% 0%" });
+  
   gsap.timeline({
     scrollTrigger: {
       trigger: "#enlevement",
