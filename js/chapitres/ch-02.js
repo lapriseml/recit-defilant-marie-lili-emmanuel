@@ -18,12 +18,9 @@ export function animate(section, chapter) {
   gsap.set("#monstre p:first-of-type", { autoAlpha: 0, y: "0vw", x: "0vw" });
   gsap.set("#monstre p:last-of-type", { autoAlpha: 0, y: "0vw", x:  "0vw" });
  
-  gsap.set(".din", { autoAlpha: 0, x: "7vw" });
-  gsap.set(".din", { autoAlpha: 0, x: "-30vw" });
-  gsap.set(".grogu", { autoAlpha: 0, x: "-63vw" });
-  gsap.set(".grogu", { autoAlpha: 0, x: "10vw", y: "-75vw" });
-  gsap.set(".monstre", { autoAlpha: 0, x: "20vw", y: "-70vh" });
-  gsap.set(".monstre", { autoAlpha: 0, x: "50vw", y: "-100vh" });
+  gsap.set(".din2", { autoAlpha: 0, backgroundPosition: "0% 0%" });
+  gsap.set(".grogu2", { autoAlpha: 0, backgroundPosition: "0% 0%" });
+  gsap.set(".monstre2", { autoAlpha: 0, backgroundPosition: "0% 0%" });
  
   gsap.timeline({
     scrollTrigger: {
@@ -37,17 +34,17 @@ export function animate(section, chapter) {
     .to("#monstre h2", { autoAlpha: 1, y: "10vw", duration: 30 })
     .to("#monstre h2", { autoAlpha: 0, duration: 30 })
     .to("#monstre p:first-of-type", { autoAlpha: 1, y: "10vw", duration: 30 }, "+=0.5" )
-    .to(".din", { autoAlpha: 1, duration: 30 })
-    .to(".grogu", { autoAlpha: 1, duration: 30 }, "<" )
-    .to(".monstre", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".din2", { autoAlpha: 1, duration: 30 })
+    .to(".grogu2", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".monstre2", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".monstre2", { x: "-100vw", duration: 30 })
     .to("#monstre p:first-of-type", { autoAlpha: 0, duration: 30 })
     .to("#monstre p:last-of-type", { autoAlpha: 1, y: "-10vw", duration: 30 })
-    .to(".din", { autoAlpha: 0, duration: 5 })
-    .to(".grogu", { autoAlpha: 0, duration: 5 }, "<" )
-    .to(".din", { autoAlpha: 1, duration: 5 })
-    .to(".grogu", { autoAlpha: 1, duration: 5 }, "<" )
-    .to(".monstre", { scale: 0, rotation: 1000, duration: 200 })
-    .to(".monstre", { autoAlpha: 1, duration: 30 } )
-    .to({}, { duration: 50 });
+    .set(".din2", { backgroundPosition: "50% 0%" })
+    .set(".grogu2", { backgroundPosition: "100% 0%" })
+    .set(".monstre2", { backgroundPosition: "50% 0%" })
+    .to(".monstre2", { rotation: 360, duration: 100 })
+    .set(".din2", { backgroundPosition: "100% 0%", scaleX: -1 })
+    .set(".monstre2", { backgroundPosition: "100% 0%" })
 }
  
