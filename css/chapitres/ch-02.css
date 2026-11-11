@@ -20,7 +20,7 @@
     max-width: 450px;
     aspect-ratio: 1 / 1;
     bottom: 10vh;
-    left: 10vw;
+    left: 15vw;
     background-image: url('/assets/images/ch-02/din2.png');
     background-repeat: no-repeat;
     background-size: 300% 100%;
@@ -33,7 +33,7 @@
     max-width: 150px;
     aspect-ratio: 1 / 1;
     bottom: 12vh;
-    left: 15vw;
+    left: 10vw;
     background-image: url('/assets/images/ch-02/grogu2.png');
     background-repeat: no-repeat;
     background-size: 200% 100%;
@@ -42,11 +42,11 @@
 
 .monstre2 {
     position: absolute;
-    width: 30vw;
-    max-width: 450px;
+    width: 50vw;
+    max-width: 500px;
     aspect-ratio: 1 / 1;
     bottom: 10vh;
-    right: 10vw;
+    right: -100vw;
     background-image: url('/assets/images/ch-02/monstre2.png');
     background-repeat: no-repeat;
     background-size: 300% 100%;
