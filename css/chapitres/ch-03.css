@@ -38,10 +38,14 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     left: 10vw;
-    background-image: url('/assets/images/ch-03/din3.png');
-    background-repeat: no-repeat;
-    background-size: 400% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
+}
+
+.din3 img {
+    display: block;
+    width: 400%;
+    max-width: none;
+    height: 100%;
 }
 
 .grogu3 {
@@ -51,11 +55,15 @@
     aspect-ratio: 1 / 1;
     bottom: 12vh;
     left: 25vw;
-    background-image: url('/assets/images/ch-03/grogu3.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 5;
+}
+
+.grogu3 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
 
 .stormtroopers31 {
@@ -65,11 +73,15 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 2vw;
-    background-image: url('/assets/images/ch-03/stormtroopers3.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 4;
+}
+
+.stormtroopers31 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
 
 .stormtroopers32 {
@@ -79,11 +91,15 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 12vw;
-    background-image: url('/assets/images/ch-03/stormtroopers3.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 3;
+}
+
+.stormtroopers32 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
 
 .stormtroopers33 {
@@ -93,11 +109,15 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 22vw;
-    background-image: url('/assets/images/ch-03/stormtroopers3.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 2;
+}
+
+.stormtroopers33 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
 
 .stormtroopers34 {
@@ -107,9 +127,13 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 32vw;
-    background-image: url('/assets/images/ch-03/stormtroopers3.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 1;
+}
+
+.stormtroopers3 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
