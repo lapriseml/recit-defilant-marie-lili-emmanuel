@@ -21,10 +21,14 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     left: 15vw;
-    background-image: url('/assets/images/ch-02/din2.png');
-    background-repeat: no-repeat;
-    background-size: 300% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
+}
+
+.din2 img {
+    display: block;
+    width: 300%;
+    max-width: none;
+    height: 100%;
 }
 
 .grogu2 {
@@ -34,10 +38,14 @@
     aspect-ratio: 1 / 1;
     bottom: 12vh;
     left: 10vw;
-    background-image: url('/assets/images/ch-02/grogu2.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
+}
+
+.grogu2 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
 
 .monstre2 {
@@ -47,8 +55,12 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: -100vw;
-    background-image: url('/assets/images/ch-02/monstre2.png');
-    background-repeat: no-repeat;
-    background-size: 300% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
+}
+
+.monstre2 img {
+    display: block;
+    width: 300%;
+    max-width: none;
+    height: 100%;
 }

@@ -18,9 +18,9 @@ export function animate(section, chapter) {
   gsap.set("#monstre p:first-of-type", { autoAlpha: 0, y: "0vw", x: "0vw" });
   gsap.set("#monstre p:last-of-type", { autoAlpha: 0, y: "0vw", x:  "0vw" });
  
-  gsap.set(".din2", { autoAlpha: 0, backgroundPosition: "0% 0%" });
-  gsap.set(".grogu2", { autoAlpha: 0, backgroundPosition: "0% 0%" });
-  gsap.set(".monstre2", { autoAlpha: 0, backgroundPosition: "0% 0%" });
+  gsap.set(".din2", { autoAlpha: 0 });
+  gsap.set(".grogu2", { autoAlpha: 0 });
+  gsap.set(".monstre2", { autoAlpha: 0 });
  
   gsap.timeline({
     scrollTrigger: {
@@ -40,12 +40,13 @@ export function animate(section, chapter) {
     .to(".monstre2", { x: "-100vw", duration: 30 })
     .to("#monstre p:first-of-type", { autoAlpha: 0, duration: 30 })
     .to("#monstre p:last-of-type", { autoAlpha: 1, y: "-10vw", duration: 30 })
-    .set(".din2", { backgroundPosition: "50% 0%" })
-    .set(".grogu2", { backgroundPosition: "100% 0%" })
-    .set(".monstre2", { backgroundPosition: "50% 0%" })
+    .set(".din2 img", { xPercent: -33.333 })
+    .set(".grogu2 img", { xPercent: -50})
+    .set(".monstre2 img", { xPercent: -33.333 })
     .to(".monstre2", { rotation: 360, duration: 100 })
-    .set(".din2", { backgroundPosition: "100% 0%", scaleX: -1 })
-    .set(".monstre2", { backgroundPosition: "100% 0%" })
+    .set(".din2 img", { xPercent: -66.666 })
+    .set(".din2", { scaleX: -1 })
+    .set(".monstre2 img", { xPercent: -66.666 })
     .to({}, { duration: 50 });
 }
  
