@@ -14,4 +14,37 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
   
+  gsap.set("#sos h2", { autoAlpha: 0 });
+  gsap.set("#sos p:first-of-type", { autoAlpha: 0, y: "0vw", x: "0vw" });
+  gsap.set("#sos p:last-of-type", { autoAlpha: 0, y: "0vw", x:  "0vw" });
+ 
+  gsap.set(".din4", { autoAlpha: 0, backgroundPosition: "0% 0%" });
+  gsap.set(".boba4", { autoAlpha: 0, scaleX: -1, backgroundPosition: "0% 0%" });
+ 
+  gsap.timeline({
+    scrollTrigger: {
+      trigger: "#sos",
+      start: "top top",
+      end: "+1500%",
+      pin: true,
+      scrub: 1,
+    },
+  })
+    .to("#sos h2", { autoAlpha: 1, y: "10vw", duration: 30 })
+    .to("#sos h2", { autoAlpha: 0, duration: 30 })
+    .to("#sos p:first-of-type", { autoAlpha: 1, y: "10vw", duration: 30 }, "+=0.5" )
+    .to(".din4", { autoAlpha: 1, duration: 30 })
+    .to(".boba4", { autoAlpha: 1, duration: 30 }, "<" )
+    .set(".din4", { backgroundPosition: "33.333% 0%" })
+    .to({}, { duration: 50 })
+    .set(".din4", { backgroundPosition: "66.666% 0%" })
+    .set(".boba4", { backgroundPosition: "33.333% 0%" })
+    .to({}, { duration: 50 })
+    .set(".boba4", { backgroundPosition: "66.666% 0%" })
+    .to({}, { duration: 50 })
+    .set(".din4", { backgroundPosition: "100% 0%" })
+    .set(".boba4", { backgroundPosition: "100% 0%", scaleX: 1 })
+    .to({}, { duration: 20 })
+    .to(".din4, .boba4", { y: "-100vh", x: "100vw", duration: 50 })
+    .to({}, { duration: 50 });
 }

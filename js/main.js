@@ -46,6 +46,12 @@ if (section3) {
   ch03.animate(section3);
 }
 
+const section4 = document.querySelector("#sos");
+
+if (section4) {
+  ch04.animate(section4);
+}
+
 const section5 = document.querySelector("#reunion");
 
 if (section5) {

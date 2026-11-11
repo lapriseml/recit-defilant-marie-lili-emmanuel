@@ -46,5 +46,6 @@ export function animate(section, chapter) {
     .to(".monstre2", { rotation: 360, duration: 100 })
     .set(".din2", { backgroundPosition: "100% 0%", scaleX: -1 })
     .set(".monstre2", { backgroundPosition: "100% 0%" })
+    .to({}, { duration: 50 });
 }
  
