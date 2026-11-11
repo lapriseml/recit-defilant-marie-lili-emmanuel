@@ -5,3 +5,37 @@
     background-repeat: no-repeat;
     background-size: cover;
 }
+
+#sos p:first-of-type {
+    width: 50vw;
+}
+
+#sos p:last-of-type {
+    width: 50vw;
+}
+
+.din4 {
+    position: absolute;
+    width: 30vw;
+    max-width: 450px;
+    aspect-ratio: 1 / 1;
+    bottom: 10vh;
+    left: 20vw;
+    background-image: url('/assets/images/ch-04/din4.png');
+    background-repeat: no-repeat;
+    background-size: 400% 100%;
+    background-position: 0% 0%;
+}
+
+.boba4 {
+    position: absolute;
+    width: 30vw;
+    max-width: 450px;
+    aspect-ratio: 1 / 1;
+    bottom: 10vh;
+    right: 20vw;
+    background-image: url('/assets/images/ch-04/boba4.png');
+    background-repeat: no-repeat;
+    background-size: 400% 100%;
+    background-position: 0% 0%;
+}

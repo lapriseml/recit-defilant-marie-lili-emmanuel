@@ -17,9 +17,8 @@ export function animate(section, chapter) {
   gsap.set("#rencontre h2", { autoAlpha: 0, x: "-50vw" });
   gsap.set("#rencontre p:first-of-type", { autoAlpha: 0 });
   gsap.set("#rencontre p:last-of-type", { autoAlpha: 0 });
-  gsap.set(".din1", { autoAlpha: 0, scale: 0.3 });
-  gsap.set(".din2", { autoAlpha: 0 });
-  gsap.set(".din3", { autoAlpha: 0 });
+  gsap.set(".din1", { autoAlpha: 0, scale: 0.3, backgroundPosition: "0% 0%" });
+  gsap.set(".grogu1", { backgroundPosition: "0% 0%" });
 
   gsap.timeline({
     scrollTrigger: {
@@ -34,13 +33,15 @@ export function animate(section, chapter) {
     .to("#rencontre h2", { autoAlpha: 0, duration: 30 })
     .to("#rencontre p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
     .to(".din1", { autoAlpha: 1, duration: 30 }, "<" )
-    .to(".din1", { y: "-100vh", duration: 30 })
-    .to(".din2", { autoAlpha: 1, y: "195vh", duration: 30 })
-    .to("#rencontre", { x: () => -document.querySelector("#rencontre").offsetWidth/2, duration: 30 })   
-    .to(".din2", { x: "100vw", duration: 30, }, "<" )
-    .to(".din3", { x: "100vw", duration: 30, }, "<" )
+    .to(".din1", { y: "-50vh", duration: 30 })
+    .to(".din1", { scale: 1, duration: 1 })
+    .to(".din1", { y: "3vh", duration: 30 }, "<" )
+    .set(".din1", { backgroundPosition: "33.333% 0%" })
+    .to(".din1", { x: "116vw", duration: 30 })
+    .to("#rencontre", { x: () => -document.querySelector("#rencontre").offsetWidth/2, duration: 30 }, "<" )  
+    .set(".din1", { backgroundPosition: "66.666% 0%" })
     .to("#rencontre p:last-of-type", { autoAlpha: 1, y: "10vh", duration: 30 }, "+=0.5" )
-    .to(".din2", { autoAlpha: 0, duration: 5 }, "<" )
-    .to(".din3", { autoAlpha: 1, duration: 5 }, "<" )
+    .set(".din1", { backgroundPosition: "100% 0%" })
+    .set(".grogu1", { backgroundPosition: "100% 0%" })
     .to({}, { duration: 50 });
 }
