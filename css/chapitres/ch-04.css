@@ -21,10 +21,14 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     left: 20vw;
-    background-image: url('/assets/images/ch-04/din4.png');
-    background-repeat: no-repeat;
-    background-size: 400% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
+}
+
+.din4 img {
+    display: block;
+    width: 400%;
+    max-width: none;
+    height: 100%;
 }
 
 .boba4 {
@@ -34,8 +38,12 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 20vw;
-    background-image: url('/assets/images/ch-04/boba4.png');
-    background-repeat: no-repeat;
-    background-size: 400% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
+}
+
+.boba4 img {
+    display: block;
+    width: 400%;
+    max-width: none;
+    height: 100%;
 }
