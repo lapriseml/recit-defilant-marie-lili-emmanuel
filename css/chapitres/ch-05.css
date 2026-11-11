@@ -38,10 +38,14 @@
     aspect-ratio: 1 / 1;
     bottom: 30vh;
     left: -50vw;
-    background-image: url('/assets/images/ch-05/din5.png');
-    background-repeat: no-repeat;
-    background-size: 500% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
+}
+
+.din5 img {
+    display: block;
+    width: 500%;
+    max-width: none;
+    height: 100%;
 }
 
 .boba5 {
@@ -51,10 +55,14 @@
     aspect-ratio: 1 / 1;
     bottom: 30vh;
     left: -50vw;
-    background-image: url('/assets/images/ch-05/boba5.png');
-    background-repeat: no-repeat;
-    background-size: 500% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
+}
+
+.boba5 img {
+    display: block;
+    width: 500%;
+    max-width: none;
+    height: 100%;
 }
 
 .grogu5 {
@@ -64,11 +72,15 @@
     aspect-ratio: 1 / 1;
     bottom: 12vh;
     right: 25vw;
-    background-image: url('/assets/images/ch-05/grogu5.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 5;
+}
+
+.grogu5 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
 
 .stormtroopers51 {
@@ -78,11 +90,15 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 2vw;
-    background-image: url('/assets/images/ch-05/stormtroopers5.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 4;
+}
+
+.stormtroopers51 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
 
 .stormtroopers52 {
@@ -92,11 +108,15 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 12vw;
-    background-image: url('/assets/images/ch-05/stormtroopers5.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 3;
+}
+
+.stormtroopers52 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
 
 .stormtroopers53 {
@@ -106,11 +126,15 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 22vw;
-    background-image: url('/assets/images/ch-05/stormtroopers5.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 2;
+}
+
+.stormtroopers53 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
 
 .stormtroopers54 {
@@ -120,9 +144,13 @@
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: 32vw;
-    background-image: url('/assets/images/ch-05/stormtroopers5.png');
-    background-repeat: no-repeat;
-    background-size: 200% 100%;
-    background-position: 0% 0%;
+    overflow: clip;
     z-index: 1;
+}
+
+.stormtroopers54 img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
