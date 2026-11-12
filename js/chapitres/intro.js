@@ -33,20 +33,20 @@ export function animate(section, chapter) {
       scrub: 1,
     },
   })
-    .to("#intro p", { autoAlpha: 1, duration: 50 })
-    .to("#intro p", { autoAlpha: 0, duration: 50 })
-    .to({}, { duration: 50 })
-    .to("#intro h1", { autoAlpha: 1, duration: 50 })
+    .to("#intro p", { autoAlpha: 1, duration: 200 })
+    .to("#intro p", { autoAlpha: 0, duration: 200 })
+    .to({}, { duration: 200 })
+    .to("#intro h1", { autoAlpha: 1, duration: 200 })
     .to("#intro h1", { scale: 0, duration: 500 })
-    .to({}, { duration: 50 })
-    .to(".mandalore", { autoAlpha: 1, duration: 50 })
-    .to(".ship", { scale: 1, y: "-20vh", duration: 50 })
-    .to(".mandalore", { scale: 0, duration: 50 }, "<" )
+    .to({}, { duration: 200 })
+    .to(".mandalore", { autoAlpha: 1, duration: 200 })
+    .to(".ship", { scale: 1, y: "-20vh", duration: 200 })
+    .to(".mandalore", { scale: 0, duration: 200 }, "<" )
 
 
-    .to(".ship", { x: "20vw", duration: 50 },"-=2" )
-    .to(".ship", { y: "5vh", scale: 0, duration: 50 },"-=2" )
-    .to(".tatooine", { scale: 1, duration: 50 },"<2" )
-    .to(".tatooine", { scale: 10, duration: 50 },"-=2" )
-    .to("#intro", { autoAlpha: 0, duration: 50 }, "<");
+    .to(".ship", { x: "20vw", duration: 200 },"-=5" )
+    .to(".ship", { y: "5vh", scale: 0, duration: 200 },"-=5" )
+    .to(".tatooine", { scale: 1, duration: 200 },"<5" )
+    .to(".tatooine", { scale: 10, duration: 200 },"-=5" )
+    .to("#intro", { autoAlpha: 0, duration: 200 }, "<");
  }

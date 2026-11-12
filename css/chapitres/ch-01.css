@@ -2,9 +2,10 @@
  
 #rencontre {
     width: 200vw;
-    background-image: url('/assets/images/ch-01/sable.jpg');
+    background-image: url('/assets/images/ch-01/rencontre.jpg');
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
 }
  
 #rencontre h2 {
