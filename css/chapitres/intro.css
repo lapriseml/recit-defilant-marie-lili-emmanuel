@@ -31,6 +31,7 @@
     font-size: clamp(16px, 5vw, 65px);
 }
 
+
 #intro h1 {
     width: 50vw;
     position: absolute;
@@ -38,4 +39,55 @@
     font-size: clamp(50px, 15vw, 300px);
     font-family: "Star Wars", sans-serif;
     color: #ffd54e;
+}
+
+.intro {
+    position: relative;
+}
+
+.mandalore {
+    position: absolute;
+    width: 30vw;
+    max-width: 400px;
+    aspect-ratio: 1 / 1;
+    bottom: 10vh;
+    left: -20vw;
+}
+
+.mandalore img {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+}
+
+.tatooine {
+    position: absolute;
+    width: 30vw;
+    max-width: 400px;
+    aspect-ratio: 1 / 1;
+    bottom: 10vh;
+    right: -20vw;
+}
+
+.tatooine img {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+}
+
+.ship {
+    position: absolute;
+    width: 20vw;
+    max-width: 200px;
+    aspect-ratio: 1 / 1;
+    bottom: 15vh;
+    left: -15vw;
+    overflow: clip;
+}
+
+.ship img {
+    display: block;
+    width: 200%;
+    max-width: none;
+    height: 100%;
 }
