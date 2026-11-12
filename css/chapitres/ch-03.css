@@ -1,11 +1,10 @@
 /* Chapitre 3 : Marie-Lili */
 
 #enlevement {
-    width: 100vw;
-    position: relative;
-    background-image: url('/assets/images/ch-03/desert.jpg');
+    background-image: url('/assets/images/ch-03/enlevement.jpg');
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
 }
 
 #enlevement h2 {
@@ -131,7 +130,7 @@
     z-index: 1;
 }
 
-.stormtroopers3 img {
+.stormtroopers34 img {
     display: block;
     width: 200%;
     max-width: none;

@@ -2,10 +2,10 @@
  
 #rencontre {
     width: 200vw;
-    position: relative;
-    background-image: url('/assets/images/ch-01/sable.jpg');
+    background-image: url('/assets/images/ch-01/rencontre.jpg');
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
 }
  
 #rencontre h2 {
@@ -54,7 +54,7 @@
     max-width: 150px;
     aspect-ratio: 1 / 1;
     bottom: 9vh;
-    right: 41vw;
+    right: 39vw;
     overflow: clip;
 }
  
@@ -63,4 +63,46 @@
     width: 200%;
     max-width: none;
     height: 100%;
+}
+
+.heart11 {
+    position: absolute;
+    width: 3vw;
+    max-width: 50px;
+    bottom: 25vh;
+    right: 50vw;
+}
+
+.heart11 img {
+    display: block;
+    width: 100%;
+    max-width: none;
+}
+
+.heart12 {
+    position: absolute;
+    width: 1vw;
+    max-width: 20px;
+    bottom: 20vh;
+    right: 50vw;
+}
+
+.heart12 img {
+    display: block;
+    width: 100%;
+    max-width: none;
+}
+
+.heart13 {
+    position: absolute;
+    width: 2vw;
+    max-width: 35px;
+    bottom: 22vh;
+    right: 50vw;
+}
+
+.heart13 img {
+    display: block;
+    width: 100%;
+    max-width: none;
 }

@@ -14,6 +14,7 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 
+  gsap.set("#enlevement", { autoAlpha: 0 });
   gsap.set("#enlevement h2", { autoAlpha: 0 });
   gsap.set("#enlevement p:first-of-type", { autoAlpha: 0 });
   gsap.set("#enlevement p:last-of-type", { autoAlpha: 0 });
@@ -30,6 +31,7 @@ export function animate(section, chapter) {
       scrub: 1,
     },
   })
+    .to("#enlevement", { autoAlpha: 1, duration: 30 })
     .to("#enlevement h2", { autoAlpha: 1, y: "5vh", duration: 30 })
     .to("#enlevement h2", { autoAlpha: 0, duration: 30 })
     .to("#enlevement p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
@@ -50,5 +52,6 @@ export function animate(section, chapter) {
     .to(".grogu3", { y: "-100vh", duration: 30 })
     .to(".stormtroopers31, .stormtroopers32, .stormtroopers33, .stormtroopers34", { y: "-100vh", duration: 30 }, "<" )
     .set(".din3 img", { xPercent: -75 }, "-=1" )
-    .to({}, { duration: 50 });
+    .to({}, { duration: 50 })
+    .to("#enlevement", { autoAlpha: 0, duration: 200 });
 }

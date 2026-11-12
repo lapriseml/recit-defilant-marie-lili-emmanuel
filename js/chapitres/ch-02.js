@@ -14,6 +14,7 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
  
+  gsap.set("#monstre", { autoAlpha: 0 });
   gsap.set("#monstre h2", { autoAlpha: 0 });
   gsap.set("#monstre p:first-of-type", { autoAlpha: 0, y: "0vw", x: "0vw" });
   gsap.set("#monstre p:last-of-type", { autoAlpha: 0, y: "0vw", x:  "0vw" });
@@ -31,6 +32,7 @@ export function animate(section, chapter) {
       scrub: 1,
     },
   })
+    .to("#monstre", { autoAlpha: 1, duration: 30 })
     .to("#monstre h2", { autoAlpha: 1, y: "10vw", duration: 30 })
     .to("#monstre h2", { autoAlpha: 0, duration: 30 })
     .to("#monstre p:first-of-type", { autoAlpha: 1, y: "10vw", duration: 30 }, "+=0.5" )
@@ -47,6 +49,7 @@ export function animate(section, chapter) {
     .set(".din2 img", { xPercent: -66.666 })
     .set(".din2", { scaleX: -1 })
     .set(".monstre2 img", { xPercent: -66.666 })
-    .to({}, { duration: 50 });
+    .to({}, { duration: 50 })
+    .to("#monstre", { autoAlpha: 0, duration: 200 });
 }
  
