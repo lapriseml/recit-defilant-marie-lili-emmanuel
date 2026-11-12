@@ -14,6 +14,7 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
  
+  gsap.set("#rencontre", { autoAlpha: 0 });
   gsap.set("#rencontre h2", { autoAlpha: 0, x: "-50vw" });
   gsap.set("#rencontre p:first-of-type", { autoAlpha: 0 });
   gsap.set("#rencontre p:last-of-type", { autoAlpha: 0 });
@@ -32,6 +33,7 @@ export function animate(section, chapter) {
       scrub: 1,
     },
   })
+    .to("#rencontre", { autoAlpha: 1, duration: 30 })
     .to("#rencontre h2", { autoAlpha: 1, y: "5vh", duration: 30 })
     .to("#rencontre h2", { autoAlpha: 0, duration: 30 })
     .to("#rencontre p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })

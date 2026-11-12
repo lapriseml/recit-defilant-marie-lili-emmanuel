@@ -1,9 +1,18 @@
+@font-face {
+  font-family: "Star Jedi";
+  src: url("/assets/fonts/Starjedi.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 * {
     margin: 0;
 }
 
 body {
     margin: 0;
+    background-color: black;
 }
 
 main::-webkit-scrollbar {
@@ -21,13 +30,15 @@ section {
 }
 
 h2 {
-    padding-top: 50px;
+    padding-top: 5vh;
     text-align: center;
+    font-family: "Star Jedi", sans-serif;
     font-size: clamp(35px, 5vw, 70px);
 }
 
 p {
-    padding: 30px;
+    padding: 2vh 2vw;
+    font-family: Arial, "Helvetica Neue", sans-serif;
     font-size: clamp(16px, 2.5vw, 30px);
 }
 

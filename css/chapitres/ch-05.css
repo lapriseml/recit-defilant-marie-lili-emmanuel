@@ -1,8 +1,6 @@
 /* Chapitre 5 : Marie-Lili */
 
 #reunion {
-    width: 100vw;
-    position: relative;
     background-image: url('/assets/images/ch-05/desert.jpg');
     background-repeat: no-repeat;
     background-size: cover;
