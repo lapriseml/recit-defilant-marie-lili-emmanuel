@@ -42,8 +42,6 @@ export function animate(section, chapter) {
     .to(".mandalore", { autoAlpha: 1, duration: 200 })
     .to(".ship", { scale: 1, y: "-20vh", duration: 200 })
     .to(".mandalore", { scale: 0, duration: 200 }, "<" )
-
-
     .to(".ship", { x: "20vw", duration: 200 },"-=5" )
     .to(".ship", { y: "5vh", scale: 0, duration: 200 },"-=5" )
     .to(".tatooine", { scale: 1, duration: 200 },"<5" )

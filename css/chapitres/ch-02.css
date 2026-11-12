@@ -4,6 +4,7 @@
     background-image: url('/assets/images/ch-02/monstre.jpg');
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
 }
 
 #monstre p:first-of-type {

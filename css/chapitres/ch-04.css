@@ -4,6 +4,7 @@
     background-image: url('/assets/images/ch-04/sos.jpg');
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
 }
 
 #sos p:first-of-type {

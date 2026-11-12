@@ -54,5 +54,6 @@ export function animate(section, chapter) {
     .to(".heart13", { autoAlpha: 0, scale: 0, duration: 30 },"-=10" )
     .to(".heart12", { autoAlpha: 0, scale: 0, duration: 30 },"-=10" )
     .to(".heart11", { autoAlpha: 0, scale: 0, duration: 30 },"-=15" )
-    .to({}, { duration: 50 });
+    .to({}, { duration: 50 })
+    .to("#rencontre", { autoAlpha: 0, duration: 200 });
 }

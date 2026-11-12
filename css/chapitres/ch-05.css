@@ -4,6 +4,7 @@
     background-image: url('/assets/images/ch-05/reunion.jpg');
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
 }
 
 #reunion h2 {

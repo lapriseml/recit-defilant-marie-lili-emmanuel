@@ -14,6 +14,7 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 
+  gsap.set("#reunion", { autoAlpha: 0 });
   gsap.set("#reunion h2", { autoAlpha: 0 });
   gsap.set("#reunion p:first-of-type", { autoAlpha: 0 });
   gsap.set("#reunion p:last-of-type", { autoAlpha: 0 });
@@ -31,14 +32,15 @@ export function animate(section, chapter) {
       scrub: 1,
     },
   })
+    .to("#reunion", { autoAlpha: 1, duration: 30 })
     .to("#reunion h2", { autoAlpha: 1, y: "5vh", duration: 30 })
     .to("#reunion h2", { autoAlpha: 0, duration: 30 })
     .to(".stormtroopers51, .stormtroopers52, .stormtroopers53, .stormtroopers54", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".grogu5", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".din5", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".boba5", { autoAlpha: 1, duration: 30 }, "<" )
-    .to(".din5", { x: "50vw", rotation: 20, duration: 30 })
-    .to(".boba5", { x: "30vw", rotation: 20, duration: 30 })
+    .to(".din5", { x: "70vw", rotation: 20, duration: 30 })
+    .to(".boba5", { x: "55vw", rotation: 20, duration: 30 })
     .set(".din5 img", { xPercent: -20 })
     .set(".boba5 img", { xPercent: -20 })
     .to({}, { duration: 5 })
@@ -48,8 +50,8 @@ export function animate(section, chapter) {
     .set(".din5 img", { xPercent: -20 })
     .set(".boba5 img", { xPercent: -20 })
     .to({}, { duration: 5 })
-    .to(".din5", { x: "70vw", rotation: 20, duration: 30 })
-    .to(".boba5", { x: "50vw", rotation: 20, duration: 30 }, "+=1" )
+    .to(".din5", { rotation: 20, duration: 30 })
+    .to(".boba5", { rotation: 20, duration: 30 }, "+=1" )
     .set(".din5 img", { xPercent: 0 })
     .set(".boba5 img", { xPercent: 0 })
     .to(".din5", { y: "20vh", rotation: 0, duration: 30 })
@@ -76,5 +78,6 @@ export function animate(section, chapter) {
     .to("#reunion p:last-of-type", { autoAlpha: 1, y: "10vh", duration: 30 } )
     .to(".din5", { x: "85vw", duration: 30 })
     .to(".grogu5", { x: "-20vw", y: "-6vh", duration: 30 }, "<" )
-    .to({}, { duration: 50 });
+    .to({}, { duration: 50 })
+    .to("#reunion", { autoAlpha: 0, duration: 200 });
 }

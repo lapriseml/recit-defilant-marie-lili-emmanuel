@@ -14,6 +14,7 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
   
+  gsap.set("#sos", { autoAlpha: 0 });
   gsap.set("#sos h2", { autoAlpha: 0 });
   gsap.set("#sos p:first-of-type", { autoAlpha: 0, y: "0vw", x: "0vw" });
   gsap.set("#sos p:last-of-type", { autoAlpha: 0, y: "0vw", x:  "0vw" });
@@ -30,6 +31,7 @@ export function animate(section, chapter) {
       scrub: 1,
     },
   })
+    .to("#sos", { autoAlpha: 1, duration: 30 })
     .to("#sos h2", { autoAlpha: 1, y: "10vw", duration: 30 })
     .to("#sos h2", { autoAlpha: 0, duration: 30 })
     .to("#sos p:first-of-type", { autoAlpha: 1, y: "10vw", duration: 30 }, "+=0.5" )
@@ -47,5 +49,6 @@ export function animate(section, chapter) {
     .set(".boba4", { scaleX: 1 })
     .to({}, { duration: 20 })
     .to(".din4, .boba4", { y: "-100vh", x: "100vw", duration: 50 })
-    .to({}, { duration: 50 });
+    .to({}, { duration: 50 })
+    .to("#sos", { autoAlpha: 0, duration: 200 });
 }
