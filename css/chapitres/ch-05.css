@@ -10,7 +10,7 @@
 #reunion h2 {
     width: 50vw;
     position: absolute;
-    top: 30vh;
+    top: 35vh;
     left: 25vw;
 }
 
@@ -95,7 +95,7 @@
 
 .stormtroopers51 img {
     display: block;
-    width: 200%;
+    width: 300%;
     max-width: none;
     height: 100%;
 }
@@ -113,7 +113,7 @@
 
 .stormtroopers52 img {
     display: block;
-    width: 200%;
+    width: 300%;
     max-width: none;
     height: 100%;
 }
@@ -131,7 +131,7 @@
 
 .stormtroopers53 img {
     display: block;
-    width: 200%;
+    width: 300%;
     max-width: none;
     height: 100%;
 }
@@ -149,7 +149,52 @@
 
 .stormtroopers54 img {
     display: block;
-    width: 200%;
+    width: 300%;
     max-width: none;
     height: 100%;
+}
+
+.heart51 {
+    position: absolute;
+    width: 3vw;
+    max-width: 50px;
+    bottom: 35vh;
+    right: 50vw;
+    z-index: 5;
+}
+
+.heart51 img {
+    display: block;
+    width: 100%;
+    max-width: none;
+}
+
+.heart52 {
+    position: absolute;
+    width: 1vw;
+    max-width: 20px;
+    bottom: 30vh;
+    right: 50vw;
+    z-index: 5;
+}
+
+.heart52 img {
+    display: block;
+    width: 100%;
+    max-width: none;
+}
+
+.heart53 {
+    position: absolute;
+    width: 2vw;
+    max-width: 35px;
+    bottom: 32vh;
+    right: 50vw;
+    z-index: 5;
+}
+
+.heart53 img {
+    display: block;
+    width: 100%;
+    max-width: none;
 }

@@ -15,7 +15,7 @@ export function animate(section, chapter) {
   // section.querySelector(".foret")
 
   gsap.set("#enlevement", { autoAlpha: 0 });
-  gsap.set("#enlevement h2", { autoAlpha: 0 });
+  gsap.set("#enlevement h2", { autoAlpha: 0, scale: 1.5 });
   gsap.set("#enlevement p:first-of-type", { autoAlpha: 0 });
   gsap.set("#enlevement p:last-of-type", { autoAlpha: 0 });
   gsap.set(".din3", { autoAlpha: 0 });
@@ -32,8 +32,8 @@ export function animate(section, chapter) {
     },
   })
     .to("#enlevement", { autoAlpha: 1, duration: 30 })
-    .to("#enlevement h2", { autoAlpha: 1, y: "5vh", duration: 30 })
-    .to("#enlevement h2", { autoAlpha: 0, duration: 30 })
+    .to("#enlevement h2", { autoAlpha: 1, scale: 1, duration: 30 })
+    .to("#enlevement h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
     .to("#enlevement p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
     .to(".din3", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".grogu3", { autoAlpha: 1, duration: 30 }, "<" )
@@ -41,17 +41,25 @@ export function animate(section, chapter) {
     .to(".stormtroopers31, .stormtroopers32, .stormtroopers33, .stormtroopers34", { autoAlpha: 1 }, "<" )
     .to(".stormtroopers31, .stormtroopers32, .stormtroopers33, .stormtroopers34", { y: "0vh", duration: 30 })
     .set(".din3 img", { xPercent: -25 })
-    .set(".stormtroopers31 img, .stormtroopers32 img, .stormtroopers33 img, .stormtroopers34 img", { xPercent: -50 })
+    .set(".stormtroopers31 img, .stormtroopers32 img, .stormtroopers33 img, .stormtroopers34 img", { xPercent: -33.333 })
     .to({}, { duration: 50 })
     .set(".grogu3 img", { xPercent: -50 }, "-=5" )
     .to("#enlevement p:first-of-type", { autoAlpha: 0, duration: 30 })
+    .set(".stormtroopers31 img, .stormtroopers32 img, .stormtroopers33 img, .stormtroopers34 img", { xPercent: -66.666 })
+    .to({}, { duration: 30 })
+    .set(".stormtroopers31 img, .stormtroopers32 img, .stormtroopers33 img, .stormtroopers34 img", { xPercent: -33.333 })
+    .to({}, { duration: 30 })
+    .set(".stormtroopers31 img, .stormtroopers32 img, .stormtroopers33 img, .stormtroopers34 img", { xPercent: -66.666 })
+    .to({}, { duration: 30 })
+    .set(".stormtroopers31 img, .stormtroopers32 img, .stormtroopers33 img, .stormtroopers34 img", { xPercent: -33.333 })
+    .to({}, { duration: 30 })
     .set(".din3 img", { xPercent: -50 })
     .to(".grogu3", { rotation: 360, x: "45vw", y: "-5vh", duration: 30 })
     .set(".stormtroopers31 img, .stormtroopers32 img, .stormtroopers33 img, .stormtroopers34 img", { xPercent: 0 })
-    .to("#enlevement p:last-of-type", { autoAlpha: 1, y: "10vh", duration: 30 } )
     .to(".grogu3", { y: "-100vh", duration: 30 })
     .to(".stormtroopers31, .stormtroopers32, .stormtroopers33, .stormtroopers34", { y: "-100vh", duration: 30 }, "<" )
-    .set(".din3 img", { xPercent: -75 }, "-=1" )
+    .set(".din3 img", { xPercent: -75 }, "<2" )
+    .to("#enlevement p:last-of-type", { autoAlpha: 1, y: "10vh", duration: 30 } )
     .to({}, { duration: 50 })
     .to("#enlevement", { autoAlpha: 0, duration: 200 });
 }
