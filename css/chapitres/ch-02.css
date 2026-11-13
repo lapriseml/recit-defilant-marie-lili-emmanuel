@@ -7,12 +7,27 @@
     background-position: center;
 }
 
+#monstre h2 {
+    width: 50vw;
+    position: absolute;
+    top: 35vh;
+    left: 25vw;
+}
+
 #monstre p:first-of-type {
     width: 50vw;
+    position: absolute;
+    top: 5vh;
+    left: 5vw;
+    text-align: center;
 }
 
 #monstre p:last-of-type {
     width: 50vw;
+    position: absolute;
+    top: 5vh;
+    left: 5vw;
+    text-align: center;
 }
 
 .din2 {
@@ -51,8 +66,8 @@
 
 .monstre2 {
     position: absolute;
-    width: 50vw;
-    max-width: 500px;
+    width: 60vw;
+    max-width: 600px;
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     right: -100vw;

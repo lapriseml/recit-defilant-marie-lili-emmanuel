@@ -7,12 +7,27 @@
     background-position: center;
 }
 
+#sos h2 {
+    width: 50vw;
+    position: absolute;
+    top: 35vh;
+    left: 25vw;
+}
+
 #sos p:first-of-type {
     width: 50vw;
+    position: absolute;
+    top: 5vh;
+    left: 5vw;
+    text-align: center;
 }
 
 #sos p:last-of-type {
     width: 50vw;
+    position: absolute;
+    top: 5vh;
+    left: 5vw;
+    text-align: center;
 }
 
 .din4 {
@@ -21,7 +36,7 @@
     max-width: 450px;
     aspect-ratio: 1 / 1;
     bottom: 10vh;
-    left: 20vw;
+    left: -50vw;
     overflow: clip;
 }
 
