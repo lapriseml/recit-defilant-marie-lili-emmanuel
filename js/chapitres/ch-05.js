@@ -15,13 +15,15 @@ export function animate(section, chapter) {
   // section.querySelector(".foret")
 
   gsap.set("#reunion", { autoAlpha: 0 });
-  gsap.set("#reunion h2", { autoAlpha: 0 });
+  gsap.set("#reunion h2", { autoAlpha: 0, scale: 1.5 });
   gsap.set("#reunion p:first-of-type", { autoAlpha: 0 });
   gsap.set("#reunion p:last-of-type", { autoAlpha: 0 });
   gsap.set(".din5", { autoAlpha: 0 });
   gsap.set(".boba5", { autoAlpha: 0 });
   gsap.set(".grogu5", { autoAlpha: 0 });
   gsap.set(".stormtroopers51, .stormtroopers52, .stormtroopers53, .stormtroopers54", { autoAlpha: 0 });
+  gsap.set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: -33.333 });
+  gsap.set(".heart51, .heart52, .heart53", { autoAlpha: 0, scale: 0 });
 
   gsap.timeline({
     scrollTrigger: {
@@ -33,43 +35,44 @@ export function animate(section, chapter) {
     },
   })
     .to("#reunion", { autoAlpha: 1, duration: 30 })
-    .to("#reunion h2", { autoAlpha: 1, y: "5vh", duration: 30 })
-    .to("#reunion h2", { autoAlpha: 0, duration: 30 })
+    .to("#reunion h2", { autoAlpha: 1, scale: 1, duration: 30 })
+    .to("#reunion h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
     .to(".stormtroopers51, .stormtroopers52, .stormtroopers53, .stormtroopers54", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".grogu5", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".din5", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".boba5", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".din5", { x: "70vw", rotation: 20, duration: 30 })
-    .to(".boba5", { x: "55vw", rotation: 20, duration: 30 })
+    .to(".boba5", { x: "55vw", rotation: 20, duration: 30 }, "<5" )
     .set(".din5 img", { xPercent: -20 })
     .set(".boba5 img", { xPercent: -20 })
-    .to({}, { duration: 5 })
+    .to({}, { duration: 50 })
     .set(".din5 img", { xPercent: 0 })
     .set(".boba5 img", { xPercent: 0 })
-    .to({}, { duration: 5 })
+    .set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: -66.666 })
+    .to({}, { duration: 50 })
     .set(".din5 img", { xPercent: -20 })
     .set(".boba5 img", { xPercent: -20 })
-    .to({}, { duration: 5 })
+    .set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: -33.333 })
+    .to({}, { duration: 50 })
     .to(".din5", { rotation: 20, duration: 30 })
     .to(".boba5", { rotation: 20, duration: 30 }, "+=1" )
     .set(".din5 img", { xPercent: 0 })
     .set(".boba5 img", { xPercent: 0 })
+    .set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: -66.666 })
     .to(".din5", { y: "20vh", rotation: 0, duration: 30 })
     .to(".boba5", { y: "20vh", rotation: 0, duration: 30 }, "<" )
     .set(".din5 img", { xPercent: -40 })
     .set(".boba5 img", { xPercent: -40 })
-    .to({}, { duration: 5 })
+    .to({}, { duration: 50 })
     .set(".din5 img", { xPercent: -60 })
     .set(".boba5 img", { xPercent: -60 })
-    .to({}, { duration: 5 })
+    .set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: -33.333 })
+    .to({}, { duration: 50 })
+    .to("#reunion p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
+    .to(".stormtroopers51, .stormtroopers52, .stormtroopers53, .stormtroopers54", { rotation: 90, duration: 30 })
     .set(".din5 img", { xPercent: -40 })
     .set(".boba5 img", { xPercent: -40 })
-    .to("#reunion p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
-    .to(".stormtroopers51", { rotation: 90, duration: 30 })
-    .to(".stormtroopers52", { rotation: 90, duration: 30 }, "<" )
-    .to(".stormtroopers53", { rotation: 90, duration: 30 }, "<" )
-    .to(".stormtroopers54", { rotation: 90, duration: 30 }, "<" )
-    .set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: -50 })
+    .set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: 0 })
     .set(".stormtroopers51, .stormtroopers52, .stormtroopers53, .stormtroopers54", { rotation: 0 })
     .to("#reunion p:first-of-type", { autoAlpha: 0, duration: 30 })
     .set(".din5 img", { xPercent: -80 })
@@ -78,6 +81,12 @@ export function animate(section, chapter) {
     .to("#reunion p:last-of-type", { autoAlpha: 1, y: "10vh", duration: 30 } )
     .to(".din5", { x: "85vw", duration: 30 })
     .to(".grogu5", { x: "-20vw", y: "-6vh", duration: 30 }, "<" )
+    .to(".heart53", { autoAlpha: 1, scale: 1, y: "-7vh", x: "1.5vw", duration: 30 })
+    .to(".heart52", { autoAlpha: 1, scale: 1, y: "-4vh", x: "-1.5vw", duration: 30 }, "<5" )
+    .to(".heart51", { autoAlpha: 1, scale: 1, y: "-10vh", x: "1vw", duration: 30 }, "<5" )
+    .to(".heart53", { autoAlpha: 0, scale: 0, duration: 30 },"-=10" )
+    .to(".heart52", { autoAlpha: 0, scale: 0, duration: 30 },"-=10" )
+    .to(".heart51", { autoAlpha: 0, scale: 0, duration: 30 },"-=15" )
     .to({}, { duration: 50 })
     .to("#reunion", { autoAlpha: 0, duration: 200 });
 }

@@ -22,7 +22,6 @@ export function animate(section, chapter) {
   gsap.set(".tatooine", { scale: 0 });
   gsap.set(".ship", { scale: 0 });
   gsap.set(".ship img", { xPercent: -50 });
-
  
   gsap.timeline({
     scrollTrigger: {
@@ -44,7 +43,6 @@ export function animate(section, chapter) {
     .to(".mandalore", { scale: 0, duration: 200 }, "<" )
     .to(".ship", { x: "20vw", duration: 200 },"-=5" )
     .to(".ship", { y: "5vh", scale: 0, duration: 200 },"-=5" )
-    .to(".tatooine", { scale: 1, duration: 200 },"<5" )
-    .to(".tatooine", { scale: 10, duration: 200 },"-=5" )
+    .to(".tatooine", { scale: 20, duration: 200 },"<5" )
     .to("#intro", { autoAlpha: 0, duration: 200 }, "<");
  }

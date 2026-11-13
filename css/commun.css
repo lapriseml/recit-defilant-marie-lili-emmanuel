@@ -33,13 +33,13 @@ h2 {
     padding-top: 5vh;
     text-align: center;
     font-family: "Star Jedi", sans-serif;
-    font-size: clamp(35px, 5vw, 70px);
+    font-size: clamp(35px, 5vw, 100px);
 }
 
 p {
     padding: 2vh 2vw;
     font-family: Arial, "Helvetica Neue", sans-serif;
-    font-size: clamp(16px, 2.5vw, 30px);
+    font-size: clamp(16px, 2.5vw, 50px);
 }
 
 /* #monstre, #sos, #fin {
