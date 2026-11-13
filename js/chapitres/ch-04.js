@@ -15,12 +15,11 @@ export function animate(section, chapter) {
   // section.querySelector(".foret")
   
   gsap.set("#sos", { autoAlpha: 0 });
-  gsap.set("#sos h2", { autoAlpha: 0 });
-  gsap.set("#sos p:first-of-type", { autoAlpha: 0, y: "0vw", x: "0vw" });
-  gsap.set("#sos p:last-of-type", { autoAlpha: 0, y: "0vw", x:  "0vw" });
- 
+  gsap.set("#sos h2", { autoAlpha: 0, scale: 1.5 });
+  gsap.set("#sos p:first-of-type", { autoAlpha: 0 });
+  gsap.set("#sos p:last-of-type", { autoAlpha: 0 });
   gsap.set(".din4", { autoAlpha: 0 });
-  gsap.set(".boba4", { autoAlpha: 0, scaleX: -1 });
+  gsap.set(".boba4", { autoAlpha: 0 });
  
   gsap.timeline({
     scrollTrigger: {
@@ -32,11 +31,13 @@ export function animate(section, chapter) {
     },
   })
     .to("#sos", { autoAlpha: 1, duration: 30 })
-    .to("#sos h2", { autoAlpha: 1, y: "10vw", duration: 30 })
-    .to("#sos h2", { autoAlpha: 0, duration: 30 })
-    .to("#sos p:first-of-type", { autoAlpha: 1, y: "10vw", duration: 30 }, "+=0.5" )
+    .to("#sos h2", { autoAlpha: 1, scale: 1, duration: 30 })
+    .to("#sos h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
+    .to("#sos p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
     .to(".din4", { autoAlpha: 1, duration: 30 })
     .to(".boba4", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".din4", { x: "70vw", duration: 30 })
+    .set(".boba4", { scaleX: -1 })
     .set(".din4 img", { xPercent: -25 })
     .to({}, { duration: 50 })
     .set(".din4 img", { xPercent: -50})

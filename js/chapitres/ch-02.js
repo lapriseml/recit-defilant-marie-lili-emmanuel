@@ -15,10 +15,9 @@ export function animate(section, chapter) {
   // section.querySelector(".foret")
  
   gsap.set("#monstre", { autoAlpha: 0 });
-  gsap.set("#monstre h2", { autoAlpha: 0 });
-  gsap.set("#monstre p:first-of-type", { autoAlpha: 0, y: "0vw", x: "0vw" });
-  gsap.set("#monstre p:last-of-type", { autoAlpha: 0, y: "0vw", x:  "0vw" });
- 
+  gsap.set("#monstre h2", { autoAlpha: 0, scale: 1.5 });
+  gsap.set("#monstre p:first-of-type", { autoAlpha: 0 });
+  gsap.set("#monstre p:last-of-type", { autoAlpha: 0 });
   gsap.set(".din2", { autoAlpha: 0 });
   gsap.set(".grogu2", { autoAlpha: 0 });
   gsap.set(".monstre2", { autoAlpha: 0 });
@@ -33,15 +32,15 @@ export function animate(section, chapter) {
     },
   })
     .to("#monstre", { autoAlpha: 1, duration: 30 })
-    .to("#monstre h2", { autoAlpha: 1, y: "10vw", duration: 30 })
-    .to("#monstre h2", { autoAlpha: 0, duration: 30 })
-    .to("#monstre p:first-of-type", { autoAlpha: 1, y: "10vw", duration: 30 }, "+=0.5" )
+    .to("#monstre h2", { autoAlpha: 1, scale: 1, duration: 30 })
+    .to("#monstre h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
+    .to("#monstre p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
     .to(".din2", { autoAlpha: 1, duration: 30 })
     .to(".grogu2", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".monstre2", { autoAlpha: 1, duration: 30 }, "<" )
-    .to(".monstre2", { x: "-100vw", duration: 30 })
+    .to(".monstre2", { x: "-110vw", duration: 30 })
     .to("#monstre p:first-of-type", { autoAlpha: 0, duration: 30 })
-    .to("#monstre p:last-of-type", { autoAlpha: 1, y: "-10vw", duration: 30 })
+    .to("#monstre p:last-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
     .set(".din2 img", { xPercent: -33.333 })
     .set(".grogu2 img", { xPercent: -50})
     .set(".monstre2 img", { xPercent: -33.333 })
