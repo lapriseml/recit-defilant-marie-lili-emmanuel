@@ -6,3 +6,82 @@
     background-size: cover;
     background-position: center;
 }
+
+#fin h2 {
+    width: 50vw;
+    position: absolute;
+    top: 35vh;
+    left: 25vw;
+}
+
+#fin p {
+    width: 100vw;
+    position: absolute;
+    top: 1vh;
+    text-align: center;
+}
+
+.din6 {
+    position: absolute;
+    width: 20vw;
+    max-width: 350px;
+    bottom: 25vh;
+    right: 15vw;
+}
+
+.din6 img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+}
+
+.grogu6 {
+    position: absolute;
+    width: 10vw;
+    max-width: 150px;
+    bottom: 25vh;
+    left: 20vw;
+}
+
+.grogu6 img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+}
+
+.frog6 {
+    position: absolute;
+    width: 10vw;
+    max-width: 150px;
+    bottom: 35vh;
+    left: 32vw;
+}
+
+.frog6 img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+}
+
+@keyframes loop {
+  0%,  100% { transform: translateY(0%) }
+  10% { transform: translateY(-50%) }
+  20% { transform: translateY(0%) }
+  30% { transform: translateY(-50%) }
+  40% { transform: translateY(0%) }
+  50% { transform: translateY(-50%) }
+  60% { transform: translateY(0%) }
+  70% { transform: translateY(-50%) }
+  80% { transform: translateY(0%) }
+  90% { transform: translateY(-50%) }
+}
+
+.frog6 {
+  animation: loop 2s ease-in-out infinite;
+  animation-timeline: scroll();
+  animation-range: 85% 100%;
+  animation-iteration-count: 1;
+}
