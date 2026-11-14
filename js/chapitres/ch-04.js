@@ -44,6 +44,8 @@ export function animate(section, chapter) {
     .set(".boba4 img", { xPercent: -25 })
     .to({}, { duration: 50 })
     .set(".boba4 img", { xPercent: -50 })
+    .to("#sos p:first-of-type", { autoAlpha: 0, duration: 30 })
+    .to("#sos p:last-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
     .to({}, { duration: 50 })
     .set(".din4 img", { xPercent: -75 })
     .set(".boba4 img", { xPercent: -75 })
