@@ -56,7 +56,7 @@ if (section1) {
   ch01.animate(section1);
 }
 
-const section2 = document.querySelector("#enlevement");
+const section2 = document.querySelector("#monstre");
  
 if (section2) {
   ch02.animate(section2);
@@ -78,4 +78,10 @@ const section5 = document.querySelector("#reunion");
 
 if (section5) {
   ch05.animate(section5);
+}
+
+const section6 = document.querySelector("#fin");
+
+if (section6) {
+  ch06.animate(section6);
 }
