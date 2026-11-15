@@ -31,7 +31,7 @@ export function animate(section, chapter) {
     .to("#fin", { autoAlpha: 1, duration: 30 })
     .to("#fin h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#fin h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
-    .to("#fin p:first-of-type", { autoAlpha: 1, y: "10vh", duration: 30 })
+    .to("#fin p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
     .to({}, { duration: 200 })
     .to("#fin", { autoAlpha: 0, duration: 50 });
 }
