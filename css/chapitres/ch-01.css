@@ -10,24 +10,28 @@
  
 #rencontre h2 {
     width: 50vw;
+    height: 50vh;
     position: absolute;
-    top: 35vh;
-    left: 75vw;
+    top: 25vh;
+    left: 25vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
  
 #rencontre p:first-of-type {
     width: 75vw;
     position: absolute;
-    top: 5vh;
-    right: 110vw;
+    top: 2vh;
+    left: 12.5vw;
     text-align: center;
 }
  
 #rencontre p:last-of-type {
     width: 75vw;
     position: absolute;
-    top: 5vh;
-    right: 10vw;
+    top: 2vh;
+    right: 12.5vw;
     text-align: center;
 }
 
@@ -51,7 +55,7 @@
 .din1 {
     position: absolute;
     width: 30vw;
-    max-width: 450px;
+    max-width: 400px;
     aspect-ratio: 1 / 1;
     bottom: 10vh;
     left: 15vw;
