@@ -9,15 +9,20 @@
 
 #fin h2 {
     width: 50vw;
+    height: 50vh;
     position: absolute;
-    top: 35vh;
+    top: 25vh;
     left: 25vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 #fin p {
-    width: 100vw;
+    width: 90vw;
+    left: 5vw;
     position: absolute;
-    top: 1vh;
+    top: 2vh;
     text-align: center;
 }
 
