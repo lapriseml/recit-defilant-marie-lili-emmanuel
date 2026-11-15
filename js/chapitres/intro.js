@@ -43,6 +43,6 @@ export function animate(section, chapter) {
     .to(".mandalore", { scale: 0, duration: 200 }, "<" )
     .to(".ship", { x: "20vw", duration: 200 },"-=5" )
     .to(".ship", { y: "5vh", scale: 0, duration: 200 },"-=5" )
-    .to(".tatooine", { scale: 20, duration: 200 },"<5" )
+    .to(".tatooine", { scale: 20, duration: 1000 },"<5" )
     .to("#intro", { autoAlpha: 0, duration: 200 }, "<");
  }
