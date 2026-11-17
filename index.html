@@ -24,25 +24,12 @@
       @pointerup="stopDrag"
       @pointercancel="stopDrag"
       :style="{ left: (progress * 100) + '%' }">
-      <!--
-      <nav class="chapitres-nav" aria-label="Chapitres">
-        <ol>
-          <li v-for="(chapter, index) in chapters" :key="chapter.id">
-            <a :href="'#' + chapter.id"
-              :class="{ actif: index === activeIndex }"
-              :aria-current="index === activeIndex ? 'step' : null"
-              @click.prevent="goTo(chapter.id)">
-              {{ chapter.titre }}
-            </a>
-          </li>
-        </ol>
-      </nav>
-      -->
+
     </div>
 
     <!-- Intro : Marie-Lili -->
     <section class="chapitre" id="intro">
-      <div id="particles-js"></div>
+      <div id="particles-intro"></div>
       <p>Il y a bien longtemps, dans une galaxie lointaine, très lointaine...</p>
       <h1>STAR WARS</h1>
       <!-- Le média : au temps 2, createMedia() le retournera -->
@@ -240,6 +227,17 @@
           <img src="./assets/images/ch-06/frog6.png" alt="">
         </div>
         
+      </div>
+    </section>
+
+    <!-- Outro : Marie-Lili -->
+    <section class="chapitre" id="outro">
+      <div id="particles-outro"></div>
+      <div class="outro">
+        <div class="text">
+          <h1>CRÉDITS</h1>
+          <p>Programmation:<br>Marie-Lili Laprise<br>Programmation:<br>Emmanuel Ricard<br>Médias:<br>Deepai.org<br>Musique/sons:<br>?</p>
+        </div>
       </div>
     </section>
 
