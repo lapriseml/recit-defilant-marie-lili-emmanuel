@@ -1,0 +1,49 @@
+/* Outro : Marie-Lili */
+
+#outro {
+    background-color: black;
+    position: relative;
+}
+
+.outro {
+    position: absolute;
+    height: 85vh;
+    width: 75vw;
+    top: 15vh;
+    left: 12.55vw;
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0%,
+        black 30%,
+        black 100%
+    );
+}
+
+.text {
+    position: relative;
+}
+
+#outro h1 {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    font-family: Arial, "Helvetica Neue", sans-serif;
+    font-size: clamp(16px, 5vw, 75px);
+    color: #ffd54e;
+    transform: rotateX(65deg);
+}
+
+#outro p {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    font-family: Arial, "Helvetica Neue", sans-serif;
+    color: #ffd54e;
+    font-size: clamp(16px, 5vw, 75px);
+    transform: rotateX(65deg);
+}
+
+#particles-outro {
+    width: 100vw;
+    height: 100vh;
+}
