@@ -4,9 +4,22 @@ La barre de défilement (un point par chapitre) qui avance en même temps que l'
 
 FigJam: *https://www.figma.com/board/RtwaDd8IguQ8HcUDjn0ONg/Sans-titre?node-id=0-1&t=8bxQquX5EAbtbXBs-1*
 
+Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.) J'ai complété le storyboard et le cahier de charge afin de respecter l'échéancier
+Quelle a été ma principale difficulté et comment je l'ai surmontée? J'ai eu beaucoup de difficultés avec les images mais j'ai réussi à surmonter en payant deepai 
+Qu'est-ce que j'ai appris que je ne savais pas avant? Comment faire le git fetch et merge
+Quelle est ma prochaine étape concrète? Créer l'arborescence du récit
+Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et ensuite je crée tous les spritesheet dans figma moi-même
+
 
 Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.) J'ai créé l'arborescence du récit défilant
 Quelle a été ma principale difficulté et comment je l'ai surmontée? J'ai eu beaucoup de difficultés avec les différentes branches et pull requests mais j'ai réussi à surmonter avec de la persévérance et de l'entêtement
 Qu'est-ce que j'ai appris que je ne savais pas avant? Animer avec anim.js, comme j'avais appris gsap auparavant
-Quelle est ma prochaine étape concrète? Avancer le récit défilant
-Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui ai demandé de générer des personnages star wars en style de livre pour enfants avec des fonds blancs pour pouvoir les enlever
+Quelle est ma prochaine étape concrète? Avancer les animations du récit défilant
+Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et ensuite je crée tous les spritesheet dans figma moi-même
+
+
+Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.) J'ai avancé énormément d'animations, crée le vue.js, commencé le SplitText
+Quelle a été ma principale difficulté et comment je l'ai surmontée? J'ai énormément de misère avec le SplitText et je n'ai toujours pas réussi à la surmonter
+Qu'est-ce que j'ai appris que je ne savais pas avant? Vue.js car je ne le comprenais clairement pas l'année passée 
+Quelle est ma prochaine étape concrète? Finir le SplitText
+Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et ensuite je crée tous les spritesheet dans figma moi-même
