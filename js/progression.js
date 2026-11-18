@@ -1,9 +1,6 @@
-// js/navigation.js : le composant Vue (Options API)
-// Barre de progression + navigateur de chapitres
-
-export function createNavigation(chapters) {
+export function createProgressBar(chapters) {
     Vue.createApp({
-        // 1. Les données : ce qui peut changer
+        // 1. Les données : ce qui peuvent changer
         data() {
             return {
                 chapters: chapters, // la liste reçue de main.js
@@ -74,5 +71,5 @@ export function createNavigation(chapters) {
             });
             this.updateScroll();
         },
-    }).mount("#navigation");
+    }).mount("#progression");
 }
