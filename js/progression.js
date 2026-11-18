@@ -1,4 +1,8 @@
+<<<<<<<< HEAD:js/progression.js
 export function createProgressBar(chapters) {
+========
+export function createNavigation(chapters) {
+>>>>>>>> main:js/navigation.js
     Vue.createApp({
         // 1. Les données : ce qui peuvent changer
         data() {
@@ -9,7 +13,7 @@ export function createProgressBar(chapters) {
                 dragging: false,
             };
         },
-
+ 
     // 2. Les méthodes : les actions
     methods: {
         goTo(id) {
@@ -18,11 +22,11 @@ export function createProgressBar(chapters) {
                 behavior: reduced ? "auto" : "smooth",
             });
         },
-
+ 
         updateScroll() {
             const max = document.documentElement.scrollHeight - window.innerHeight;
             this.progress = max > 0 ? window.scrollY / max : 0;
-
+ 
             // Le chapitre actif : le dernier dont le haut
             // a dépassé le milieu de l'écran
             const middle = window.innerHeight / 2;
@@ -33,37 +37,8 @@ export function createProgressBar(chapters) {
                 }
             });
         },
-
-        //copilot :
-        startDrag(event) {
-            this.dragging = true;
-            event.currentTarget.setPointerCapture(event.pointerId);
-            this.updateScrollFromPointer(event);
-        },
-
-        drag(event) {
-            if (this.dragging) {
-                this.updateScrollFromPointer(event);
-            }
-        },
-
-        stopDrag() {
-            this.dragging = false;
-        },
-
-        updateScrollFromPointer(event) {
-            const percentage = Math.max(
-                0,
-                Math.min(1, event.clientX / window.innerWidth)
-            );
-
-            const maxScroll =
-                document.documentElement.scrollHeight - window.innerHeight;
-
-            window.scrollTo(0, percentage * maxScroll);
-            },  //fin copilot
     },
-
+ 
         // 3. Au démarrage du composant (à copier tel quel)
         mounted() {
             window.addEventListener("scroll", this.updateScroll, {

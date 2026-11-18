@@ -8,23 +8,21 @@ import * as ch06 from "./chapitres/ch-06.js";
 import * as ch07 from "./chapitres/outro.js";
 import { createProgressBar } from "./progression.js";
 import { createNavigation } from "./navigation.js";
-
+ 
 const sections = document.querySelectorAll(".chapitre");
-
+ 
 // Une liste { id, titre } faite à partir des sections du HTML
 const chapters = Array.from(sections).map((section) => ({
   id: section.id,
   titre: section.querySelector("h2, h1").textContent,
 }));
-
 createProgressBar(chapters);
 createNavigation(chapters);
-
+ 
 gsap.registerPlugin(ScrollTrigger);
-
+ 
 // Dans le même ordre que les sections du HTML
 const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06, ch07];
-
 sections.forEach((section, index) => {
   chapterModules[index].animate(section);
 });
