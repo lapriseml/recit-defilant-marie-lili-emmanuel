@@ -37,7 +37,7 @@ export function animate(section, chapter) {
     .to("#reunion", { autoAlpha: 1, duration: 30 })
     .to("#reunion h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#reunion h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
-    .to(".stormtroopers51, .stormtroopers52, .stormtroopers53, .stormtroopers54", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".stormtroopers51, .stormtroopers52, .stormtroopers53, .stormtroopers54", { autoAlpha: 1, duration: 30 })
     .to(".grogu5", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".din5", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".boba5", { autoAlpha: 1, duration: 30 }, "<" )

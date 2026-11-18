@@ -19,18 +19,18 @@
 }
 
 #sos p:first-of-type {
-    width: 75vw;
+    width: 50vw;
     position: absolute;
     top: 2vh;
-    left: 12.5vw;
+    left: 9vw;
     text-align: center;
 }
 
 #sos p:last-of-type {
-    width: 75vw;
+    width: 50vw;
     position: absolute;
     top: 2vh;
-    left: 12.5vw;
+    left: 9vw;
     text-align: center;
 }
 
