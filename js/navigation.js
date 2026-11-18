@@ -9,7 +9,7 @@ export function createNavigation(chapters) {
                 dragging: false,
             };
         },
- 
+
     // 2. Les méthodes : les actions
     methods: {
         goTo(id) {
@@ -18,11 +18,11 @@ export function createNavigation(chapters) {
                 behavior: reduced ? "auto" : "smooth",
             });
         },
- 
+
         updateScroll() {
             const max = document.documentElement.scrollHeight - window.innerHeight;
             this.progress = max > 0 ? window.scrollY / max : 0;
- 
+
             // Le chapitre actif : le dernier dont le haut
             // a dépassé le milieu de l'écran
             const middle = window.innerHeight / 2;
@@ -34,7 +34,7 @@ export function createNavigation(chapters) {
             });
         },
     },
- 
+
         // 3. Au démarrage du composant (à copier tel quel)
         mounted() {
             window.addEventListener("scroll", this.updateScroll, {
@@ -43,4 +43,3 @@ export function createNavigation(chapters) {
             this.updateScroll();
         },
     }).mount("#navigation");
-}
