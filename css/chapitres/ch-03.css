@@ -71,9 +71,8 @@
 
 .stormtroopers31 {
     position: absolute;
-    width: 30vw;
-    max-width: 400px;
-    aspect-ratio: 1 / 1;
+    width: 40vw;
+    max-width: 500px;
     bottom: 10vh;
     right: 2vw;
     overflow: clip;
@@ -89,9 +88,8 @@
 
 .stormtroopers32 {
     position: absolute;
-    width: 30vw;
-    max-width: 400px;
-    aspect-ratio: 1 / 1;
+    width: 40vw;
+    max-width: 500px;
     bottom: 10vh;
     right: 12vw;
     overflow: clip;
@@ -107,9 +105,8 @@
 
 .stormtroopers33 {
     position: absolute;
-    width: 30vw;
-    max-width: 400px;
-    aspect-ratio: 1 / 1;
+    width: 40vw;
+    max-width: 500px;
     bottom: 10vh;
     right: 22vw;
     overflow: clip;
@@ -125,9 +122,8 @@
 
 .stormtroopers34 {
     position: absolute;
-    width: 30vw;
-    max-width: 400px;
-    aspect-ratio: 1 / 1;
+    width: 40vw;
+    max-width: 500px;
     bottom: 10vh;
     right: 32vw;
     overflow: clip;
