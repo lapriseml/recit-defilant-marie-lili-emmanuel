@@ -2,7 +2,7 @@
 
 @font-face {
   font-family: "Star Wars";
-  src: url("/assets/fonts/SF\ Distant\ Galaxy\ Outline.ttf") format("truetype");
+  src: url("../../assets/fonts/SF\ Distant\ Galaxy\ Outline.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -17,7 +17,7 @@
     gap: 2rem;
 }
 
-#particles-js {
+#particles-intro {
     width: 100vw;
     height: 100vh;
 }
