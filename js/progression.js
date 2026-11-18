@@ -1,8 +1,4 @@
-<<<<<<<< HEAD:js/progression.js
 export function createProgressBar(chapters) {
-========
-export function createNavigation(chapters) {
->>>>>>>> main:js/navigation.js
     Vue.createApp({
         // 1. Les données : ce qui peuvent changer
         data() {
