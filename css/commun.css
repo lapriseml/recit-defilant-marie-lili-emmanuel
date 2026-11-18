@@ -80,6 +80,32 @@ p {
   cursor: grabbing;
 }
 
+.chapitres-nav {
+    height: 50vh;
+    position: fixed;
+    top: 50%;
+    right: 1rem;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+.chapitres-nav ol {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: space-between;
+}
+
+.chapitres-nav a.actif {
+    font-weight: 900;
+    color: var(--accent);
+}
+
+a {
+    text-decoration: none;
+}
+
 /* #monstre, #sos, #fin {
     display: none;
 }

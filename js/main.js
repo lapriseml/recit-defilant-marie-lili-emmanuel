@@ -7,6 +7,7 @@ import * as ch05 from "./chapitres/ch-05.js";
 import * as ch06 from "./chapitres/ch-06.js";
 import * as ch07 from "./chapitres/outro.js";
 import { createProgressBar } from "./progression.js";
+import { createNavigation } from "./navigation.js";
 
 const sections = document.querySelectorAll(".chapitre");
 
@@ -17,6 +18,7 @@ const chapters = Array.from(sections).map((section) => ({
 }));
 
 createProgressBar(chapters);
+createNavigation(chapters);
 
 gsap.registerPlugin(ScrollTrigger);
 

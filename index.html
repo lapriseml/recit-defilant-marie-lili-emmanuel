@@ -27,6 +27,21 @@
 
     </div>
 
+    <div id="navigation" v-cloak>
+      <nav class="chapitres-nav" aria-label="Chapitres">
+        <ol>
+          <li v-for="(chapter, index) in chapters" :key="chapter.id">
+            <a :href="'#' + chapter.id"
+            :class="{ actif: index === activeIndex }"
+            :aria-current="index === activeIndex ? 'step' : null"
+            @click.prevent="goTo(chapter.id)">
+            {{ chapter.titre }}
+            </a>
+          </li>
+        </ol>
+      </nav>
+    </div>
+
     <!-- Intro : Marie-Lili -->
     <section class="chapitre" id="intro">
       <div id="particles-intro"></div>
