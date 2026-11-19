@@ -64,20 +64,20 @@ p {
 }
 
 .progression-image {
-  position: fixed;
-  top: 1.5vh;
-  height: 3vh;
-  transform: translate(-50%, -50%);
-  z-index: 10;
-  /*copilot*/
-  cursor: grab;
-  touch-action: none;
-  user-select: none;
-  -webkit-user-drag: none;
+    position: fixed;
+    top: 1.5vh;
+    height: 3vh;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    /*copilot*/
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-drag: none;
 }
 
 .progression-image:active {
-  cursor: grabbing;
+    cursor: grabbing;
 }
 
 .chapitres-nav {

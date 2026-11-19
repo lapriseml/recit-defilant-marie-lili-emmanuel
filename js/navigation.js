@@ -45,3 +45,4 @@ export function createNavigation(chapters) {
             this.updateScroll();
         },
     }).mount("#navigation");
+}
