@@ -1,3 +1,5 @@
+/* Navigation : Emmanuel */
+
 export function createNavigation(chapters) {
     Vue.createApp({
         // 1. Les données : ce qui peut changer

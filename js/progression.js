@@ -1,3 +1,5 @@
+/* Progression : Marie-Lili */
+
 export function createProgressBar(chapters) {
     Vue.createApp({
         // 1. Les données : ce qui peuvent changer
