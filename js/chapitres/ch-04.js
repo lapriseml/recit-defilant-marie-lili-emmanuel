@@ -14,22 +14,25 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
   
-  gsap.set("#sos", { autoAlpha: 0 });
-  gsap.set("#sos h2", { autoAlpha: 0, scale: 1.5 });
-  gsap.set("#sos p:first-of-type", { autoAlpha: 0 });
-  gsap.set("#sos p:last-of-type", { autoAlpha: 0 });
-  gsap.set(".din4", { autoAlpha: 0 });
-  gsap.set(".boba4", { autoAlpha: 0 });
- 
-  gsap.timeline({
-    scrollTrigger: {
-      trigger: "#sos",
-      start: "top top",
-      end: "+1500%",
-      pin: true,
-      scrub: 1,
-    },
-  })
+  const mm = gsap.matchMedia();
+
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.set("#sos", { autoAlpha: 0 });
+    gsap.set("#sos h2", { autoAlpha: 0, scale: 1.5 });
+    gsap.set("#sos p:first-of-type", { autoAlpha: 0 });
+    gsap.set("#sos p:last-of-type", { autoAlpha: 0 });
+    gsap.set(".din4", { autoAlpha: 0 });
+    gsap.set(".boba4", { autoAlpha: 0 });
+  
+    gsap.timeline({
+      scrollTrigger: {
+        trigger: "#sos",
+        start: "top top",
+        end: "+1500%",
+        pin: true,
+        scrub: 1,
+      },
+    })
     .to("#sos", { autoAlpha: 1, duration: 30 })
     .to("#sos h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#sos h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
@@ -54,4 +57,24 @@ export function animate(section, chapter) {
     .to(".din4, .boba4", { y: "-100vh", x: "100vw", duration: 50 })
     .to({}, { duration: 50 })
     .to("#sos", { autoAlpha: 0, duration: 200 });
+  });
+
+  mm.add("(prefers-reduced-motion: reduce)", () => {
+    gsap.timeline({
+      scrollTrigger: {
+        trigger: "#sos",
+        start: "top top",
+        end: "+500%",
+        pin: true,
+        scrub: 1,
+      },
+    })
+    .set("#sos h2", { autoAlpha: 0 })
+    .set("#sos p:first-of-type", { y: "5vh" })
+    .set("#sos p:last-of-type", { y: "20vh" })
+    .set(".din4", { x: "70vw" })
+    .set(".din4 img", { xPercent: -25 })
+    .set(".boba4", { scaleX: -1 })
+    .set(".boba4 img", { xPercent: -50 });
+  });
 }
