@@ -17,6 +17,7 @@ const chapters = Array.from(sections).map((section) => ({
 }));
 createProgressBar(chapters);
 createNavigation(chapters);
+
  
 gsap.registerPlugin(ScrollTrigger, SplitText);
  
