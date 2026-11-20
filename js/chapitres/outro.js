@@ -15,15 +15,13 @@ export function animate(section, chapter) {
   // section.querySelector(".foret")
  
   particlesJS.load("particles-outro", "data/particlesjs-config.json");
-  
-
-  const title = SplitText.create("#outro h1", { type: "chars" });
-  const lines = SplitText.create("#outro p", { type: "lines" });
-  const text = document.querySelector(".text");
 
   gsap.set("#outro", { autoAlpha: 0 });
-  gsap.set(text, { y: "50vh" });
 
+  const text = SplitText.create(".text", {
+    type: "lines",
+    mask: "lines",
+  });
 
   gsap.timeline({
     scrollTrigger: {
@@ -34,18 +32,14 @@ export function animate(section, chapter) {
       scrub: 1,
     },
   })
-    .to("#outro", { autoAlpha: 1, duration: 300 })
-    .to(text, { autoAlpha: 1, y: "-200vh", ease: "none",  duration: 200 })
+    .to("#outro", { autoAlpha: 1, duration: 30 })
 
-    .from(title.chars, { y: 20, stagger: 0.04, duration: 0.7 })
-    .from(lines.lines, { y: 20, stagger: 0.08, duration: 0.8 })
-
-
+    .from(text.lines, {
+      yPercent: 100,
+      stagger: 0.2,
+      duration: 30,
+    })
     
-    .to({}, { duration: 200 })
-    .to("#outro", { autoAlpha: 0, duration: 50 });
-  
-  
-
-
- }
+    .to({}, { duration: 50 })
+    .to("#outro", { autoAlpha: 0, duration: 200 });
+}
