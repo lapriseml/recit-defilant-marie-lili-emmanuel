@@ -1,7 +1,7 @@
 {
   "particles": {
     "number": {
-      "value": 600,
+      "value": 900,
       "density": {
         "enable": true,
         "value_area": 300
@@ -36,7 +36,7 @@
       }
     },
     "size": {
-      "value": 2,
+      "value": 3,
       "random": true,
       "anim": {
         "enable": false,
@@ -54,7 +54,7 @@
     },
     "move": {
       "enable": true,
-      "speed": 1,
+      "speed": 2,
       "direction": "bottom",
       "random": true,
       "straight": false,

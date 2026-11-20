@@ -1,3 +1,77 @@
+/* API Dataviz : Marie-Lili */
+
+export function observeOnce(element, callback, margin = "500px") {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      callback(entry.target);
+      observer.unobserve(entry.target);
+    });
+  }, { rootMargin: margin });
+  observer.observe(element);
+}
+
+const API = "https://api.open-meteo.com/v1/forecast?latitude=45.5017&longitude=-73.5673&current=temperature_2m,rain,snowfall,weather_code&timezone=America/Toronto";
+
+async function showWeather(section) {
+  let meteo;
+  const normalWeather = section.querySelectorAll(".weather-normal");
+  const snowWeather = section.querySelectorAll(".weather-snow");
+
+  try {
+    const response = await fetch(API);
+    const data = await response.json();
+    console.log(data);
+    const { rain, snowfall, weather_code } = data.current;
+    meteo = "rain"; // pour tester
+
+    /*if (snowfall > 0 || (weather_code >= 71 && weather_code <= 86)) {
+      meteo = "snow";
+    } else if (rain > 0 || (weather_code >= 51 && weather_code <= 82)) {
+      meteo = "rain";
+    } else {
+      meteo = "normal";
+    }*/
+
+  } catch (error) {
+    console.error(error);
+    meteo = "normal";
+  }
+
+  if (meteo === "snow") {
+    normalWeather.forEach((element) => element.hidden = true);
+    snowWeather.forEach((element) => element.hidden = false);
+    section.style.backgroundImage = "url('./assets/images/ch-06/fin-snow.webp')";
+    particlesJS.load("snow", "data/snow-config.json");
+    section.classList.remove("raining");
+  }
+
+  if (meteo === "rain") {
+    normalWeather.forEach((element) => element.hidden = false);
+    snowWeather.forEach((element) => element.hidden = true);
+    particlesJS.load("rain", "data/rain-config.json");
+    section.classList.add("raining");
+    section.classList.add("raining");
+
+    const lightning = section.querySelector("#lightning");
+    if (lightning) {
+      gsap.timeline({ repeat: -1, repeatDelay: gsap.utils.random(3, 7) })
+        .set(lightning, { opacity: 0 })
+        .to(lightning, { opacity: 1, duration: 0.03 })
+        .to(lightning, { opacity: 0.05, duration: 0.08 })
+        .to(lightning, { opacity: 0.85, duration: 0.04 })
+        .to(lightning, { opacity: 0, duration: 0.14 });
+    }
+  }
+
+  if (meteo === "normal") {
+    normalWeather.forEach((element) => element.hidden = false);
+    snowWeather.forEach((element) => element.hidden = true);
+    section.classList.remove("raining");
+  }
+}
+
+
 /* Chapitre 6 : Emmanuel */
 
 // Appelée par main.js pendant la construction de la section.
@@ -13,6 +87,8 @@ export function animate(section, chapter) {
   // Vos animations ici : IntersectionObserver, GSAP...
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
+
+  observeOnce(section, (el) => showWeather(el));
 
   const mm = gsap.matchMedia();
 
