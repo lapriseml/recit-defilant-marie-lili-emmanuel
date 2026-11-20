@@ -90,3 +90,9 @@
     animation-range: 85% 100%;
     animation-iteration-count: 1;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .frog6 {
+    animation: none;
+  }
+}
