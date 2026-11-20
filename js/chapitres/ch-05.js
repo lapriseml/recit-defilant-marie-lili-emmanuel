@@ -14,26 +14,29 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 
-  gsap.set("#reunion", { autoAlpha: 0 });
-  gsap.set("#reunion h2", { autoAlpha: 0, scale: 1.5 });
-  gsap.set("#reunion p:first-of-type", { autoAlpha: 0 });
-  gsap.set("#reunion p:last-of-type", { autoAlpha: 0 });
-  gsap.set(".din5", { autoAlpha: 0 });
-  gsap.set(".boba5", { autoAlpha: 0 });
-  gsap.set(".grogu5", { autoAlpha: 0 });
-  gsap.set(".stormtroopers51, .stormtroopers52, .stormtroopers53, .stormtroopers54", { autoAlpha: 0 });
-  gsap.set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: -33.333 });
-  gsap.set(".heart51, .heart52, .heart53", { autoAlpha: 0, scale: 0 });
+  const mm = gsap.matchMedia();
 
-  gsap.timeline({
-    scrollTrigger: {
-      trigger: "#reunion",
-      start: "top top",
-      end: "+1500%",
-      pin: true,
-      scrub: 1,
-    },
-  })
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.set("#reunion", { autoAlpha: 0 });
+    gsap.set("#reunion h2", { autoAlpha: 0, scale: 1.5 });
+    gsap.set("#reunion p:first-of-type", { autoAlpha: 0 });
+    gsap.set("#reunion p:last-of-type", { autoAlpha: 0 });
+    gsap.set(".din5", { autoAlpha: 0 });
+    gsap.set(".boba5", { autoAlpha: 0 });
+    gsap.set(".grogu5", { autoAlpha: 0 });
+    gsap.set(".stormtroopers51, .stormtroopers52, .stormtroopers53, .stormtroopers54", { autoAlpha: 0 });
+    gsap.set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: -33.333 });
+    gsap.set(".heart51, .heart52, .heart53", { autoAlpha: 0, scale: 0 });
+
+    gsap.timeline({
+      scrollTrigger: {
+        trigger: "#reunion",
+        start: "top top",
+        end: "+1500%",
+        pin: true,
+        scrub: 1,
+      },
+    })
     .to("#reunion", { autoAlpha: 1, duration: 30 })
     .to("#reunion h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#reunion h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
@@ -89,4 +92,28 @@ export function animate(section, chapter) {
     .to(".heart51", { autoAlpha: 0, scale: 0, duration: 30 },"-=15" )
     .to({}, { duration: 50 })
     .to("#reunion", { autoAlpha: 0, duration: 200 });
+  });
+
+  mm.add("(prefers-reduced-motion: reduce)", () => {
+    gsap.timeline({
+      scrollTrigger: {
+        trigger: "#reunion",
+        start: "top top",
+        end: "+500%",
+        pin: true,
+        scrub: 1,
+      },
+    })
+    .set("#reunion h2", { autoAlpha: 0 })
+    .set("#reunion p:first-of-type", { y: "5vh" })
+    .set("#reunion p:last-of-type", { y: "18vh" })
+    .set(".din5", { x: "80vw", y: "20vh" })
+    .set(".din5 img", { xPercent: -80 })
+    .set(".grogu5", { x: "-15vw", y: "-6vh" })
+    .set(".grogu5 img", {xPercent: -50 })
+    .set(".boba5", { autoAlpha: 0 })
+    .set(".heart51", { y: "2vh" })
+    .set(".heart52", { autoAlpha: 0 })
+    .set(".heart53", { autoAlpha: 0 });
+  });
 }
