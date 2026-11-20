@@ -1,12 +1,17 @@
 [
   {
-    "id": 0,
-    "titre": "La rencontre",
-    "texte": ["Il était une fois, dans une galaxie lointaine, un courageux chasseur de primes nommé Din Djarin, qui reçut la mission de capturer un mystérieux petit être appelé Grogu.", "Mais lorsqu’il rencontra cette adorable petite créature aux grandes oreilles, son cœur se remplit de tendresse et il décida de la protéger plutôt que de la livrer."],
-    "medias": [
-      { "type": "calque", "src": "assets/images/foret-avant.webp", "alt": "" }
-    ],
-    "responsable": ""
+    "id": "intro",
+    "numero": 0,
+    "titre": "STAR WARS",
+    "responsable": "Marie-Lili",
+    "texte": ["Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."],
+    "contenu": {
+      "images": [
+        { "src": "assets/images/intro/mandalore.webp", "alt": "Planète Mandalore" },
+        { "src": "assets/images/intro/tatooine.webp", "alt": "Planète Tatooine" },
+        { "src": "assets/images/intro/ship.webp", "alt": "Vaisseau" }
+      ]
+    }
   },
   {
     "id": 1,
@@ -53,4 +58,4 @@
     ],
     "responsable": ""
   }
-] 
+]

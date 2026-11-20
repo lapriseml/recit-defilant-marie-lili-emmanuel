@@ -19,18 +19,18 @@
 }
 
 #monstre p:first-of-type {
-    width: 50vw;
+    width: 75vw;
     position: absolute;
     top: 2vh;
-    left: 5vw;
+    left: 12.5vw;
     text-align: center;
 }
 
 #monstre p:last-of-type {
-    width: 50vw;
+    width: 75vw;
     position: absolute;
     top: 2vh;
-    left: 5vw;
+    left: 12.5vw;
     text-align: center;
 }
 

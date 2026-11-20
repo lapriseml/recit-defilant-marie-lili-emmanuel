@@ -14,23 +14,26 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 
-  gsap.set("#enlevement", { autoAlpha: 0 });
-  gsap.set("#enlevement h2", { autoAlpha: 0, scale: 1.5 });
-  gsap.set("#enlevement p:first-of-type", { autoAlpha: 0 });
-  gsap.set("#enlevement p:last-of-type", { autoAlpha: 0 });
-  gsap.set(".din3", { autoAlpha: 0 });
-  gsap.set(".grogu3", { autoAlpha: 0 });
-  gsap.set(".stormtroopers31, .stormtroopers32, .stormtroopers33, .stormtroopers34", { autoAlpha: 0, y: "-100vh" });
-  
-  gsap.timeline({
-    scrollTrigger: {
-      trigger: "#enlevement",
-      start: "top top",
-      end: "+1500%",
-      pin: true,
-      scrub: 1,
-    },
-  })
+  const mm = gsap.matchMedia();
+
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.set("#enlevement", { autoAlpha: 0 });
+    gsap.set("#enlevement h2", { autoAlpha: 0, scale: 1.5 });
+    gsap.set("#enlevement p:first-of-type", { autoAlpha: 0 });
+    gsap.set("#enlevement p:last-of-type", { autoAlpha: 0 });
+    gsap.set(".din3", { autoAlpha: 0 });
+    gsap.set(".grogu3", { autoAlpha: 0 });
+    gsap.set(".stormtroopers31, .stormtroopers32, .stormtroopers33, .stormtroopers34", { autoAlpha: 0, y: "-100vh" });
+    
+    gsap.timeline({
+      scrollTrigger: {
+        trigger: "#enlevement",
+        start: "top top",
+        end: "+1500%",
+        pin: true,
+        scrub: 1,
+      },
+    })
     .to("#enlevement", { autoAlpha: 1, duration: 30 })
     .to("#enlevement h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#enlevement h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
@@ -62,4 +65,24 @@ export function animate(section, chapter) {
     .to("#enlevement p:last-of-type", { autoAlpha: 1, y: "7vh", duration: 30 } )
     .to({}, { duration: 50 })
     .to("#enlevement", { autoAlpha: 0, duration: 200 });
+  });
+
+  mm.add("(prefers-reduced-motion: reduce)", () => {
+    gsap.timeline({
+      scrollTrigger: {
+        trigger: "#enlevement",
+        start: "top top",
+        end: "+500%",
+        pin: true,
+        scrub: 1,
+      },
+    })
+    .set("#enlevement h2", { autoAlpha: 0 })
+    .set("#enlevement p:first-of-type", { y: "5vh" })
+    .set("#enlevement p:last-of-type", { y: "18vh" })
+    .set(".din3 img", { xPercent: -75 })
+    .set(".grogu3", { x: "40vw", y: "-30vh" })
+    .set(".grogu3 img", { xPercent: -50 })
+    .set(".stormtroopers31, .stormtroopers32, .stormtroopers33, .stormtroopers34", { y: "-25vh" })
+  });
 }
