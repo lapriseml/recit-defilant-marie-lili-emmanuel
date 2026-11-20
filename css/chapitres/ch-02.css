@@ -42,6 +42,7 @@
     bottom: 10vh;
     left: 15vw;
     overflow: clip;
+    z-index: 10;
 }
 
 .din2 img {
@@ -59,6 +60,7 @@
     bottom: 12vh;
     left: 10vw;
     overflow: clip;
+    z-index: 5;
 }
 
 .grogu2 img {
