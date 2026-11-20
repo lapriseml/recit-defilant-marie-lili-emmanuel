@@ -29,7 +29,18 @@
 
     <div id="navigation" v-cloak>
 
-      <nav class="chapitres-nav" aria-label="Chapitres">
+      <button class="menu"
+        type="button"
+        :aria-expanded="menuOpen"
+        aria-controls="chapitres-nav"
+        aria-label="Navigation"
+        @click="menuOpen = !menuOpen">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="chapitres-nav" :class="{ opened: menuOpen }" aria-label="Chapitres">
         <ol>
           <li v-for="(chapter, index) in chapters" :key="chapter.id">
             <a :href="'#' + chapter.id"

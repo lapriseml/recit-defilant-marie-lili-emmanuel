@@ -27,7 +27,7 @@
     position: absolute;
     text-align: left;
     font-family: Arial, "Helvetica Neue", sans-serif;
-    color: #4bd5ee;
+    color: #4BD5EE;
     font-size: clamp(16px, 5vw, 75px);
 }
 
@@ -37,7 +37,7 @@
     text-align: center;
     font-size: clamp(50px, 15vw, 300px);
     font-family: "Star Wars", sans-serif;
-    color: #ffd54e;
+    color: #FFD54E;
 }
 
 .intro {
