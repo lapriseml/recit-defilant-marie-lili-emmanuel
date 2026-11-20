@@ -33,11 +33,11 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
-| Chapitres 1-3 | Emmanuel | Contenu, intégration, animations |
-| Chapitres 4-6 | Marie-Lili | Contenu, intégration, animations |
+| Chapitres 2-4-6 | Emmanuel | Contenu, intégration, animations |
+| Chapitres 1-3-5 | Marie-Lili | Contenu, intégration, animations |
 | Média animable 1 : Webp | Emmanuel | Préparation et intégration |
 | Média animable 2 : Webp | Marie-Lili | Préparation et intégration |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | [Prénom] | | Pas vu en classe.
+| Composant Vue : [navigateur de chapitres ou barre de progression] | Marie-Lili barre de progression, Emmanuel navigateur de chapitres. |
 | *Fetch* externe et dataviz | Emmanuel | |
 | Chargement des chapitres (JSON) | Marie-Lili | |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
@@ -76,8 +76,8 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
 Médias animables choisis :
 
-- Marie-Lili : image en calques, pour le chapitre 1-2-3
-- Emmanuel : image en calques, pour le chapitre 4-5-6
+- Marie-Lili : image en calques, pour le chapitre 1-3-5
+- Emmanuel : image en calques, pour le chapitre 2-4-6
 
 ## 8. Les choix technologiques
 
