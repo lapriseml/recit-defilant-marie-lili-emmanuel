@@ -1,7 +1,7 @@
 /* Chapitre 6 : Emmanuel */
 
 #fin {
-    background-image: url('/assets/images/ch-06/fin.jpg');
+    background-image: url('../../assets/images/ch-06/fin.webp');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -72,21 +72,21 @@
 }
 
 @keyframes loop {
-  0%,  100% { transform: translateY(0%) }
-  10% { transform: translateY(-50%) }
-  20% { transform: translateY(0%) }
-  30% { transform: translateY(-50%) }
-  40% { transform: translateY(0%) }
-  50% { transform: translateY(-50%) }
-  60% { transform: translateY(0%) }
-  70% { transform: translateY(-50%) }
-  80% { transform: translateY(0%) }
-  90% { transform: translateY(-50%) }
+    0%,  100% { transform: translateY(0%) }
+    10% { transform: translateY(-50%) }
+    20% { transform: translateY(0%) }
+    30% { transform: translateY(-50%) }
+    40% { transform: translateY(0%) }
+    50% { transform: translateY(-50%) }
+    60% { transform: translateY(0%) }
+    70% { transform: translateY(-50%) }
+    80% { transform: translateY(0%) }
+    90% { transform: translateY(-50%) }
 }
 
 .frog6 {
-  animation: loop 2s ease-in-out infinite;
-  animation-timeline: scroll();
-  animation-range: 85% 100%;
-  animation-iteration-count: 1;
+    animation: loop 2s ease-in-out infinite;
+    animation-timeline: scroll();
+    animation-range: 85% 100%;
+    animation-iteration-count: 1;
 }
