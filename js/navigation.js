@@ -8,13 +8,14 @@ export function createNavigation(chapters) {
                 chapters: chapters, // la liste reçue de main.js
                 activeIndex: 0,     // le chapitre à l'écran
                 progress: 0,        // de 0 à 1 : où en est-on dans la page
-                dragging: false,
+                menuOpen: false,
             };
         },
 
     // 2. Les méthodes : les actions
     methods: {
         goTo(id) {
+            this.menuOpen = false;
             const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
             document.getElementById(id).scrollIntoView({
                 behavior: reduced ? "auto" : "smooth",
