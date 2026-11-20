@@ -5,6 +5,11 @@
     position: relative;
 }
 
+#stars-outro {
+    width: 100vw;
+    height: 100vh;
+}
+
 .outro {
     position: absolute;
     height: 85vh;
@@ -41,9 +46,4 @@
     color: #FFD54E;
     font-size: clamp(16px, 5vw, 75px);
     transform: rotateX(65deg);
-}
-
-#particles-outro {
-    width: 100vw;
-    height: 100vh;
 }

@@ -14,7 +14,7 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
  
-  particlesJS.load("particles-intro", "data/particlesjs-config.json");
+  particlesJS.load("stars-intro", "data/stars-config.json");
 
   gsap.set("#intro p", { autoAlpha: 0 });
   gsap.set("#intro h1", { autoAlpha: 0, scale: 1.5 });
