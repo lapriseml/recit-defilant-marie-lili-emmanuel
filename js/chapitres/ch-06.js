@@ -32,7 +32,6 @@ async function showWeather(section) {
     } else {
       meteo = "sunny";
     }*/
-
   } catch (error) {
     console.error(error);
     meteo = "sunny";
@@ -54,24 +53,27 @@ async function showWeather(section) {
     section.querySelector("#aurora").hidden = true;
     section.classList.add("raining");
     particlesJS.load("rain", "data/rain-config.json");
-    const lightning = section.querySelector("#lightning");
-    if (lightning) {
-      gsap.timeline({ repeat: -1, repeatDelay: gsap.utils.random(3, 7) })
-        .set(lightning, { opacity: 0 })
-        .to(lightning, { opacity: 1, duration: 0.03 })
-        .to(lightning, { opacity: 0.05, duration: 0.08 })
-        .to(lightning, { opacity: 0.85, duration: 0.04 })
-        .to(lightning, { opacity: 0, duration: 0.14 });
-    }
-    const moon = section.querySelector("#moon");
-    if (moon) {
-      moon.hidden = false;
-      gsap.timeline({ repeat: -1, repeatDelay: 0 })
-        .to(moon, { scale: 1.2, duration: 2 })
-        .to(moon, { scale: 1, duration: 2 })
-        .to(moon, { scale: 1.2, duration: 2 })
-        .to(moon, { scale: 1, duration: 2 });
-    }
+    const mm = gsap.matchMedia();
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
+      const lightning = section.querySelector("#lightning");
+      if (lightning) {
+        gsap.timeline({ repeat: -1, repeatDelay: gsap.utils.random(3, 7) })
+          .set(lightning, { opacity: 0 })
+          .to(lightning, { opacity: 1, duration: 0.03 })
+          .to(lightning, { opacity: 0.05, duration: 0.08 })
+          .to(lightning, { opacity: 0.85, duration: 0.04 })
+          .to(lightning, { opacity: 0, duration: 0.14 });
+      }
+      const moon = section.querySelector("#moon");
+      if (moon) {
+        moon.hidden = false;
+        gsap.timeline({ repeat: -1, repeatDelay: 0 })
+          .to(moon, { scale: 1.2, duration: 2 })
+          .to(moon, { scale: 1, duration: 2 })
+          .to(moon, { scale: 1.2, duration: 2 })
+          .to(moon, { scale: 1, duration: 2 });
+      }
+    });
   }
 
   if (meteo === "sunny") {
@@ -79,15 +81,18 @@ async function showWeather(section) {
     snowWeather.forEach((element) => element.hidden = true);
     section.querySelector("#aurora").hidden = true;
     particlesJS.load("dust", "data/dust-config.json");
-    const sunset = section.querySelector("#sunset");
-    if (sunset) {
-      sunset.hidden = false;
-      gsap.timeline({ repeat: -1, repeatDelay: 0 })
-        .to(sunset, { scale: 1.2, duration: 2 })
-        .to(sunset, { scale: 1, duration: 2 })
-        .to(sunset, { scale: 1.2, duration: 2 })
-        .to(sunset, { scale: 1, duration: 2 });
-    }
+    const mm = gsap.matchMedia();
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
+      const sunset = section.querySelector("#sunset");
+      if (sunset) {
+        sunset.hidden = false;
+        gsap.timeline({ repeat: -1, repeatDelay: 0 })
+          .to(sunset, { scale: 1.2, duration: 2 })
+          .to(sunset, { scale: 1, duration: 2 })
+          .to(sunset, { scale: 1.2, duration: 2 })
+          .to(sunset, { scale: 1, duration: 2 });
+      }
+    });
   }
 }
 
