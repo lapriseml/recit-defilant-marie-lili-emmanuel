@@ -15,41 +15,44 @@ const API = "https://api.open-meteo.com/v1/forecast?latitude=45.5017&longitude=-
 
 async function showWeather(section) {
   let meteo;
-  const sunnyWeather = section.querySelectorAll(".weather-sunny");
+  const sunWeather = section.querySelectorAll(".weather-sun");
   const snowWeather = section.querySelectorAll(".weather-snow");
+  const rainWeather = section.querySelectorAll(".weather-rain");
 
   try {
     const response = await fetch(API);
     const data = await response.json();
     console.log(data);
     const { rain, snowfall, weather_code } = data.current;
-    meteo = "snow"; // pour tester
+    meteo = "sun"; // pour tester
 
     /*if (snowfall > 0 || (weather_code >= 71 && weather_code <= 86)) {
       meteo = "snow";
     } else if (rain > 0 || (weather_code >= 51 && weather_code <= 82)) {
       meteo = "rain";
     } else {
-      meteo = "sunny";
+      meteo = "sun";
     }*/
   } catch (error) {
     console.error(error);
-    meteo = "sunny";
+    meteo = "sun";
   }
 
   if (meteo === "snow") {
-    sunnyWeather.forEach((element) => element.hidden = true);
     snowWeather.forEach((element) => element.hidden = false);
-    section.querySelector("#sunset").hidden = true;
+    sunWeather.forEach((element) => element.hidden = true);
+    rainWeather.forEach((element) => element.hidden = true);
+    section.querySelector("#sun").hidden = true;
     section.querySelector("#moon").hidden = true;
     section.style.backgroundImage = "url('./assets/images/ch-06/fin-snow.webp')";
     particlesJS.load("snow", "data/snow-config.json");
   }
 
   if (meteo === "rain") {
-    sunnyWeather.forEach((element) => element.hidden = false);
+    rainWeather.forEach((element) => element.hidden = false);
+    sunWeather.forEach((element) => element.hidden = true);
     snowWeather.forEach((element) => element.hidden = true);
-    section.querySelector("#sunset").hidden = true;
+    section.querySelector("#sun").hidden = true;
     section.querySelector("#aurora").hidden = true;
     section.classList.add("raining");
     particlesJS.load("rain", "data/rain-config.json");
@@ -66,7 +69,6 @@ async function showWeather(section) {
       }
       const moon = section.querySelector("#moon");
       if (moon) {
-        moon.hidden = false;
         gsap.timeline({ repeat: -1, repeatDelay: 0 })
           .to(moon, { scale: 1.2, duration: 2 })
           .to(moon, { scale: 1, duration: 2 })
@@ -76,21 +78,22 @@ async function showWeather(section) {
     });
   }
 
-  if (meteo === "sunny") {
-    sunnyWeather.forEach((element) => element.hidden = false);
+  if (meteo === "sun") {
+    sunWeather.forEach((element) => element.hidden = false);
+    rainWeather.forEach((element) => element.hidden = true);
     snowWeather.forEach((element) => element.hidden = true);
-    section.querySelector("#aurora").hidden = true;
+    section.querySelector("#aurora").hidden = true;    section.querySelector("#moon").hidden = true;
     particlesJS.load("dust", "data/dust-config.json");
     const mm = gsap.matchMedia();
     mm.add("(prefers-reduced-motion: no-preference)", () => {
-      const sunset = section.querySelector("#sunset");
-      if (sunset) {
-        sunset.hidden = false;
+      const sun = section.querySelector("#sun");
+      if (sun) {
+        sun.hidden = false;
         gsap.timeline({ repeat: -1, repeatDelay: 0 })
-          .to(sunset, { scale: 1.2, duration: 2 })
-          .to(sunset, { scale: 1, duration: 2 })
-          .to(sunset, { scale: 1.2, duration: 2 })
-          .to(sunset, { scale: 1, duration: 2 });
+          .to(sun, { scale: 1.2, duration: 2 })
+          .to(sun, { scale: 1, duration: 2 })
+          .to(sun, { scale: 1.2, duration: 2 })
+          .to(sun, { scale: 1, duration: 2 });
       }
     });
   }

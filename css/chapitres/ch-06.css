@@ -1,9 +1,30 @@
 /* API Dataviz : Marie-Lili */
 
-#snow, #dust {
+#dust {
     position: absolute;
     width: 100vw;
     height: 100vh;
+    z-index: 50;
+}
+
+#sun {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform-origin: 28% 28%;
+    background:
+        radial-gradient(circle at 28% 28%,
+            rgba(255, 226, 153, 1) 0 4%,
+            rgba(255, 190, 105, 0.95) 4%,
+            rgba(255, 151, 78, 0.7) 12%,
+            rgba(230, 125, 82, 0.35) 28%),
+        linear-gradient(180deg,
+            rgba(36, 51, 95, 0.25) 0%,
+            rgba(98, 84, 125, 0.25) 28%,
+            rgba(182, 111, 134, 0.25) 55%,
+            rgba(242, 161, 116, 0.25) 72%,
+            rgba(129, 82, 103, 0.25) 100%);
+    opacity: 0.7;
     z-index: 50;
 }
 
@@ -62,24 +83,10 @@
             rgba(82, 85, 92, 0.25) 100%);
 }
 
-#sunset {
-    content: "";
+#snow {
     position: absolute;
-    inset: 0;
-    transform-origin: 28% 28%;
-    background:
-        radial-gradient(circle at 28% 28%,
-            rgba(255, 248, 208, 1) 0 4%,
-            rgba(255, 218, 152, 0.95) 4%,
-            rgba(255, 175, 115, 0.7) 12%,
-            rgba(242, 161, 116, 0.35) 28%),
-        linear-gradient(180deg,
-            rgba(36, 51, 95, 0.25) 0%,
-            rgba(98, 84, 125, 0.25) 28%,
-            rgba(182, 111, 134, 0.25) 55%,
-            rgba(242, 161, 116, 0.25) 72%,
-            rgba(129, 82, 103, 0.25) 100%);
-    opacity: 0.35;
+    width: 100vw;
+    height: 100vh;
     z-index: 50;
 }
 
