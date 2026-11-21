@@ -16,6 +16,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    z-index: 100;
 }
 
 #sos p:first-of-type {
@@ -24,6 +25,7 @@
     top: 2vh;
     left: 9vw;
     text-align: center;
+    z-index: 100;
 }
 
 #sos p:last-of-type {
@@ -32,6 +34,7 @@
     top: 2vh;
     left: 9vw;
     text-align: center;
+    z-index: 100;
 }
 
 .din4 {
