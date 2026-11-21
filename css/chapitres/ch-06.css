@@ -151,6 +151,11 @@
     animation: aurora2 14s ease-in-out infinite alternate-reverse;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .light1, .light2, .light3, .light4 {
+    animation: none;
+  }
+}
 
 /* Chapitre 6 : Emmanuel */
 

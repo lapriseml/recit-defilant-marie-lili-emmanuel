@@ -114,6 +114,7 @@ export function animate(section, chapter) {
     .set(".boba5", { autoAlpha: 0 })
     .set(".heart51", { y: "2vh" })
     .set(".heart52", { autoAlpha: 0 })
-    .set(".heart53", { autoAlpha: 0 });
+    .set(".heart53", { autoAlpha: 0 })
+    .set(".stormtroopers51 img, .stormtroopers52 img, .stormtroopers53 img, .stormtroopers54 img", { xPercent: 0 });
   });
 }
