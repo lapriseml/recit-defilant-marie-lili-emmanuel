@@ -1,4 +1,4 @@
-/* Outro : Marie-Lili */
+/* Outro : Marie-Lili
 
 #outro {
     background-color: black;
@@ -8,6 +8,7 @@
 #stars-outro {
     width: 100vw;
     height: 100vh;
+    z-index: 10;
 }
 
 .outro {
@@ -36,6 +37,7 @@
     font-size: clamp(16px, 5vw, 75px);
     color: #FFD54E;
     transform: rotateX(65deg);
+    z-index: 100;
 }
 
 #outro p {
@@ -46,4 +48,5 @@
     color: #FFD54E;
     font-size: clamp(16px, 5vw, 75px);
     transform: rotateX(65deg);
-}
+    z-index: 100;
+}*/

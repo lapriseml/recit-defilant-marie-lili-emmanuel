@@ -1,4 +1,4 @@
-/* Chapitre 7 : Marie-Lili */
+/* Chapitre 7 : Marie-Lili
  
 // Appelée par main.js pendant la construction de la section.
 // Retourne le HTML du média de ce chapitre.
@@ -59,4 +59,4 @@ export function animate(section, chapter) {
     })
     // .set ....
   });
-}
+}*/
