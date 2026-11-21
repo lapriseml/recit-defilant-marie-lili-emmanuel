@@ -22,7 +22,7 @@
       "image": {
         "src": "./assets/images/ch-06/rain-drop.png",
         "width": 10,
-        "height": 150
+        "height": 120
       }
     },
     "opacity": {
@@ -54,7 +54,7 @@
     },
     "move": {
       "enable": true,
-      "speed": 13,
+      "speed": 10,
       "direction": "bottom",
       "random": false,
       "straight": true,

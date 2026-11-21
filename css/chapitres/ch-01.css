@@ -17,6 +17,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    z-index: 100;
 }
  
 #rencontre p:first-of-type {
@@ -25,6 +26,7 @@
     top: 2vh;
     left: 12.5vw;
     text-align: center;
+    z-index: 100;
 }
  
 #rencontre p:last-of-type {
@@ -33,6 +35,7 @@
     top: 2vh;
     right: 12.5vw;
     text-align: center;
+    z-index: 100;
 }
 
 .ship1 {
@@ -43,6 +46,7 @@
     bottom: 15vh;
     left: 15vw;
     overflow: clip;
+    z-index: 10;
 }
 
 .ship1 img {
@@ -60,6 +64,7 @@
     bottom: 10vh;
     left: 15vw;
     overflow: clip;
+    z-index: 20;
 }
  
 .din1 img {
@@ -77,6 +82,7 @@
     bottom: 12vh;
     right: 39vw;
     overflow: clip;
+    z-index: 30;
 }
  
 .grogu1 img {
@@ -92,7 +98,7 @@
     max-width: 50px;
     bottom: 25vh;
     right: 48vw;
-    z-index: 1;
+    z-index: 40;
 }
 
 .heart11 img {
@@ -107,7 +113,7 @@
     max-width: 20px;
     bottom: 20vh;
     right: 48vw;
-    z-index: 1;
+    z-index: 40;
 }
 
 .heart12 img {
@@ -122,7 +128,7 @@
     max-width: 35px;
     bottom: 22vh;
     right: 48vw;
-    z-index: 1;
+    z-index: 40;
 }
 
 .heart13 img {

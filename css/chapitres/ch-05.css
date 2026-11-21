@@ -16,6 +16,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    z-index: 100;
 }
 
 #reunion p:first-of-type {
@@ -24,6 +25,7 @@
     top: 2vh;
     right: 12.5vw;
     text-align: center;
+    z-index: 100;
 }
 
 #reunion p:last-of-type {
@@ -32,6 +34,7 @@
     top: 2vh;
     right: 12.5vw;
     text-align: center;
+    z-index: 100;
 }
 
 .din5 {
@@ -42,7 +45,7 @@
     bottom: 30vh;
     left: -50vw;
     overflow: clip;
-    z-index: 20;
+    z-index: 50;
 }
 
 .din5 img {
@@ -60,7 +63,7 @@
     bottom: 30vh;
     left: -50vw;
     overflow: clip;
-    z-index: 30;
+    z-index: 60;
 }
 
 .boba5 img {
@@ -78,7 +81,7 @@
     bottom: 12vh;
     right: 25vw;
     overflow: clip;
-    z-index: 25;
+    z-index: 70;
 }
 
 .grogu5 img {
@@ -95,7 +98,7 @@
     bottom: 10vh;
     right: 2vw;
     overflow: clip;
-    z-index: 4;
+    z-index: 40;
 }
 
 .stormtroopers51 img {
@@ -112,7 +115,7 @@
     bottom: 10vh;
     right: 12vw;
     overflow: clip;
-    z-index: 3;
+    z-index: 30;
 }
 
 .stormtroopers52 img {
@@ -129,7 +132,7 @@
     bottom: 10vh;
     right: 22vw;
     overflow: clip;
-    z-index: 2;
+    z-index: 20;
 }
 
 .stormtroopers53 img {
@@ -146,7 +149,7 @@
     bottom: 10vh;
     right: 32vw;
     overflow: clip;
-    z-index: 1;
+    z-index: 10;
 }
 
 .stormtroopers54 img {
@@ -162,7 +165,7 @@
     max-width: 50px;
     bottom: 35vh;
     right: 50vw;
-    z-index: 50;
+    z-index: 80;
 }
 
 .heart51 img {
@@ -177,7 +180,7 @@
     max-width: 20px;
     bottom: 30vh;
     right: 50vw;
-    z-index: 50;
+    z-index: 80;
 }
 
 .heart52 img {
@@ -192,7 +195,7 @@
     max-width: 35px;
     bottom: 32vh;
     right: 50vw;
-    z-index: 50;
+    z-index: 80;
 }
 
 .heart53 img {

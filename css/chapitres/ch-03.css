@@ -16,6 +16,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    z-index: 100;
 }
 
 #enlevement p:first-of-type {
@@ -24,6 +25,7 @@
     top: 2vh;
     left: 12.5vw;
     text-align: center;
+    z-index: 100;
 }
 
 #enlevement p:last-of-type {
@@ -32,6 +34,7 @@
     top: 2vh;
     left: 12.5vw;
     text-align: center;
+    z-index: 100;
 }
 
 .din3 {
@@ -42,6 +45,7 @@
     bottom: 10vh;
     left: 10vw;
     overflow: clip;
+    z-index: 50;
 }
 
 .din3 img {
@@ -59,7 +63,7 @@
     bottom: 12vh;
     left: 25vw;
     overflow: clip;
-    z-index: 5;
+    z-index: 60;
 }
 
 .grogu3 img {
@@ -76,7 +80,7 @@
     bottom: 10vh;
     right: 2vw;
     overflow: clip;
-    z-index: 4;
+    z-index: 40;
 }
 
 .stormtroopers31 img {
@@ -93,7 +97,7 @@
     bottom: 10vh;
     right: 12vw;
     overflow: clip;
-    z-index: 3;
+    z-index: 30;
 }
 
 .stormtroopers32 img {
@@ -110,7 +114,7 @@
     bottom: 10vh;
     right: 22vw;
     overflow: clip;
-    z-index: 2;
+    z-index: 20;
 }
 
 .stormtroopers33 img {
@@ -127,7 +131,7 @@
     bottom: 10vh;
     right: 32vw;
     overflow: clip;
-    z-index: 1;
+    z-index: 10;
 }
 
 .stormtroopers34 img {
