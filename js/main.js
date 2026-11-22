@@ -25,3 +25,9 @@ const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06, ch07];
 sections.forEach((section, index) => {
   chapterModules[index].animate(section);
 });
+
+const musique = document.querySelector("#backgroundMusic");
+
+document.addEventListener("click", () => {
+    musique.play();
+}, { once: true });

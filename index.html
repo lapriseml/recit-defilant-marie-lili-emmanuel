@@ -12,6 +12,10 @@
 <body>
   <main id="recit">
 
+    <audio id="backgroundMusic" autoplay loop>
+      <source src="./assets/audio/mandalorian.mp3" type="audio/mpeg">
+    </audio>
+
     <div id="progression" v-cloak>
 
       <div class="progression" :style="{ transform: 'scaleX(' + progress + ')' }"></div>
@@ -64,8 +68,8 @@
         <img src="./assets/images/intro/mandalore.webp" alt="Planète Mandalore">
       </div>
 
-      <div class="tatooine">
-        <img src="./assets/images/intro/tatooine.webp" alt="Planète Tatooine">
+      <div class="arvala-7">
+        <img src="./assets/images/intro/arvala-7.webp" alt="Planète Arvala-7">
       </div>
 
       <div class="ship">

@@ -22,7 +22,7 @@ export function animate(section, chapter) {
     gsap.set("#intro p", { autoAlpha: 0 });
     gsap.set("#intro h1", { autoAlpha: 0, scale: 1.5 });
     gsap.set(".mandalore", { autoAlpha: 0 });
-    gsap.set(".tatooine", { scale: 0 });
+    gsap.set(".arvala-7", { scale: 0 });
     gsap.set(".ship", { scale: 0 });
     gsap.set(".ship img", { xPercent: -50 });
   
@@ -46,7 +46,7 @@ export function animate(section, chapter) {
     .to(".mandalore", { scale: 0, duration: 200 }, "<" )
     .to(".ship", { x: "40vw", duration: 200 },"-=5" )
     .to(".ship", { y: "5vh", scale: 0, duration: 200 },"-=5" )
-    .to(".tatooine", { scale: 20, duration: 1000 },"<5" )
+    .to(".arvala-7", { scale: 10, duration: 300 },"<5" )
     .to("#intro", { autoAlpha: 0, duration: 200 }, "<");
   });
 
