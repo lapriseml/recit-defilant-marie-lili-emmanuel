@@ -96,7 +96,7 @@
     position: absolute;
     width: 3vw;
     max-width: 50px;
-    bottom: 25vh;
+    bottom: 35vh;
     right: 48vw;
     z-index: 40;
 }
@@ -111,7 +111,7 @@
     position: absolute;
     width: 1vw;
     max-width: 20px;
-    bottom: 20vh;
+    bottom: 30vh;
     right: 48vw;
     z-index: 40;
 }
@@ -126,7 +126,7 @@
     position: absolute;
     width: 2vw;
     max-width: 35px;
-    bottom: 22vh;
+    bottom: 32vh;
     right: 48vw;
     z-index: 40;
 }
