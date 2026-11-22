@@ -83,7 +83,7 @@ export function animate(section, chapter) {
     .set(".grogu5 img", {xPercent: -50 })
     .to("#reunion p:last-of-type", { autoAlpha: 1, y: "7vh", duration: 30 } )
     .to(".din5", { x: "85vw", duration: 30 })
-    .to(".grogu5", { x: "-20vw", y: "-6vh", duration: 30 }, "<" )
+    .to(".grogu5", { x: "-18vw", y: "-6vh", duration: 30 }, "<" )
     .to(".heart53", { autoAlpha: 1, scale: 1, y: "-7vh", x: "1.5vw", duration: 30 })
     .to(".heart52", { autoAlpha: 1, scale: 1, y: "-4vh", x: "-1.5vw", duration: 30 }, "<5" )
     .to(".heart51", { autoAlpha: 1, scale: 1, y: "-10vh", x: "1vw", duration: 30 }, "<5" )
