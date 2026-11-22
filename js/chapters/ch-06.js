@@ -14,7 +14,7 @@ export function observeOnce(element, callback, margin = "500px") {
 const API = "https://api.open-meteo.com/v1/forecast?latitude=45.5017&longitude=-73.5673&current=temperature_2m,rain,snowfall,weather_code&timezone=America/Toronto";
 
 async function showWeather(section) {
-  let meteo;
+  let weather;
   const sunWeather = section.querySelectorAll(".weather-sun");
   const snowWeather = section.querySelectorAll(".weather-snow");
   const rainWeather = section.querySelectorAll(".weather-rain");
@@ -24,21 +24,21 @@ async function showWeather(section) {
     const data = await response.json();
     console.log(data);
     const { rain, snowfall, weather_code } = data.current;
-    meteo = "sun"; // pour tester
+    weather = "sun"; // pour tester
 
     /*if (snowfall > 0 || (weather_code >= 71 && weather_code <= 86)) {
-      meteo = "snow";
+      weather = "snow";
     } else if (rain > 0 || (weather_code >= 51 && weather_code <= 82)) {
-      meteo = "rain";
+      weather = "rain";
     } else {
-      meteo = "sun";
+      weather = "sun";
     }*/
   } catch (error) {
     console.error(error);
-    meteo = "sun";
+    weather = "sun";
   }
 
-  if (meteo === "snow") {
+  if (weather === "snow") {
     snowWeather.forEach((element) => element.hidden = false);
     sunWeather.forEach((element) => element.hidden = true);
     rainWeather.forEach((element) => element.hidden = true);
@@ -48,7 +48,7 @@ async function showWeather(section) {
     particlesJS.load("snow", "data/snow-config.json");
   }
 
-  if (meteo === "rain") {
+  if (weather === "rain") {
     rainWeather.forEach((element) => element.hidden = false);
     sunWeather.forEach((element) => element.hidden = true);
     snowWeather.forEach((element) => element.hidden = true);
@@ -78,7 +78,7 @@ async function showWeather(section) {
     });
   }
 
-  if (meteo === "sun") {
+  if (weather === "sun") {
     sunWeather.forEach((element) => element.hidden = false);
     rainWeather.forEach((element) => element.hidden = true);
     snowWeather.forEach((element) => element.hidden = true);
@@ -121,39 +121,39 @@ export function animate(section, chapter) {
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
-    gsap.set("#fin", { autoAlpha: 0 });
-    gsap.set("#fin h2", { autoAlpha: 0, scale: 1.5 });
-    gsap.set("#fin p:first-of-type", { autoAlpha: 0 });
-    gsap.set("#fin p:last-of-type", { autoAlpha: 0 });
+    gsap.set("#end", { autoAlpha: 0 });
+    gsap.set("#end h2", { autoAlpha: 0, scale: 1.5 });
+    gsap.set("#end p:first-of-type", { autoAlpha: 0 });
+    gsap.set("#end p:last-of-type", { autoAlpha: 0 });
 
     gsap.timeline({
       scrollTrigger: {
-        trigger: "#fin",
+        trigger: "#end",
         start: "top top",
         end: "+1500%",
         pin: true,
         scrub: 1,
       },
     })
-    .to("#fin", { autoAlpha: 1, duration: 30 })
-    .to("#fin h2", { autoAlpha: 1, scale: 1, duration: 30 })
-    .to("#fin h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
-    .to("#fin p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
+    .to("#end", { autoAlpha: 1, duration: 30 })
+    .to("#end h2", { autoAlpha: 1, scale: 1, duration: 30 })
+    .to("#end h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
+    .to("#end p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
     .to({}, { duration: 200 })
-    .to("#fin", { autoAlpha: 0, duration: 50 });
+    .to("#end", { autoAlpha: 0, duration: 50 });
   });
 
   mm.add("(prefers-reduced-motion: reduce)", () => {
     gsap.timeline({
       scrollTrigger: {
-        trigger: "#fin",
+        trigger: "#end",
         start: "top top",
         end: "+500%",
         pin: true,
         scrub: 1,
       },
     })
-    .set("#fin h2", { autoAlpha: 0 })
-    .set("#fin p", { y: "5vh" });
+    .set("#end h2", { autoAlpha: 0 })
+    .set("#end p", { y: "5vh" });
   });
 }

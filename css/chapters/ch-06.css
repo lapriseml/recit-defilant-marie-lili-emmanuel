@@ -54,7 +54,7 @@
   z-index: 40;
 }
 
-#fin.raining::before {
+#end.raining::before {
     content: "";
     position: absolute;
     inset: 0;
@@ -166,15 +166,15 @@
 
 /* Chapitre 6 : Emmanuel */
 
-#fin {
+#end {
     position: relative;
-    background-image: url('../../assets/images/ch-06/fin.webp');
+    background-image: url('../../assets/images/ch-06/end.webp');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 }
 
-#fin h2 {
+#end h2 {
     width: 50vw;
     height: 50vh;
     position: absolute;
@@ -186,7 +186,7 @@
     z-index: 100;
 }
 
-#fin p {
+#end p {
     width: 90vw;
     left: 5vw;
     position: absolute;

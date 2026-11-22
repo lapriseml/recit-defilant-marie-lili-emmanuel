@@ -1,13 +1,13 @@
-/* Chapitre 3 : Marie-Lili */
+/* Chapitre 5 : Marie-Lili */
 
-#enlevement {
-    background-image: url('../../assets/images/ch-03/enlevement.webp');
+#reunion {
+    background-image: url('../../assets/images/ch-05/reunion.webp');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 }
 
-#enlevement h2 {
+#reunion h2 {
     width: 50vw;
     height: 50vh;
     position: absolute;
@@ -19,61 +19,79 @@
     z-index: 100;
 }
 
-#enlevement p:first-of-type {
+#reunion p:first-of-type {
     width: 75vw;
     position: absolute;
     top: 2vh;
-    left: 12.5vw;
+    right: 12.5vw;
     text-align: center;
     z-index: 100;
 }
 
-#enlevement p:last-of-type {
+#reunion p:last-of-type {
     width: 75vw;
     position: absolute;
     top: 2vh;
-    left: 12.5vw;
+    right: 12.5vw;
     text-align: center;
     z-index: 100;
 }
 
-.din3 {
+.din5 {
     position: absolute;
     width: 30vw;
     max-width: 400px;
     aspect-ratio: 1 / 1;
-    bottom: 10vh;
-    left: 10vw;
+    bottom: 30vh;
+    left: -50vw;
     overflow: clip;
     z-index: 50;
 }
 
-.din3 img {
+.din5 img {
     display: block;
-    width: 400%;
+    width: 500%;
     max-width: none;
     height: 100%;
 }
 
-.grogu3 {
+.boba5 {
+    position: absolute;
+    width: 30vw;
+    max-width: 400px;
+    aspect-ratio: 1 / 1;
+    bottom: 29vh;
+    left: -50vw;
+    overflow: clip;
+    z-index: 60;
+}
+
+.boba5 img {
+    display: block;
+    width: 500%;
+    max-width: none;
+    height: 100%;
+}
+
+.grogu5 {
     position: absolute;
     width: 10vw;
     max-width: 150px;
     aspect-ratio: 1 / 1;
     bottom: 12vh;
-    left: 25vw;
+    right: 25vw;
     overflow: clip;
-    z-index: 60;
+    z-index: 70;
 }
 
-.grogu3 img {
+.grogu5 img {
     display: block;
     width: 200%;
     max-width: none;
     height: 100%;
 }
 
-.stormtroopers31 {
+.stormtrooper51 {
     position: absolute;
     width: 40vw;
     max-width: 500px;
@@ -83,14 +101,14 @@
     z-index: 40;
 }
 
-.stormtroopers31 img {
+.stormtrooper51 img {
     display: block;
     width: 300%;
     max-width: none;
     height: 100%;
 }
 
-.stormtroopers32 {
+.stormtrooper52 {
     position: absolute;
     width: 40vw;
     max-width: 500px;
@@ -100,14 +118,14 @@
     z-index: 30;
 }
 
-.stormtroopers32 img {
+.stormtrooper52 img {
     display: block;
     width: 300%;
     max-width: none;
     height: 100%;
 }
 
-.stormtroopers33 {
+.stormtrooper53 {
     position: absolute;
     width: 40vw;
     max-width: 500px;
@@ -117,14 +135,14 @@
     z-index: 20;
 }
 
-.stormtroopers33 img {
+.stormtrooper53 img {
     display: block;
     width: 300%;
     max-width: none;
     height: 100%;
 }
 
-.stormtroopers34 {
+.stormtrooper54 {
     position: absolute;
     width: 40vw;
     max-width: 500px;
@@ -134,9 +152,54 @@
     z-index: 10;
 }
 
-.stormtroopers34 img {
+.stormtrooper54 img {
     display: block;
     width: 300%;
     max-width: none;
     height: 100%;
+}
+
+.heart51 {
+    position: absolute;
+    width: 3vw;
+    max-width: 50px;
+    bottom: 35vh;
+    right: 50vw;
+    z-index: 80;
+}
+
+.heart51 img {
+    display: block;
+    width: 100%;
+    max-width: none;
+}
+
+.heart52 {
+    position: absolute;
+    width: 1vw;
+    max-width: 20px;
+    bottom: 30vh;
+    right: 50vw;
+    z-index: 80;
+}
+
+.heart52 img {
+    display: block;
+    width: 100%;
+    max-width: none;
+}
+
+.heart53 {
+    position: absolute;
+    width: 2vw;
+    max-width: 35px;
+    bottom: 32vh;
+    right: 50vw;
+    z-index: 80;
+}
+
+.heart53 img {
+    display: block;
+    width: 100%;
+    max-width: none;
 }
