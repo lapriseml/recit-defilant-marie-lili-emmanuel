@@ -1,61 +1,333 @@
 [
   {
     "id": "intro",
-    "numero": 0,
-    "titre": "STAR WARS",
-    "responsable": "Marie-Lili",
-    "texte": ["Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."],
-    "contenu": {
+    "number": 0,
+    "title": "STAR WARS",
+    "incharge": "Marie-Lili",
+    "text": [
+      "Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."
+    ],
+    "content": {
+      "covers": [
+        {
+          "id": "stars-intro"
+        }
+      ],
       "images": [
-        { "src": "assets/images/intro/mandalore.webp", "alt": "Planète Mandalore" },
-        { "src": "assets/images/intro/tatooine.webp", "alt": "Planète Tatooine" },
-        { "src": "assets/images/intro/ship.webp", "alt": "Vaisseau" }
+        {
+          "class": "mandalore",
+          "src": "./assets/images/intro/mandalore.webp",
+          "alt": "Planète Mandalore"
+        },
+        {
+          "class": "tatooine",
+          "src": "./assets/images/intro/tatooine.webp",
+          "alt": "Planète Tatooine"
+        },
+        {
+          "class": "ship",
+          "src": "./assets/images/intro/ship.webp",
+          "alt": "Vaisseau"
+        }
       ]
     }
   },
+
   {
-    "id": 1,
-    "titre": "Un monstre",
-    "texte": ["Un jour, Din Djarin et Grogu affrontèrent ensemble un immense monstre qui menaçait de les écraser de sa force incroyable.", "Alors que Din était en grand danger, Grogu utilisa un mystérieux pouvoir magique pour soulever la bête et sauver son ami, renforçant ainsi le lien précieux qui les unissait."],
-    "medias": [
-      { "type": "calque", "src": "assets/images/foret-avant.webp", "alt": "" }
+    "id": "rencontre",
+    "number": 1,
+    "title": "une rencontre",
+    "incharge": "Marie-Lili",
+    "text": [
+      "...Un courageux chasseur de primes nommé Din Djarin, qui reçut la mission de voyager à travers l'espace, afin de capturer un mystérieux petit être appelé Grogu.",
+      "Mais lorsqu’il rencontra cette adorable petite créature aux grandes oreilles, son cœur se remplit de tendresse et il décida de la protéger plutôt que de la livrer."
     ],
-    "responsable": ""
+    "content": {
+      "images": [
+        {
+          "class": "ship1",
+          "src": "./assets/images/ch-01/ship1.webp",
+          "alt": "Vaisseau"
+        },
+        {
+          "class": "din1",
+          "src": "./assets/images/ch-01/din1.webp",
+          "alt": "Din Djarin"
+        },
+        {
+          "class": "grogu1",
+          "src": "./assets/images/ch-01/grogu1.webp",
+          "alt": "Grogu"
+        },
+        {
+          "class": "heart11",
+          "src": "./assets/images/ch-01/heart1.webp",
+          "alt": "Coeur"
+        },
+        {
+          "class": "heart12",
+          "src": "./assets/images/ch-01/heart1.webp",
+          "alt": "Coeur"
+        },
+        {
+          "class": "heart13",
+          "src": "./assets/images/ch-01/heart1.webp",
+          "alt": "Coeur"
+        }
+      ]
+    }
   },
+
   {
-    "id": 2,
-    "titre": "L'enlèvement",
-    "texte": ["Mais un jour, un terrible ennemi tendit un piège à Din Djarin et réussit à capturer le petit Grogu pour s’emparer de son mystérieux pouvoir.", "Le cœur brisé, Din se retrouva seul et jura de traverser les étoiles et d’affronter les plus grands dangers pour retrouver son petit compagnon."],
-    "medias": [
-      { "type": "calque", "src": "assets/images/foret-avant.webp", "alt": "" }
+    "id": "monstre",
+    "number": 2,
+    "title": "un monstre",
+    "incharge": "Emmanuel",
+    "text": [
+      "Un jour, Din Djarin et Grogu affrontèrent ensemble un immense monstre qui menaçait de les écraser de sa force incroyable.",
+      "Alors que Din était en grand danger, Grogu utilisa un mystérieux pouvoir magique pour soulever la bête et sauver son ami, renforçant ainsi le lien précieux qui les unissait."
     ],
-    "responsable": ""
+    "content": {
+      "images": [
+        {
+          "class": "din2",
+          "src": "./assets/images/ch-02/din2.webp",
+          "alt": "Din Djarin"
+        },
+        {
+          "class": "grogu2",
+          "src": "./assets/images/ch-02/grogu2.webp",
+          "alt": "Grogu"
+        },
+        {
+          "class": "monstre2",
+          "src": "./assets/images/ch-02/monstre2.webp",
+          "alt": "Monstre"
+        }
+      ]
+    }
   },
+
   {
-    "id": 3,
-    "titre": "SOS",
-    "texte": ["Déterminé à sauver Grogu, Din Djarin demanda l’aide de plusieurs guerriers courageux qui acceptèrent de l’accompagner dans sa périlleuse aventure.", "Ensemble, ils préparèrent un plan audacieux et s’envolèrent vers le repaire de leur ennemi, prêts à tout pour réunir les deux amis."],
-    "medias": [
-      { "type": "calque", "src": "assets/images/foret-avant.webp", "alt": "" }
+    "id": "enlevement",
+    "number": 3,
+    "title": "l'enlèvement",
+    "incharge": "Marie-Lili",
+    "text": [
+      "Mais un jour, un terrible ennemi tendit un piège à Din Djarin et réussit à capturer le petit Grogu pour s’emparer de son mystérieux pouvoir.",
+      "Le cœur brisé, Din se retrouva seul et jura de traverser les étoiles et d’affronter les plus grands dangers pour retrouver son petit compagnon."
     ],
-    "responsable": ""
+    "content": {
+      "images": [
+        {
+          "class": "din3",
+          "src": "./assets/images/ch-03/din3.webp",
+          "alt": "Din Djarin"
+        },
+        {
+          "class": "grogu3",
+          "src": "./assets/images/ch-03/grogu3.webp",
+          "alt": "Grogu"
+        },
+        {
+          "class": "stormtroopers31",
+          "src": "./assets/images/ch-03/stormtroopers3.webp",
+          "alt": "Stormtrooper"
+        },
+        {
+          "class": "stormtroopers32",
+          "src": "./assets/images/ch-03/stormtroopers3.webp",
+          "alt": "Stormtrooper"
+        },
+        {
+          "class": "stormtroopers33",
+          "src": "./assets/images/ch-03/stormtroopers3.webp",
+          "alt": "Stormtrooper"
+        },
+        {
+          "class": "stormtroopers34",
+          "src": "./assets/images/ch-03/stormtroopers3.webp",
+          "alt": "Stormtrooper"
+        }
+      ]
+    }
   },
+
   {
-    "id": 4,
-    "titre": "La réunion",
-    "texte": ["Après une bataille pleine de courage et de bravoure, Din Djarin et ses compagnons réussirent à vaincre leurs ennemis et à libérer le petit Grogu.", "Din serra tendrement son petit protégé dans ses bras, et tous deux comprirent que rien, pas même les étoiles les plus lointaines, ne pourrait jamais les séparer."],
-    "medias": [
-      { "type": "calque", "src": "assets/images/foret-avant.webp", "alt": "" }
+    "id": "sos",
+    "number": 4,
+    "title": "sos",
+    "incharge": "Emmanuel",
+    "text": [
+      "Déterminé à sauver Grogu, Din Djarin demanda l’aide à Boba Fett, un guerrier courageux qui accepta de l’accompagner dans sa périlleuse aventure.",
+      "Ensemble, ils préparèrent un plan audacieux et s’envolèrent vers le repaire de leur ennemi, prêts à tout pour réunir les deux amis."
     ],
-    "responsable": ""
+    "content": {
+      "images": [
+        {
+          "class": "din4",
+          "src": "./assets/images/ch-04/din4.webp",
+          "alt": "Din Djarin"
+        },
+        {
+          "class": "boba4",
+          "src": "./assets/images/ch-04/boba4.webp",
+          "alt": "Boba Fett"
+        }
+      ]
+    }
   },
+
   {
-    "id": 5,
-    "titre": "La fin",
-    "texte": ["Désormais réunis, Din Djarin et Grogu parcoururent la galaxie, vivant de merveilleuses aventures et semant la joie partout où ils passaient.", "Et parce que leur amitié était plus forte que toutes les épreuves, ils vécurent heureux jusqu’à la fin des temps. ✨"],
-    "medias": [
-      { "type": "calque", "src": "assets/images/foret-avant.webp", "alt": "" }
+    "id": "reunion",
+    "number": 5,
+    "title": "une réunion",
+    "incharge": "Marie-Lili",
+    "text": [
+      "Après une bataille pleine de courage et de bravoure, Din Djarin et ses compagnons réussirent à vaincre leurs ennemis et à libérer le petit Grogu.",
+      "Din serra tendrement son petit protégé dans ses bras, et tous deux comprirent que rien, pas même les étoiles les plus lointaines, ne pourrait jamais les séparer."
     ],
-    "responsable": ""
+    "content": {
+      "images": [
+        {
+          "class": "din5",
+          "src": "./assets/images/ch-05/din5.webp",
+          "alt": "Din Djarin"
+        },
+        {
+          "class": "grogu5",
+          "src": "./assets/images/ch-05/grogu5.webp",
+          "alt": "Grogu"
+        },
+        {
+          "class": "boba5",
+          "src": "./assets/images/ch-05/boba5.webp",
+          "alt": "Boba Fett"
+        },
+        {
+          "class": "stormtroopers51",
+          "src": "./assets/images/ch-05/stormtroopers5.webp",
+          "alt": "Stormtrooper"
+        },
+        {
+          "class": "stormtroopers52",
+          "src": "./assets/images/ch-05/stormtroopers5.webp",
+          "alt": "Stormtrooper"
+        },
+        {
+          "class": "stormtroopers53",
+          "src": "./assets/images/ch-05/stormtroopers5.webp",
+          "alt": "Stormtrooper"
+        },
+        {
+          "class": "stormtroopers54",
+          "src": "./assets/images/ch-05/stormtroopers5.webp",
+          "alt": "Stormtrooper"
+        },
+        {
+          "class": "heart51",
+          "src": "./assets/images/ch-05/heart5.webp",
+          "alt": "Coeur"
+        },
+        {
+          "class": "heart52",
+          "src": "./assets/images/ch-05/heart5.webp",
+          "alt": "Coeur"
+        },
+        {
+          "class": "heart53",
+          "src": "./assets/images/ch-05/heart5.webp",
+          "alt": "Coeur"
+        }
+      ]
+    }
+  },
+
+  {
+    "id": "fin",
+    "number": 6,
+    "title": "la fin",
+    "incharge": "Emmanuel + Marie-Lili",
+    "text": [
+      "Désormais réunis, Din Djarin et Grogu parcoururent la galaxie, vivant de merveilleuses aventures et semant la joie partout où ils passaient. Et parce que leur amitié était plus forte que toutes les épreuves, ils vécurent heureux jusqu’à la fin des temps. ✨"
+    ],
+    "content": {
+      "covers": [
+        {
+          "id": "sun"
+        },
+        {
+          "id": "dust"
+        },
+        {
+          "id": "rain"
+        },
+        {
+          "id": "lightning"
+        },
+        {
+          "id": "moon"
+        },
+        {
+          "id": "snow"
+        },
+        {
+          "id": "aurora",
+          "elements": [
+            { "class": "aurora-light light1" },
+            { "class": "aurora-light light2" },
+            { "class": "aurora-light light3" },
+            { "class": "aurora-light light4" }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "class": "din6 weather-sun",
+          "src": "./assets/images/ch-06/din-sun.webp",
+          "alt": "Din Djarin"
+        },
+        {
+          "class": "grogu6 weather-sun",
+          "src": "./assets/images/ch-06/grogu-sun.webp",
+          "alt": "Grogu"
+        },
+        {
+          "class": "frog6 weather-sun",
+          "src": "./assets/images/ch-06/frog-sun.webp",
+          "alt": "Grenouille"
+        },
+        {
+          "class": "din6 weather-rain",
+          "src": "./assets/images/ch-06/din-rain.webp",
+          "alt": "Din Djarin"
+        },
+        {
+          "class": "grogu6 weather-rain",
+          "src": "./assets/images/ch-06/grogu-rain.webp",
+          "alt": "Grogu"
+        },
+        {
+          "class": "frog6 weather-rain",
+          "src": "./assets/images/ch-06/frog-rain.webp",
+          "alt": "Grenouille"
+        },
+        {
+          "class": "din6 weather-snow",
+          "src": "./assets/images/ch-06/din-snow.webp",
+          "alt": "Din Djarin"
+        },
+        {
+          "class": "grogu6 weather-snow",
+          "src": "./assets/images/ch-06/grogu-snow.webp",
+          "alt": "Grogu"
+        },
+        {
+          "class": "frog6 weather-snow",
+          "src": "./assets/images/ch-06/frog-snow.webp",
+          "alt": "Grenouille"
+        }
+      ]
+    }
   }
 ]

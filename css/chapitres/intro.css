@@ -43,10 +43,6 @@
     z-index: 100;
 }
 
-.intro {
-    position: relative;
-}
-
 .mandalore {
     position: absolute;
     width: 30vw;
