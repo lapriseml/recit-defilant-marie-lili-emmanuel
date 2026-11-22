@@ -24,7 +24,7 @@ async function showWeather(section) {
     const data = await response.json();
     console.log(data);
     const { rain, snowfall, weather_code } = data.current;
-    weather = "snow"; // pour tester
+    weather = "sun"; // pour tester
 
     /*if (snowfall > 0 || (weather_code >= 71 && weather_code <= 86)) {
       weather = "snow";
@@ -108,6 +108,22 @@ export function createMedia(chapter) {
   // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
   return ``;
 }
+
+const section = document.querySelector("#end");
+const circle = section.querySelector("#circle");
+
+function positionCircle() {
+  const frog = section.querySelector(".frog6");
+  const sectionRect = section.getBoundingClientRect();
+  const frogRect = frog.getBoundingClientRect();
+  const x = frogRect.left - sectionRect.left + frogRect.width / 2;
+  const y = frogRect.top - sectionRect.top + frogRect.height / 2;
+  circle.style.setProperty("--circle-x", `${x}px`);
+  circle.style.setProperty("--circle-y", `${y}px`);
+  requestAnimationFrame(positionCircle);
+}
+positionCircle();
+window.addEventListener("resize", positionCircle);
  
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
@@ -123,6 +139,7 @@ export function animate(section, chapter) {
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#end", { autoAlpha: 0 });
     gsap.set("#end h2", { autoAlpha: 0, scale: 1.5 });
+    gsap.set("#circle", { "--circle-radius": "200vmax" });
     const text = SplitText.create("#end p", { type: "lines", mask: "lines" });
 
     gsap.timeline({
@@ -139,6 +156,7 @@ export function animate(section, chapter) {
     .to("#end h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
     .from(text.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to({}, { duration: 200 })
+    .to("#circle", { "--circle-radius": "0px", duration: 500 })
     .to("#end", { autoAlpha: 0, duration: 50 });
   });
 
@@ -153,6 +171,7 @@ export function animate(section, chapter) {
       },
     })
     .set("#end h2", { autoAlpha: 0 })
-    .set("#end p", { y: "5vh" });
+    .set("#end p", { y: "5vh" })
+    .set("#circle", { autoAlpha: 0 })
   });
 }

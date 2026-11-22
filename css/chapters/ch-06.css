@@ -8,7 +8,6 @@
 }
 
 #sun {
-    content: "";
     position: absolute;
     inset: 0;
     transform-origin: 28% 28%;
@@ -63,7 +62,6 @@
 }
 
 #moon {
-    content: "";
     position: absolute;
     inset: 0;
     transform-origin: 28% 28%;
@@ -259,7 +257,7 @@
 .frog6 {
     animation: loop 2s ease-in-out infinite;
     animation-timeline: scroll();
-    animation-range: 75% 100%;
+    animation-range: 75% 90%;
     animation-iteration-count: 1;
 }
 
@@ -267,4 +265,25 @@
   .frog6 {
     animation: none;
   }
+}
+
+#circle {
+    --circle-x: 50%;
+    --circle-y: 50%;
+    --circle-radius: 200vmax;
+    position: absolute;
+    inset: 0;
+    z-index: 200;
+    pointer-events: none;
+    background: rgba(0, 0, 0, 1);
+    -webkit-mask: radial-gradient(
+        circle var(--circle-radius) at var(--circle-x) var(--circle-y),
+        transparent 0 99%,
+        #000 100%
+    );
+    mask: radial-gradient(
+        circle var(--circle-radius) at var(--circle-x) var(--circle-y),
+        transparent 0 99%,
+        #000 100%
+    );
 }
