@@ -24,7 +24,7 @@ async function showWeather(section) {
     const data = await response.json();
     console.log(data);
     const { rain, snowfall, weather_code } = data.current;
-    weather = "sun"; // pour tester
+    weather = "snow"; // pour tester
 
     /*if (snowfall > 0 || (weather_code >= 71 && weather_code <= 86)) {
       weather = "snow";
@@ -123,8 +123,7 @@ export function animate(section, chapter) {
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#end", { autoAlpha: 0 });
     gsap.set("#end h2", { autoAlpha: 0, scale: 1.5 });
-    gsap.set("#end p:first-of-type", { autoAlpha: 0 });
-    gsap.set("#end p:last-of-type", { autoAlpha: 0 });
+    const text = SplitText.create("#end p", { type: "lines", mask: "lines" });
 
     gsap.timeline({
       scrollTrigger: {
@@ -138,7 +137,7 @@ export function animate(section, chapter) {
     .to("#end", { autoAlpha: 1, duration: 30 })
     .to("#end h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#end h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
-    .to("#end p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
+    .from(text.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to({}, { duration: 200 })
     .to("#end", { autoAlpha: 0, duration: 50 });
   });

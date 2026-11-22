@@ -68,6 +68,7 @@
     inset: 0;
     transform-origin: 28% 28%;
     z-index: 50;
+    opacity: 0.7;
     background:
         radial-gradient(circle at 28% 28%,
             rgba(210, 212, 214, 1) 0 4%,
@@ -189,7 +190,7 @@
     width: 90vw;
     left: 5vw;
     position: absolute;
-    top: 2vh;
+    top: 7vh;
     text-align: center;
     z-index: 100;
 }
