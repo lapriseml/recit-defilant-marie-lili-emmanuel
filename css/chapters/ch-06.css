@@ -58,7 +58,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(0, 0, 0, 0.6);
+    background: rgba(0, 0, 0, 0.5);
     z-index: 60;
 }
 
@@ -68,7 +68,6 @@
     inset: 0;
     transform-origin: 28% 28%;
     z-index: 50;
-    opacity: 0.9;
     background:
         radial-gradient(circle at 28% 28%,
             rgba(210, 212, 214, 1) 0 4%,

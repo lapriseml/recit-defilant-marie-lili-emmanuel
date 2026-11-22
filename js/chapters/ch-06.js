@@ -70,9 +70,9 @@ async function showWeather(section) {
       const moon = section.querySelector("#moon");
       if (moon) {
         gsap.timeline({ repeat: -1, repeatDelay: 0 })
-          .to(moon, { scale: 1.2, duration: 2 })
+          .to(moon, { scale: 1.3, duration: 2 })
           .to(moon, { scale: 1, duration: 2 })
-          .to(moon, { scale: 1.2, duration: 2 })
+          .to(moon, { scale: 1.3, duration: 2 })
           .to(moon, { scale: 1, duration: 2 });
       }
     });
@@ -90,9 +90,9 @@ async function showWeather(section) {
       if (sun) {
         sun.hidden = false;
         gsap.timeline({ repeat: -1, repeatDelay: 0 })
-          .to(sun, { scale: 1.2, duration: 2 })
+          .to(sun, { scale: 1.3, duration: 2 })
           .to(sun, { scale: 1, duration: 2 })
-          .to(sun, { scale: 1.2, duration: 2 })
+          .to(sun, { scale: 1.3, duration: 2 })
           .to(sun, { scale: 1, duration: 2 });
       }
     });
