@@ -257,7 +257,7 @@
 .frog6 {
     animation: loop 2s ease-in-out infinite;
     animation-timeline: scroll();
-    animation-range: 75% 90%;
+    animation-range: 75% 95%;
     animation-iteration-count: 1;
 }
 
