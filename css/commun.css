@@ -114,7 +114,7 @@ p {
     background-color: #33FF33;
 }
 
-.chapitres-nav {
+.chapters-nav {
     opacity: 0;
     visibility: hidden;
     transition: 0.2s ease;
@@ -127,12 +127,12 @@ p {
     z-index: 10;
 }
 
-.chapitres-nav.opened {
+.chapters-nav.opened {
     opacity: 1;
     visibility: visible;
 }
 
-.chapitres-nav ol {
+.chapters-nav ol {
     list-style: none;
     height: 100%;
     display: flex;
@@ -141,7 +141,7 @@ p {
     justify-content: space-between;
 }
 
-.chapitres-nav a.actif {
+.chapters-nav a.actif {
     font-weight: 900;
     color: #F8FF2E;
 }
@@ -151,10 +151,10 @@ a {
     color: #A70CFF;
 }
 
-/* #monstre, #sos, #fin {
+/* #monster, #sos, #end {
     display: none;
 }
 
-#intro, #rencontre, #reunion, #enlevement {
+#intro, #meeting, #reunion, #kidnapping {
     display: none;
 }*/

@@ -34,7 +34,7 @@
   },
 
   {
-    "id": "rencontre",
+    "id": "meeting",
     "number": 1,
     "title": "une rencontre",
     "incharge": "Marie-Lili",
@@ -79,7 +79,7 @@
   },
 
   {
-    "id": "monstre",
+    "id": "monster",
     "number": 2,
     "title": "un monstre",
     "incharge": "Emmanuel",
@@ -100,8 +100,8 @@
           "alt": "Grogu"
         },
         {
-          "class": "monstre2",
-          "src": "./assets/images/ch-02/monstre2.webp",
+          "class": "monster2",
+          "src": "./assets/images/ch-02/monster2.webp",
           "alt": "Monstre"
         }
       ]
@@ -109,7 +109,7 @@
   },
 
   {
-    "id": "enlevement",
+    "id": "kidnapping",
     "number": 3,
     "title": "l'enlèvement",
     "incharge": "Marie-Lili",
@@ -130,23 +130,23 @@
           "alt": "Grogu"
         },
         {
-          "class": "stormtroopers31",
-          "src": "./assets/images/ch-03/stormtroopers3.webp",
+          "class": "stormtrooper31",
+          "src": "./assets/images/ch-03/stormtrooper3.webp",
           "alt": "Stormtrooper"
         },
         {
-          "class": "stormtroopers32",
-          "src": "./assets/images/ch-03/stormtroopers3.webp",
+          "class": "stormtrooper32",
+          "src": "./assets/images/ch-03/stormtrooper3.webp",
           "alt": "Stormtrooper"
         },
         {
-          "class": "stormtroopers33",
-          "src": "./assets/images/ch-03/stormtroopers3.webp",
+          "class": "stormtrooper33",
+          "src": "./assets/images/ch-03/stormtrooper3.webp",
           "alt": "Stormtrooper"
         },
         {
-          "class": "stormtroopers34",
-          "src": "./assets/images/ch-03/stormtroopers3.webp",
+          "class": "stormtrooper34",
+          "src": "./assets/images/ch-03/stormtrooper3.webp",
           "alt": "Stormtrooper"
         }
       ]
@@ -205,23 +205,23 @@
           "alt": "Boba Fett"
         },
         {
-          "class": "stormtroopers51",
-          "src": "./assets/images/ch-05/stormtroopers5.webp",
+          "class": "stormtrooper51",
+          "src": "./assets/images/ch-05/stormtrooper5.webp",
           "alt": "Stormtrooper"
         },
         {
-          "class": "stormtroopers52",
-          "src": "./assets/images/ch-05/stormtroopers5.webp",
+          "class": "stormtrooper52",
+          "src": "./assets/images/ch-05/stormtrooper5.webp",
           "alt": "Stormtrooper"
         },
         {
-          "class": "stormtroopers53",
-          "src": "./assets/images/ch-05/stormtroopers5.webp",
+          "class": "stormtrooper53",
+          "src": "./assets/images/ch-05/stormtrooper5.webp",
           "alt": "Stormtrooper"
         },
         {
-          "class": "stormtroopers54",
-          "src": "./assets/images/ch-05/stormtroopers5.webp",
+          "class": "stormtrooper54",
+          "src": "./assets/images/ch-05/stormtrooper5.webp",
           "alt": "Stormtrooper"
         },
         {
@@ -244,7 +244,7 @@
   },
 
   {
-    "id": "fin",
+    "id": "end",
     "number": 6,
     "title": "la fin",
     "incharge": "Emmanuel + Marie-Lili",

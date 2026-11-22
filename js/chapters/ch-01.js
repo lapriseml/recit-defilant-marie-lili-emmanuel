@@ -17,10 +17,10 @@ export function animate(section, chapter) {
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
-    gsap.set("#rencontre", { autoAlpha: 0 });
-    gsap.set("#rencontre h2", { autoAlpha: 0, scale: 1.5 });
-    gsap.set("#rencontre p:first-of-type", { autoAlpha: 0 });
-    gsap.set("#rencontre p:last-of-type", { autoAlpha: 0 });
+    gsap.set("#meeting", { autoAlpha: 0 });
+    gsap.set("#meeting h2", { autoAlpha: 0, scale: 1.5 });
+    gsap.set("#meeting p:first-of-type", { autoAlpha: 0 });
+    gsap.set("#meeting p:last-of-type", { autoAlpha: 0 });
     gsap.set(".din1", { autoAlpha: 0 });
     gsap.set(".din1 img", { xPercent: -25 });
     gsap.set(".grogu1 img", { xPercent: -50 });
@@ -32,24 +32,24 @@ export function animate(section, chapter) {
 
     gsap.timeline({
       scrollTrigger: {
-        trigger: "#rencontre",
+        trigger: "#meeting",
         start: "top top",
         end: "+1500%",
         pin: true,
         scrub: 1,
       },
     })
-    .to("#rencontre", { autoAlpha: 1, duration: 30 })
-    .to("#rencontre h2", { autoAlpha: 1, scale: 1, duration: 30 })
-    .to("#rencontre h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
+    .to("#meeting", { autoAlpha: 1, duration: 30 })
+    .to("#meeting h2", { autoAlpha: 1, scale: 1, duration: 30 })
+    .to("#meeting h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
     .to(".ship1", { autoAlpha: 1, scale: 4, y: "5vh", duration: 30 })
     .set(".ship1 img", { xPercent: 0 })
-    .to("#rencontre p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
+    .to("#meeting p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
     .to(".din1", { autoAlpha: 1, duration: 30 }, "<")
     .to(".din1", { x: "118vw", duration: 30 })
-    .to("#rencontre", { x: () => -document.querySelector("#rencontre").offsetWidth / 2, duration: 30 }, "<")
+    .to("#meeting", { x: () => -document.querySelector("#meeting").offsetWidth / 2, duration: 30 }, "<")
     .set(".din1 img", { xPercent: -50 })
-    .to("#rencontre p:last-of-type", { autoAlpha: 1, y: "7vh", duration: 30 }, "+=0.5")
+    .to("#meeting p:last-of-type", { autoAlpha: 1, y: "7vh", duration: 30 }, "+=0.5")
     .set(".din1 img", { xPercent: -75 })
     .set(".grogu1 img", { xPercent: 0 })
     .to(".heart13", { autoAlpha: 1, scale: 1, y: "-7vh", x: "1.5vw", duration: 30 })
@@ -59,22 +59,22 @@ export function animate(section, chapter) {
     .to(".heart12", { autoAlpha: 0, scale: 0, duration: 30 },"-=10" )
     .to(".heart11", { autoAlpha: 0, scale: 0, duration: 30 },"-=15" )
     .to({}, { duration: 50 })
-    .to("#rencontre", { autoAlpha: 0, duration: 200 });
+    .to("#meeting", { autoAlpha: 0, duration: 200 });
   });
 
   mm.add("(prefers-reduced-motion: reduce)", () => {
     gsap.timeline({
       scrollTrigger: {
-        trigger: "#rencontre",
+        trigger: "#meeting",
         start: "top top",
         end: "+500%",
         pin: true,
         scrub: 1,
       },
     })
-    .set("#rencontre h2", { autoAlpha: 0 })
-    .set("#rencontre p:first-of-type", { y: "5vh" })
-    .set("#rencontre p:last-of-type", { x: "-100vw", y: "18vh" })
+    .set("#meeting h2", { autoAlpha: 0 })
+    .set("#meeting p:first-of-type", { y: "5vh" })
+    .set("#meeting p:last-of-type", { x: "-100vw", y: "18vh" })
     .set(".ship1", { autoAlpha: 0 })
     .set(".din1", { x: "18vw" })
     .set(".din1 img", { xPercent: -75 })

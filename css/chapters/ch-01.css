@@ -1,14 +1,14 @@
 /* Chapitre 1 : Marie-Lili */
  
-#rencontre {
+#meeting {
     width: 200vw;
-    background-image: url('../../assets/images/ch-01/rencontre.webp');
+    background-image: url('../../assets/images/ch-01/meeting.webp');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 }
  
-#rencontre h2 {
+#meeting h2 {
     width: 50vw;
     height: 50vh;
     position: absolute;
@@ -20,7 +20,7 @@
     z-index: 100;
 }
  
-#rencontre p:first-of-type {
+#meeting p:first-of-type {
     width: 75vw;
     position: absolute;
     top: 2vh;
@@ -29,7 +29,7 @@
     z-index: 100;
 }
  
-#rencontre p:last-of-type {
+#meeting p:last-of-type {
     width: 75vw;
     position: absolute;
     top: 2vh;

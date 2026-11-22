@@ -31,7 +31,7 @@
       <button class="menu"
         type="button"
         :aria-expanded="menuOpen"
-        aria-controls="chapitres-nav"
+        aria-controls="chapters-nav"
         aria-label="Navigation"
         @click="menuOpen = !menuOpen">
         <span></span>
@@ -39,7 +39,7 @@
         <span></span>
       </button>
 
-      <nav class="chapitres-nav" :class="{ opened: menuOpen }" aria-label="Chapitres">
+      <nav id="chapters-nav" class="chapters-nav" :class="{ opened: menuOpen }" aria-label="Chapitres">
         <ol>
           <li v-for="(chapter, index) in chapters" :key="chapter.id">
             <a :href="'#' + chapter.id"
@@ -55,7 +55,7 @@
     </div>
 
     <!-- Intro : Marie-Lili -->
-    <section class="chapitre" id="intro">
+    <section class="chapter" id="intro">
       <div id="stars-intro"></div>
       <p>Il y a bien longtemps, dans une galaxie lointaine, très lointaine...</p>
       <h1>STAR WARS</h1>
@@ -75,7 +75,7 @@
     </section>
 
     <!-- Chapitre 1 : Marie-Lili -->
-    <section class="chapitre" id="rencontre">
+    <section class="chapter" id="meeting">
       <h2>une rencontre</h2>
       <p>...Un courageux chasseur de primes nommé Din Djarin, qui reçut la mission de voyager à travers l'espace, afin de capturer un mystérieux petit être appelé Grogu.</p><p>Mais lorsqu’il rencontra cette adorable petite créature aux grandes oreilles, son cœur se remplit de tendresse et il décida de la protéger plutôt que de la livrer.</p>
 
@@ -106,7 +106,7 @@
     </section>
 
     <!-- Chapitre 2 : Emmanuel -->
-    <section class="chapitre" id="monster">
+    <section class="chapter" id="monster">
       <h2>un monstre</h2>
       <p>Un jour, Din Djarin et Grogu affrontèrent ensemble un immense monstre qui menaçait de les écraser de sa force incroyable.</p><p>Alors que Din était en grand danger, Grogu utilisa un mystérieux pouvoir magique pour soulever la bête et sauver son ami, renforçant ainsi le lien précieux qui les unissait.</p>
 
@@ -125,7 +125,7 @@
     </section>
 
     <!-- Chapitre 3 : Marie-Lili -->
-    <section class="chapitre" id="enlevement">
+    <section class="chapter" id="kidnapping">
       <h2>l'enlèvement</h2>
       <p>Mais un jour, un terrible ennemi tendit un piège à Din Djarin et réussit à capturer le petit Grogu pour s’emparer de son mystérieux pouvoir.</p><p>Le cœur brisé, Din se retrouva seul et jura de traverser les étoiles et d’affronter les plus grands dangers pour retrouver son petit compagnon.</p>
 
@@ -137,26 +137,26 @@
         <img src="./assets/images/ch-03/grogu3.webp" alt="Grogu">
       </div>
 
-      <div class="stormtroopers31">
-        <img src="./assets/images/ch-03/stormtroopers3.webp" alt="Stormtrooper">
+      <div class="stormtrooper31">
+        <img src="./assets/images/ch-03/stormtrooper3.webp" alt="Stormtrooper">
       </div>
 
-      <div class="stormtroopers32">
-        <img src="./assets/images/ch-03/stormtroopers3.webp" alt="Stormtrooper">
+      <div class="stormtrooper32">
+        <img src="./assets/images/ch-03/stormtrooper3.webp" alt="Stormtrooper">
       </div>
 
-      <div class="stormtroopers33">
-        <img src="./assets/images/ch-03/stormtroopers3.webp" alt="Stormtrooper">
+      <div class="stormtrooper33">
+        <img src="./assets/images/ch-03/stormtrooper3.webp" alt="Stormtrooper">
       </div>
 
-      <div class="stormtroopers34">
-        <img src="./assets/images/ch-03/stormtroopers3.webp" alt="Stormtrooper">
+      <div class="stormtrooper34">
+        <img src="./assets/images/ch-03/stormtrooper3.webp" alt="Stormtrooper">
       </div>
 
     </section>
 
     <!-- Chapitre 4 : Emmanuel -->
-    <section class="chapitre" id="sos">
+    <section class="chapter" id="sos">
       <h2>sos</h2>
       <p>Déterminé à sauver Grogu, Din Djarin demanda l’aide à Boba Fett, un guerrier courageux qui accepta de l’accompagner dans sa périlleuse aventure.</p><p>Ensemble, ils préparèrent un plan audacieux et s’envolèrent vers le repaire de leur ennemi, prêts à tout pour réunir les deux amis.</p>
 
@@ -171,7 +171,7 @@
     </section>
 
     <!-- Chapitre 5 : Marie-Lili -->
-    <section class="chapitre" id="reunion">
+    <section class="chapter" id="reunion">
       <h2>une réunion</h2>
       <p>Après une bataille pleine de courage et de bravoure, Din Djarin et ses compagnons réussirent à vaincre leurs ennemis et à libérer le petit Grogu.</p><p>Din serra tendrement son petit protégé dans ses bras, et tous deux comprirent que rien, pas même les étoiles les plus lointaines, ne pourrait jamais les séparer.</p>
 
@@ -187,20 +187,20 @@
         <img src="./assets/images/ch-05/boba5.webp" alt="Boba Fett">
       </div>
 
-      <div class="stormtroopers51">
-        <img src="./assets/images/ch-05/stormtroopers5.webp" alt="Stormtrooper">
+      <div class="stormtrooper51">
+        <img src="./assets/images/ch-05/stormtrooper5.webp" alt="Stormtrooper">
       </div>
 
-      <div class="stormtroopers52">
-        <img src="./assets/images/ch-05/stormtroopers5.webp" alt="Stormtrooper">
+      <div class="stormtrooper52">
+        <img src="./assets/images/ch-05/stormtrooper5.webp" alt="Stormtrooper">
       </div>
 
-      <div class="stormtroopers53">
-        <img src="./assets/images/ch-05/stormtroopers5.webp" alt="Stormtrooper">
+      <div class="stormtrooper53">
+        <img src="./assets/images/ch-05/stormtrooper5.webp" alt="Stormtrooper">
       </div>
 
-      <div class="stormtroopers54">
-        <img src="./assets/images/ch-05/stormtroopers5.webp" alt="Stormtrooper">
+      <div class="stormtrooper54">
+        <img src="./assets/images/ch-05/stormtrooper5.webp" alt="Stormtrooper">
       </div>
 
       <div class="heart51">
@@ -218,7 +218,7 @@
     </section>
 
     <!-- Chapitre 6 : Emmanuel -->
-    <section class="chapitre" id="fin">
+    <section class="chapter" id="end">
       <div id="sun"></div>
       <div id="dust"></div>
       <div id="rain"></div>
@@ -274,7 +274,7 @@
     </section>
 
     <!-- Outro : Marie-Lili 
-    <section class="chapitre" id="outro">
+    <section class="chapter" id="outro">
       <div id="stars-outro"></div>
       <div class="text">
         <h1>CRÉDITS</h1>

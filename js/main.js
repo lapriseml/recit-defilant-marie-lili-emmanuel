@@ -1,19 +1,19 @@
-import * as ch00 from "./chapitres/intro.js";
-import * as ch01 from "./chapitres/ch-01.js";
-import * as ch02 from "./chapitres/ch-02.js";
-import * as ch03 from "./chapitres/ch-03.js";
-import * as ch04 from "./chapitres/ch-04.js";
-import * as ch05 from "./chapitres/ch-05.js";
-import * as ch06 from "./chapitres/ch-06.js";
-import * as ch07 from "./chapitres/outro.js";
+import * as ch00 from "./chapters/intro.js";
+import * as ch01 from "./chapters/ch-01.js";
+import * as ch02 from "./chapters/ch-02.js";
+import * as ch03 from "./chapters/ch-03.js";
+import * as ch04 from "./chapters/ch-04.js";
+import * as ch05 from "./chapters/ch-05.js";
+import * as ch06 from "./chapters/ch-06.js";
+import * as ch07 from "./chapters/outro.js";
 import { createProgressBar } from "./progression.js";
 import { createNavigation } from "./navigation.js";
  
-const sections = document.querySelectorAll(".chapitre");
+const sections = document.querySelectorAll(".chapter");
  
 const chapters = Array.from(sections).map((section) => ({
   id: section.id,
-  titre: section.querySelector("h2, h1").textContent,
+  title: section.querySelector("h2, h1").textContent,
 }));
 createProgressBar(chapters);
 createNavigation(chapters);
