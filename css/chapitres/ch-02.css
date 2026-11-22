@@ -1,13 +1,13 @@
 /* Chapitre 2 : Emmanuel */
 
-#monstre {
-    background-image: url('../../assets/images/ch-02/monstre.webp');
+#monster {
+    background-image: url('../../assets/images/ch-02/monster.webp');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 }
 
-#monstre h2 {
+#monster h2 {
     width: 50vw;
     height: 50vh;
     position: absolute;
@@ -19,7 +19,7 @@
     z-index: 100;
 }
 
-#monstre p:first-of-type {
+#monster p:first-of-type {
     width: 75vw;
     position: absolute;
     top: 2vh;
@@ -28,7 +28,7 @@
     z-index: 100;
 }
 
-#monstre p:last-of-type {
+#monster p:last-of-type {
     width: 75vw;
     position: absolute;
     top: 2vh;
@@ -73,7 +73,7 @@
     height: 100%;
 }
 
-.monstre2 {
+.monster2 {
     position: absolute;
     width: 60vw;
     max-width: 600px;
@@ -84,7 +84,7 @@
     z-index: 10;
 }
 
-.monstre2 img {
+.monster2 img {
     display: block;
     width: 300%;
     max-width: none;
