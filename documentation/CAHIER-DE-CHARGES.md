@@ -6,13 +6,17 @@
 
 ## 1. Le concept
 
-Notre récit raconte l’histoire de Din Djarin, un chasseur de primes surnommé Mando, qui rencontre Grogu, un petit être mystérieux qu’il décide de protéger. Ensemble, ils vivent de nombreuses aventures dans la galaxie, affrontent des dangers et développent un lien très fort. À travers ce conte, le visiteur doit retenir l’importance de l’amitié, du courage, de la confiance et de la famille, même lorsqu’elle n’est pas liée par le sang. Ce récit s’adresse principalement aux enfants et aux amateurs de contes fantastiques et de science-fiction.
+**En une phrase** : L'histoire de la saison 1 de Mandalorian & Grogu  
 
-**En une phrase** : Les aventures et péripéties de Din Djarin et Grogu
+**Notre angle** : L'histoire respecte les moments clés de la saison, racontée en format d'un conte pour enfants.
+
+**Notre identité visuelle** : les couleurs et typographies sont celles de Star Wars pour respecter l'identité de l'univers de Star Wars et les images sont générées dans un style "children book" pour respecter l'identité du conte pour enfants.
+
+**Notre moment surprenant** : ?  
 
 ## 2. Le storyboard
 
-L’histoire commence lorsque le Mandalorien rencontre Grogu, un petit être magique qu’il décide de protéger et d’accompagner dans une grande aventure. Après avoir affronté de nombreux dangers et vaincu leurs ennemis, ils retrouvent enfin la paix. Dès lors, ils vécurent heureux ensemble jusqu’à la fin des temps, unis par une amitié plus forte que tout.
+L’histoire commence lorsque Din Djarin rencontre Grogu, un petit être magique qu’il décide de protéger et d’accompagner dans une grande aventure. Après avoir affronté de nombreux dangers et vaincu leurs ennemis, ils retrouvent enfin la paix. Dès lors, ils vécurent heureux ensemble jusqu’à la fin des temps, unis par une amitié plus forte que tout.
 
 ## 3. Les chapitres
 
@@ -36,12 +40,14 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 |---|---|---|
 | Chapitres 2-4-6 | Emmanuel | Contenu, intégration, animations |
 | Chapitres 0-1-3-5 | Marie-Lili | Contenu, intégration, animations |
-| Média animable 1 : Spritesheet Webp | Emmanuel | Animer le spritesheet |
-| Média animable 2 : Spritesheet Webp | Marie-Lili | Animer le spritesheet |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | Marie-Lili : progression, Emmanuel : navigateur |
-| *Fetch* externe et dataviz | Marie-Lili | Fetch les données json |
-| Chargement des chapitres (JSON) | Marie-Lili | Remplir le dossier json |
-| Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
+| Média animable 1 : Spritesheet Webp | Emmanuel | Préparation et intégration |
+| Média animable 2 : Spritesheet Webp | Marie-Lili | Préparation et intégration |
+| Composant Vue : barre de progression | Marie-Lili | `js/progression.js'` |
+| Composant Vue : navigateur de chapitres | Emmanuel | `js/navigation.js` |
+| Extension GSAP : SplitText, chapitre 6 | Emmanuel | L'effet et son intégration |
+| *Fetch* externe et dataviz | Marie-Lili | |
+| Chargement des chapitres (JSON) | Marie-Lili | |
+| Structure commune (HTML, CSS de base, mise en page) | Marie-Lili | |
 
 ## 5. Le modèle de données
 
@@ -49,13 +55,37 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 ```json
 {
-  "id": 1,
-  "titre": "Une rencontre",
-  "texte": "Il était une fois, dans une galaxie lointaine, un courageux chasseur de primes nommé Din Djarin, qui reçut la mission de capturer un mystérieux petit être appelé Grogu. Mais lorsqu’il rencontra cette adorable petite créature aux grandes oreilles, son cœur se remplit de tendresse et il décida de la protéger plutôt que de la livrer.",
-  "medias": [
-    { "type": "image", "src": "assets/images/foret-fond.webp", "alt": "..." }
-  ]
-}
+    "id": "intro",
+    "number": 0,
+    "title": "STAR WARS",
+    "incharge": "Marie-Lili",
+    "text": [
+      "Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."
+    ],
+    "content": {
+      "covers": [
+        {
+          "id": "stars-intro"
+        }
+      ],
+      "images": [
+        {
+          "class": "mandalore",
+          "src": "./assets/images/intro/mandalore.webp",
+          "alt": "Planète Mandalore"
+        },
+        {
+          "class": "tatooine",
+          "src": "./assets/images/intro/tatooine.webp",
+          "alt": "Planète Tatooine"
+        },
+        {
+          "class": "ship",
+          "src": "./assets/images/intro/ship.webp",
+          "alt": "Vaisseau"
+        }
+      ]
+    }
 ```
 
 [Ajoutez ou retirez des propriétés selon vos besoins, et expliquez en 1 ou 2 phrases vos choix.]
@@ -73,7 +103,7 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
-| Tous | Tous | IA (deepai.org) | WebP | Marie=Lili |
+| Tous | Tous | IA (deepai.org) | WebP | Marie-Lili |
 
 Médias animables choisis :
 
