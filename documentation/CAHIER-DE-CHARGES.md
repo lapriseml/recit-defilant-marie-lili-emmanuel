@@ -20,12 +20,13 @@ L’histoire commence lorsque le Mandalorien rencontre Grogu, un petit être mag
 
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
-| 1 | Une rencontre | Rencontre de Din Djarin et Grogu | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3 plans | Marie-Lili |
-| 2 | Un monstre | Se font attaquer/Grogu sauve Din Djarin | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 3-4 plans | Marie-Lili |
-| 3 | L'enlèvement | Grogu se fait kinapper | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3-4 plans | Marie-Lili |
-| 4 | SOS | Din Djarin fait appel à ses amis pour l'aider | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 5 plans | Emmanuel |
-| 5 | La réunion | Din Djarin et ses amis vainquent les méchants | Parallaxe des personnages au défilement | CSS au défilement | Image en calques, 3 plans | Emmanuel |
-| 6 | Fin | Din Djarin sauve Grogu et trouvent la paix | Parallaxe des personnages en boucle | CSS en boucle | Image en calques, 3 plans | Emmanuel |
+| 0 | STAR WARS | intro de Star Wars et vaisseau de Din change de planète | Animations au défilement | GSAP ScrollTrigger | Spritesheet | Marie-Lili |
+| 1 | Une rencontre | Rencontre de Din Djarin et Grogu | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Marie-Lili |
+| 2 | Un monstre | Se font attaquer/Grogu sauve Din Djarin | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Emmanuel |
+| 3 | L'enlèvement | Grogu se fait kinapper | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Marie-Lili |
+| 4 | SOS | Din Djarin fait appel à ses amis pour l'aider | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Emmanuel |
+| 5 | La réunion | Din Djarin et ses amis vainquent les méchants | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Marie-Lili |
+| 6 | Fin | Din Djarin sauve Grogu et trouvent la paix | Animations personnages au défilement | CSS au défilement | Images | Emmanuel |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
 
@@ -34,12 +35,12 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
 | Chapitres 2-4-6 | Emmanuel | Contenu, intégration, animations |
-| Chapitres 1-3-5 | Marie-Lili | Contenu, intégration, animations |
-| Média animable 1 : Webp | Emmanuel | Préparation et intégration |
-| Média animable 2 : Webp | Marie-Lili | Préparation et intégration |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | Marie-Lili barre de progression, Emmanuel navigateur de chapitres. |
-| *Fetch* externe et dataviz | Emmanuel | |
-| Chargement des chapitres (JSON) | Marie-Lili | |
+| Chapitres 0-1-3-5 | Marie-Lili | Contenu, intégration, animations |
+| Média animable 1 : Spritesheet Webp | Emmanuel | Animer le spritesheet |
+| Média animable 2 : Spritesheet Webp | Marie-Lili | Animer le spritesheet |
+| Composant Vue : [navigateur de chapitres ou barre de progression] | Marie-Lili : progression, Emmanuel : navigateur |
+| *Fetch* externe et dataviz | Marie-Lili | Fetch les données json |
+| Chargement des chapitres (JSON) | Marie-Lili | Remplir le dossier json |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
 
 ## 5. Le modèle de données
@@ -63,28 +64,27 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
-- **Chapitre** : 1
-- **Genre de données souhaitées** : la température heure par heure de Laval
-- **Ce qu'elles racontent dans le récit** : Le background changera selon la météo (pluie, soleil, neige)
+- **Chapitre** : 6
+- **Genre de données souhaitées** : la température heure par heure de Montréal
+- **Ce qu'elles racontent dans le récit** : Le background changera selon la météo (pluie, soleil, neige) et il y aura des animations pour chaque météo
 - **Pistes d'API, si vous en avez trouvé** : N/A
 
 ## 7. L'inventaire des médias
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
-| Tous | Tous | IA (deepai.org) | PNG | Ensemble |
+| Tous | Tous | IA (deepai.org) | WebP | Marie=Lili |
 
 Médias animables choisis :
 
-- Marie-Lili : image en calques, pour le chapitre 1-3-5
-- Emmanuel : image en calques, pour le chapitre 2-4-6
+Spritesheets, pour les chapitre 0-1-2-3-4-5
 
 ## 8. Les choix technologiques
 
 [Pour chaque outil, 1 ou 2 phrases : pourquoi lui, pour ce projet.]
 
 - **GSAP + ScrollTrigger** : Nous voulons le ScrollTrigger pour le projet, car cela rajoutera de l'immersion au projet, tout en étant facile à comprendre pour les plus jeunes.
-- **Vue.js (CDN)** : Nous n'avons pas vu cela en classe, nous ne pouvons donc pas décider de son utilisation pour le projet.
+- **Vue.js (CDN)** : Progression et navigation car obligatoire
 - **Hébergement** : Github Pages, car c'est le plus simple à utiliser et le seul que nous avons déjà perfectionné.
 - **Autres** (Anime.js, Chart.js, etc., s'il y a lieu) : N/A
 
