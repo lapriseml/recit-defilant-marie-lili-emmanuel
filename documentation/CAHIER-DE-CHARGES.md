@@ -40,12 +40,12 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 |---|---|---|
 | Chapitres 2-4-6 | Emmanuel | Contenu, intégration, animations |
 <<<<<<< HEAD
-| Chapitres 1-3-5 | Marie-Lili | Contenu, intégration, animations |
-| Média animable 1 : Webp | Emmanuel | Préparation et intégration |
-| Média animable 2 : Webp | Marie-Lili | Préparation et intégration |
-| Composant Vue : [navigateur de chapitres ou barre de progression] | Marie-Lili barre de progression, Emmanuel navigateur de chapitres. |
-| *Fetch* externe et dataviz | Emmanuel | |
-| Chargement des chapitres (JSON) | Marie-Lili | |
+| Chapitres 0-1-3-5 | Marie-Lili | Contenu, intégration, animations |
+| Média animable 1 : Spritesheet Webp | Emmanuel | Animer le spritesheet |
+| Média animable 2 : Spritesheet Webp | Marie-Lili | Animer le spritesheet |
+| Composant Vue : [navigateur de chapitres ou barre de progression] | Marie-Lili : progression, Emmanuel : navigateur |
+| *Fetch* externe et dataviz | Marie-Lili | Fetch les données json |
+| Chargement des chapitres (JSON) | Marie-Lili | Remplir le dossier json |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
 =======
 | Chapitres 0-1-3-5 | Marie-Lili | Contenu, intégration, animations |
@@ -114,7 +114,7 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
 <<<<<<< HEAD
-| Tous | Tous | IA (deepai.org) | PNG | Ensemble |
+| Tous | Tous | IA (deepai.org) | WebP | Marie=Lili |
 =======
 | Tous | Tous | IA (deepai.org) | WebP | Marie-Lili |
 >>>>>>> ebbd78e (Update CAHIER-DE-CHARGES.md)
