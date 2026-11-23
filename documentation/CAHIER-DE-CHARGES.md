@@ -39,6 +39,7 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
 | Chapitres 2-4-6 | Emmanuel | Contenu, intégration, animations |
+<<<<<<< HEAD
 | Chapitres 1-3-5 | Marie-Lili | Contenu, intégration, animations |
 | Média animable 1 : Webp | Emmanuel | Préparation et intégration |
 | Média animable 2 : Webp | Marie-Lili | Préparation et intégration |
@@ -46,6 +47,17 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | *Fetch* externe et dataviz | Emmanuel | |
 | Chargement des chapitres (JSON) | Marie-Lili | |
 | Structure commune (HTML, CSS de base, mise en page) | Ensemble | |
+=======
+| Chapitres 0-1-3-5 | Marie-Lili | Contenu, intégration, animations |
+| Média animable 1 : Spritesheet Webp | Emmanuel | Préparation et intégration |
+| Média animable 2 : Spritesheet Webp | Marie-Lili | Préparation et intégration |
+| Composant Vue : barre de progression | Marie-Lili | `js/progression.js'` |
+| Composant Vue : navigateur de chapitres | Emmanuel | `js/navigation.js` |
+| Extension GSAP : SplitText, chapitre 6 | Emmanuel | L'effet et son intégration |
+| *Fetch* externe et dataviz | Marie-Lili | |
+| Chargement des chapitres (JSON) | Marie-Lili | |
+| Structure commune (HTML, CSS de base, mise en page) | Marie-Lili | |
+>>>>>>> ebbd78e (Update CAHIER-DE-CHARGES.md)
 
 ## 5. Le modèle de données
 
@@ -101,7 +113,11 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
+<<<<<<< HEAD
 | Tous | Tous | IA (deepai.org) | PNG | Ensemble |
+=======
+| Tous | Tous | IA (deepai.org) | WebP | Marie-Lili |
+>>>>>>> ebbd78e (Update CAHIER-DE-CHARGES.md)
 
 Médias animables choisis :
 
