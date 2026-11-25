@@ -57,7 +57,10 @@ async function init() {
   const allChapters = await loadChapters();
 
   const recit = document.querySelector('#recit');
-  recit.innerHTML = allChapters.map(createChapter).join("");
+  
+  recit.innerHTML = allChapters
+    .map(createChapter)
+    .join("");
 
   const sections = document.querySelectorAll(".chapter");
  
@@ -66,14 +69,14 @@ async function init() {
     title: section.querySelector("h2, h1").textContent,
   }));
 
+  createProgressBar(chapters);
+  createNavigation(chapters);
+
   gsap.registerPlugin(ScrollTrigger, SplitText);
 
   sections.forEach((section, index) => {
     chapterModules[index]?.animate(section);
   });
-
-  createProgressBar(chapters);
-  createNavigation(chapters);
 
   const musique = document.querySelector("#backgroundMusic");
 
