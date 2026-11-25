@@ -11,6 +11,11 @@
 **Notre angle** : L'histoire respecte les moments clés de la saison, racontée en format d'un conte pour enfants.
 
 **Notre identité visuelle** : les couleurs et typographies sont celles de Star Wars pour respecter l'identité de l'univers de Star Wars et les images sont générées dans un style "children book" pour respecter l'identité du conte pour enfants.
+**En une phrase** : L'histoire de la saison 1 de Mandalorian & Grogu  
+
+**Notre angle** : L'histoire respecte les moments clés de la saison, racontée en format d'un conte pour enfants.
+
+**Notre identité visuelle** : les couleurs et typographies sont celles de Star Wars pour respecter l'identité de l'univers de Star Wars et les images sont générées dans un style "children book" pour respecter l'identité du conte pour enfants.
 
 **Notre moment surprenant** : ?  
 
@@ -39,6 +44,7 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Élément | Responsable | Ce que ça comprend |
 |---|---|---|
 | Chapitres 2-4-6 | Emmanuel | Contenu, intégration, animations |
+<<<<<<< HEAD
 | Chapitres 0-1-3-5 | Marie-Lili | Contenu, intégration, animations |
 | Média animable 1 : Spritesheet Webp | Emmanuel | Préparation et intégration |
 | Média animable 2 : Spritesheet Webp | Marie-Lili | Préparation et intégration |
@@ -48,6 +54,17 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | *Fetch* externe et dataviz | Marie-Lili | |
 | Chargement des chapitres (JSON) | Marie-Lili | |
 | Structure commune (HTML, CSS de base, mise en page) | Marie-Lili | |
+=======
+| Chapitres 0-1-3-5 | Marie-Lili | Contenu, intégration, animations |
+| Média animable 1 : Spritesheet Webp | Emmanuel | Préparation et intégration |
+| Média animable 2 : Spritesheet Webp | Marie-Lili | Préparation et intégration |
+| Composant Vue : barre de progression | Marie-Lili | `js/progression.js'` |
+| Composant Vue : navigateur de chapitres | Emmanuel | `js/navigation.js` |
+| Extension GSAP : SplitText, chapitre 6 | Emmanuel | L'effet et son intégration |
+| *Fetch* externe et dataviz | Marie-Lili | |
+| Chargement des chapitres (JSON) | Marie-Lili | |
+| Structure commune (HTML, CSS de base, mise en page) | Marie-Lili | |
+>>>>>>> ebbd78e (Update CAHIER-DE-CHARGES.md)
 
 ## 5. Le modèle de données
 
@@ -55,6 +72,37 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 ```json
 {
+    "id": "intro",
+    "number": 0,
+    "title": "STAR WARS",
+    "incharge": "Marie-Lili",
+    "text": [
+      "Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."
+    ],
+    "content": {
+      "covers": [
+        {
+          "id": "stars-intro"
+        }
+      ],
+      "images": [
+        {
+          "class": "mandalore",
+          "src": "./assets/images/intro/mandalore.webp",
+          "alt": "Planète Mandalore"
+        },
+        {
+          "class": "tatooine",
+          "src": "./assets/images/intro/tatooine.webp",
+          "alt": "Planète Tatooine"
+        },
+        {
+          "class": "ship",
+          "src": "./assets/images/intro/ship.webp",
+          "alt": "Vaisseau"
+        }
+      ]
+    }
     "id": "intro",
     "number": 0,
     "title": "STAR WARS",
@@ -103,7 +151,11 @@ L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
 | Média | Chapitre | Source (produit, banque, IA) | Format | Responsable |
 |---|---|---|---|---|
+<<<<<<< HEAD
 | Tous | Tous | IA (deepai.org) | WebP | Marie-Lili |
+=======
+| Tous | Tous | IA (deepai.org) | WebP | Marie-Lili |
+>>>>>>> ebbd78e (Update CAHIER-DE-CHARGES.md)
 
 Médias animables choisis :
 
