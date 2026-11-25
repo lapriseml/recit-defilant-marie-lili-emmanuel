@@ -113,7 +113,7 @@ const section = document.querySelector("#end");
 const circle = section.querySelector("#circle");
 
 function positionCircle() {
-  const frog = section.querySelector(".frog6");
+  const frog = section.querySelector(".frog6:not([hidden])");
   const sectionRect = section.getBoundingClientRect();
   const frogRect = frog.getBoundingClientRect();
   const x = frogRect.left - sectionRect.left + frogRect.width / 2;
