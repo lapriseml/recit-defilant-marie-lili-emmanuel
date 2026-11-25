@@ -9,6 +9,8 @@ import * as ch07 from "./chapters/outro.js";
 import { createProgressBar } from "./progression.js";
 import { createNavigation } from "./navigation.js";
 
+const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06];
+
 async function loadChapters() {
   const response = await fetch('data/data.json');
   const chapters = await response.json();
@@ -64,8 +66,6 @@ async function init() {
     title: section.querySelector("h2, h1").textContent,
   }));
 
-  const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06];
-
   gsap.registerPlugin(ScrollTrigger, SplitText);
 
   sections.forEach((section, index) => {
@@ -80,6 +80,8 @@ async function init() {
   document.addEventListener("click", () => {
       musique.play();
   }, { once: true });
+
+  ScrollTrigger.refresh();
 }
 
 init();
