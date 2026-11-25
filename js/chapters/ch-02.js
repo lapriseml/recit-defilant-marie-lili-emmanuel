@@ -19,11 +19,11 @@ export function animate(section, chapter) {
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#monster", { autoAlpha: 0 });
     gsap.set("#monster h2", { autoAlpha: 0, scale: 1.5 });
-    gsap.set("#monster p:first-of-type", { autoAlpha: 0 });
-    gsap.set("#monster p:last-of-type", { autoAlpha: 0 });
     gsap.set(".din2", { autoAlpha: 0 });
     gsap.set(".grogu2", { autoAlpha: 0 });
     gsap.set(".monster2", { autoAlpha: 0 });
+    const text1 = SplitText.create("#monster p:first-of-type", { type: "lines", mask: "lines" });
+    const text2 = SplitText.create("#monster p:last-of-type", { type: "lines", mask: "lines" });
   
     gsap.timeline({
       scrollTrigger: {
@@ -37,13 +37,13 @@ export function animate(section, chapter) {
     .to("#monster", { autoAlpha: 1, duration: 30 })
     .to("#monster h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#monster h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
-    .to("#monster p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
+    .from(text1.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to(".din2", { autoAlpha: 1, duration: 30 })
     .to(".grogu2", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".monster2", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".monster2", { x: "-110vw", duration: 30 })
     .to("#monster p:first-of-type", { autoAlpha: 0, duration: 30 })
-    .to("#monster p:last-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
+    .from(text2.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .set(".din2 img", { xPercent: -33.333 })
     .set(".grogu2 img", { xPercent: -50})
     .set(".monster2 img", { xPercent: -33.333 })
