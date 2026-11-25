@@ -23,7 +23,7 @@
 #meeting p:first-of-type {
     width: 75vw;
     position: absolute;
-    top: 2vh;
+    top: 7vh;
     left: 12.5vw;
     text-align: center;
     z-index: 100;
@@ -32,7 +32,7 @@
 #meeting p:last-of-type {
     width: 75vw;
     position: absolute;
-    top: 2vh;
+    top: 7vh;
     right: 12.5vw;
     text-align: center;
     z-index: 100;

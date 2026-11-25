@@ -19,8 +19,6 @@ export function animate(section, chapter) {
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#meeting", { autoAlpha: 0 });
     gsap.set("#meeting h2", { autoAlpha: 0, scale: 1.5 });
-    gsap.set("#meeting p:first-of-type", { autoAlpha: 0 });
-    gsap.set("#meeting p:last-of-type", { autoAlpha: 0 });
     gsap.set(".din1", { autoAlpha: 0 });
     gsap.set(".din1 img", { xPercent: -25 });
     gsap.set(".grogu1 img", { xPercent: -50 });
@@ -28,7 +26,9 @@ export function animate(section, chapter) {
     gsap.set(".heart12", { autoAlpha: 0, scale: 0 });
     gsap.set(".heart13", { autoAlpha: 0, scale: 0 });
     gsap.set(".ship1", { autoAlpha: 0, y: "-100vh" });
-    gsap.set(".ship1 img", { xPercent: -50 });  
+    gsap.set(".ship1 img", { xPercent: -50 });
+    const text1 = SplitText.create("#meeting p:first-of-type", { type: "lines", mask: "lines" });
+    const text2 = SplitText.create("#meeting p:last-of-type", { type: "lines", mask: "lines" });
 
     gsap.timeline({
       scrollTrigger: {
@@ -44,12 +44,12 @@ export function animate(section, chapter) {
     .to("#meeting h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
     .to(".ship1", { autoAlpha: 1, scale: 4, y: "5vh", duration: 30 })
     .set(".ship1 img", { xPercent: 0 })
-    .to("#meeting p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
+    .from(text1.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to(".din1", { autoAlpha: 1, duration: 30 }, "<")
     .to(".din1", { x: "118vw", duration: 30 })
     .to("#meeting", { x: () => -document.querySelector("#meeting").offsetWidth / 2, duration: 30 }, "<")
     .set(".din1 img", { xPercent: -50 })
-    .to("#meeting p:last-of-type", { autoAlpha: 1, y: "7vh", duration: 30 }, "+=0.5")
+    .from(text2.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .set(".din1 img", { xPercent: -75 })
     .set(".grogu1 img", { xPercent: 0 })
     .to(".heart13", { autoAlpha: 1, scale: 1, y: "-7vh", x: "1.5vw", duration: 30 })
