@@ -109,22 +109,6 @@ export function createMedia(chapter) {
   return ``;
 }
 
-const section = document.querySelector("#end");
-const circle = section.querySelector("#circle");
-
-function positionCircle() {
-  const frog = section.querySelector(".frog6:not([hidden])");
-  const sectionRect = section.getBoundingClientRect();
-  const frogRect = frog.getBoundingClientRect();
-  const x = frogRect.left - sectionRect.left + frogRect.width / 2;
-  const y = frogRect.top - sectionRect.top + frogRect.height / 2;
-  circle.style.setProperty("--circle-x", `${x}px`);
-  circle.style.setProperty("--circle-y", `${y}px`);
-  requestAnimationFrame(positionCircle);
-}
-positionCircle();
-window.addEventListener("resize", positionCircle);
- 
 // Appelée par main.js, une fois tout le HTML dans la page.
 // section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
@@ -132,6 +116,21 @@ export function animate(section, chapter) {
   // Cherchez vos éléments DANS la section :
   // section.querySelector(".foret")
 
+  const circle = section.querySelector("#circle");
+
+  function positionCircle() {
+    const frog = section.querySelector(".frog6:not([hidden])");
+    const sectionRect = section.getBoundingClientRect();
+    const frogRect = frog.getBoundingClientRect();
+    const x = frogRect.left - sectionRect.left + frogRect.width / 2;
+    const y = frogRect.top - sectionRect.top + frogRect.height / 2;
+    circle.style.setProperty("--circle-x", `${x}px`);
+    circle.style.setProperty("--circle-y", `${y}px`);
+    requestAnimationFrame(positionCircle);
+  }
+  positionCircle();
+  window.addEventListener("resize", positionCircle);
+  
   observeOnce(section, (el) => showWeather(el));
 
   const mm = gsap.matchMedia();

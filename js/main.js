@@ -8,26 +8,83 @@ import * as ch06 from "./chapters/ch-06.js";
 import * as ch07 from "./chapters/outro.js";
 import { createProgressBar } from "./progression.js";
 import { createNavigation } from "./navigation.js";
- 
-const sections = document.querySelectorAll(".chapter");
- 
-const chapters = Array.from(sections).map((section) => ({
-  id: section.id,
-  title: section.querySelector("h2, h1").textContent,
-}));
-createProgressBar(chapters);
-createNavigation(chapters);
 
- 
-gsap.registerPlugin(ScrollTrigger, SplitText);
- 
-const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06, ch07];
-sections.forEach((section, index) => {
-  chapterModules[index].animate(section);
-});
+const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06];
 
-const musique = document.querySelector("#backgroundMusic");
+async function loadChapters() {
+  const response = await fetch('data/data.json');
+  const chapters = await response.json();
+  return chapters;
+}
 
-document.addEventListener("click", () => {
-    musique.play();
-}, { once: true });
+function createChapter(chapter) {
+  const covers = (chapter.content?.covers ?? [])
+    .map((cover) => {
+      if (cover.elements) {
+        const elements = cover.elements
+          .map((element) => `<div class="${element.class}"></div>`)
+          .join("");
+        return `<div id="${cover.id}">${elements}</div>`;
+      }
+      return `<div id="${cover.id}"></div>`;
+    })
+    .join("");
+
+  const texts = (chapter.text ?? [])
+    .map((text) => `<p>${text}</p>`)
+    .join("");
+
+  const images = (chapter.content?.images ?? [])
+    .map((image) => `
+      <div class="${image.class}">
+        <img src="${image.src}" alt="${image.alt}">
+      </div>
+    `)
+    .join("");
+
+  return `
+    <section class="chapter" id="${chapter.id}">
+      ${chapter.bigTitle ? `<h1>${chapter.bigTitle}</h1>` : ""}
+      ${chapter.title ? `<h2>${chapter.title}</h2>` : ""}
+      ${covers}
+      ${texts}
+      ${images}
+    </section>
+  `;
+}
+
+async function init() {
+  const allChapters = await loadChapters();
+
+  const recit = document.querySelector('#recit');
+  
+  recit.innerHTML = allChapters
+    .map(createChapter)
+    .join("");
+
+  const sections = document.querySelectorAll(".chapter");
+ 
+  const chapters = Array.from(sections).map((section) => ({
+    id: section.id,
+    title: section.querySelector("h2, h1").textContent,
+  }));
+
+  createProgressBar(chapters);
+  createNavigation(chapters);
+
+  gsap.registerPlugin(ScrollTrigger, SplitText);
+
+  sections.forEach((section, index) => {
+    chapterModules[index]?.animate(section);
+  });
+
+  const musique = document.querySelector("#backgroundMusic");
+
+  document.addEventListener("click", () => {
+      musique.play();
+  }, { once: true });
+
+  ScrollTrigger.refresh();
+}
+
+init();

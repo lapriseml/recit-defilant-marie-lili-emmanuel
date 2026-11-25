@@ -2,7 +2,7 @@
   {
     "id": "intro",
     "number": 0,
-    "title": "STAR WARS",
+    "bigTitle": "STAR WARS",
     "incharge": "Marie-Lili",
     "text": [
       "Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."
@@ -20,9 +20,9 @@
           "alt": "Planète Mandalore"
         },
         {
-          "class": "tatooine",
-          "src": "./assets/images/intro/tatooine.webp",
-          "alt": "Planète Tatooine"
+          "class": "arvala-7",
+          "src": "./assets/images/intro/arvala-7.webp",
+          "alt": "Planète Arvala-7"
         },
         {
           "class": "ship",
@@ -279,6 +279,9 @@
             { "class": "aurora-light light3" },
             { "class": "aurora-light light4" }
           ]
+        },
+        {
+          "id": "circle"
         }
       ],
       "images": [
