@@ -19,14 +19,14 @@ export function animate(section, chapter) {
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#reunion", { autoAlpha: 0 });
     gsap.set("#reunion h2", { autoAlpha: 0, scale: 1.5 });
-    gsap.set("#reunion p:first-of-type", { autoAlpha: 0 });
-    gsap.set("#reunion p:last-of-type", { autoAlpha: 0 });
     gsap.set(".din5", { autoAlpha: 0 });
     gsap.set(".boba5", { autoAlpha: 0 });
     gsap.set(".grogu5", { autoAlpha: 0 });
     gsap.set(".stormtrooper51, .stormtrooper52, .stormtrooper53, .stormtrooper54", { autoAlpha: 0 });
     gsap.set(".stormtrooper51 img, .stormtrooper52 img, .stormtrooper53 img, .stormtrooper54 img", { xPercent: -33.333 });
     gsap.set(".heart51, .heart52, .heart53", { autoAlpha: 0, scale: 0 });
+    const text1 = SplitText.create("#reunion p:first-of-type", { type: "lines", mask: "lines" });
+    const text2 = SplitText.create("#reunion p:last-of-type", { type: "lines", mask: "lines" });
 
     gsap.timeline({
       scrollTrigger: {
@@ -71,7 +71,7 @@ export function animate(section, chapter) {
     .set(".boba5 img", { xPercent: -60 })
     .set(".stormtrooper51 img, .stormtrooper52 img, .stormtrooper53 img, .stormtrooper54 img", { xPercent: -33.333 })
     .to({}, { duration: 50 })
-    .to("#reunion p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
+    .from(text1.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to(".stormtrooper51, .stormtrooper52, .stormtrooper53, .stormtrooper54", { rotation: 90, duration: 30 })
     .set(".din5 img", { xPercent: -40 })
     .set(".boba5 img", { xPercent: -40 })
@@ -81,7 +81,7 @@ export function animate(section, chapter) {
     .set(".din5 img", { xPercent: -80 })
     .set(".boba5 img", { xPercent: -80 })
     .set(".grogu5 img", {xPercent: -50 })
-    .to("#reunion p:last-of-type", { autoAlpha: 1, y: "7vh", duration: 30 } )
+    .from(text2.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to(".din5", { x: "85vw", duration: 30 })
     .to(".grogu5", { x: "-18vw", y: "-6vh", duration: 30 }, "<" )
     .to(".heart53", { autoAlpha: 1, scale: 1, y: "-7vh", x: "1.5vw", duration: 30 })

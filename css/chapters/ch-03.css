@@ -22,7 +22,7 @@
 #kidnapping p:first-of-type {
     width: 75vw;
     position: absolute;
-    top: 2vh;
+    top: 7vh;
     left: 12.5vw;
     text-align: center;
     z-index: 100;
@@ -31,7 +31,7 @@
 #kidnapping p:last-of-type {
     width: 75vw;
     position: absolute;
-    top: 2vh;
+    top: 7vh;
     left: 12.5vw;
     text-align: center;
     z-index: 100;

@@ -19,11 +19,11 @@ export function animate(section, chapter) {
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#kidnapping", { autoAlpha: 0 });
     gsap.set("#kidnapping h2", { autoAlpha: 0, scale: 1.5 });
-    gsap.set("#kidnapping p:first-of-type", { autoAlpha: 0 });
-    gsap.set("#kidnapping p:last-of-type", { autoAlpha: 0 });
     gsap.set(".din3", { autoAlpha: 0 });
     gsap.set(".grogu3", { autoAlpha: 0 });
     gsap.set(".stormtrooper31, .stormtrooper32, .stormtrooper33, .stormtrooper34", { autoAlpha: 0, y: "-100vh" });
+    const text1 = SplitText.create("#kidnapping p:first-of-type", { type: "lines", mask: "lines" });
+    const text2 = SplitText.create("#kidnapping p:last-of-type", { type: "lines", mask: "lines" });
     
     gsap.timeline({
       scrollTrigger: {
@@ -37,7 +37,7 @@ export function animate(section, chapter) {
     .to("#kidnapping", { autoAlpha: 1, duration: 30 })
     .to("#kidnapping h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#kidnapping h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
-    .to("#kidnapping p:first-of-type", { autoAlpha: 1, y: "7vh", duration: 30 })
+    .from(text1.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to(".din3", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".grogu3", { autoAlpha: 1, duration: 30 }, "<" )
     .to({}, { duration: 50 })
@@ -62,7 +62,7 @@ export function animate(section, chapter) {
     .to(".grogu3", { y: "-100vh", duration: 30 })
     .to(".stormtrooper31, .stormtrooper32, .stormtrooper33, .stormtrooper34", { y: "-100vh", duration: 30 }, "<" )
     .set(".din3 img", { xPercent: -75 }, "<2" )
-    .to("#kidnapping p:last-of-type", { autoAlpha: 1, y: "7vh", duration: 30 } )
+    .from(text2.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to({}, { duration: 50 })
     .to("#kidnapping", { autoAlpha: 0, duration: 200 });
   });
