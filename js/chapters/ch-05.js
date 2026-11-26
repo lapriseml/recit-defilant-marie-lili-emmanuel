@@ -105,8 +105,8 @@ export function animate(section, chapter) {
       },
     })
     .set("#reunion h2", { autoAlpha: 0 })
-    .set("#reunion p:first-of-type", { y: "5vh" })
-    .set("#reunion p:last-of-type", { y: "18vh" })
+    .set("#reunion p:first-of-type", { y: "0vh" })
+    .set("#reunion p:last-of-type", { y: "15vh" })
     .set(".din5", { x: "80vw", y: "20vh" })
     .set(".din5 img", { xPercent: -80 })
     .set(".grogu5", { x: "-15vw", y: "-6vh" })

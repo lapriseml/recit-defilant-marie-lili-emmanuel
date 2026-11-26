@@ -63,8 +63,8 @@ export function animate(section, chapter) {
     .set("#intro h1", { autoAlpha: 0 })
     .set("#intro p", { y: "-25vh" })
     .set(".ship img", { xPercent: -50 })
-    .set(".mandalore", { scale: 0.6, x: "-20vw"})
-    .set(".tatooine", { x: "20vw"})
-    .set(".ship", { y: "-20vh" });
+    .set(".mandalore", { x: "5vw"})
+    .set(".arvala-7", { x: "20vw"})
+    .set(".ship", { x: "25vw", y: "-20vh" });
   });
 }
