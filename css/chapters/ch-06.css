@@ -162,6 +162,57 @@
   }
 }
 
+#btn-sun {
+    position: absolute;
+    width: 10vw;
+    right: 14vw;
+    bottom: 5vh;
+    background: transparent;
+    border: none;
+    z-index: 150;
+}
+
+#btn-sun img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+}
+
+#btn-rain {
+    position: absolute;
+    width: 10vw;
+    right: 8vw;
+    bottom: 5vh;
+    background: transparent;
+    border: none;
+    z-index: 150;
+}
+
+#btn-rain img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+}
+
+#btn-snow {
+    position: absolute;
+    width: 10vw;
+    right: 2vw;
+    bottom: 5vh;
+    background: transparent;
+    border: none;
+    z-index: 150;
+}
+
+#btn-snow img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+}
+
 /* Chapitre 6 : Emmanuel */
 
 #end {
