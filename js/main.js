@@ -9,7 +9,7 @@ import * as ch07 from "./chapters/outro.js";
 import { createProgressBar } from "./progression.js";
 import { createNavigation } from "./navigation.js";
 
-const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06];
+const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06, ch07];
 
 async function loadChapters() {
   const response = await fetch('data/data.json');
