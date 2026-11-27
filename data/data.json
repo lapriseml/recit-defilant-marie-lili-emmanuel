@@ -254,25 +254,32 @@
     "content": {
       "covers": [
         {
-          "id": "sun"
+          "id": "sun",
+          "class": "weather-sun"
         },
         {
-          "id": "dust"
+          "id": "dust",
+          "class": "weather-sun"
         },
         {
-          "id": "rain"
+          "id": "rain",
+          "class": "weather-rain"
         },
         {
-          "id": "lightning"
+          "id": "lightning",
+          "class": "weather-rain"
         },
         {
-          "id": "moon"
+          "id": "moon",
+          "class": "weather-rain"
         },
         {
-          "id": "snow"
+          "id": "snow",
+          "class": "weather-snow"
         },
         {
           "id": "aurora",
+          "class": "weather-snow",
           "elements": [
             { "class": "aurora-light light1" },
             { "class": "aurora-light light2" },
@@ -329,6 +336,26 @@
           "class": "frog6 weather-snow",
           "src": "./assets/images/ch-06/frog-snow.webp",
           "alt": "Grenouille"
+        }
+      ],
+      "buttons": [
+        {
+          "id": "btn-sun",
+          "weather": "sun",
+          "src": "./assets/images/ch-06/sun.webp",
+          "alt": "Météo soleil"
+        },
+        {
+          "id": "btn-rain",
+          "weather": "rain",
+          "src": "./assets/images/ch-06/rain.webp",
+          "alt": "Météo pluie"
+        },
+        {
+          "id": "btn-snow",
+          "weather": "snow",
+          "src": "./assets/images/ch-06/snow.webp",
+          "alt": "Météo neige"
         }
       ]
     }

@@ -20,13 +20,11 @@ async function loadChapters() {
 function createChapter(chapter) {
   const covers = (chapter.content?.covers ?? [])
     .map((cover) => {
-      if (cover.elements) {
-        const elements = cover.elements
-          .map((element) => `<div class="${element.class}"></div>`)
-          .join("");
-        return `<div id="${cover.id}">${elements}</div>`;
-      }
-      return `<div id="${cover.id}"></div>`;
+      const elements = (cover.elements ?? [])
+        .map((element) => `<div class="${element.class}"></div>`)
+        .join("");
+
+      return `<div id="${cover.id}" class="${cover.class}">${elements}</div>`;
     })
     .join("");
 
@@ -42,6 +40,14 @@ function createChapter(chapter) {
     `)
     .join("");
 
+  const buttons = (chapter.content?.buttons ?? [])
+    .map((button) => `
+      <button id="${button.id}" data-weather="${button.weather}">
+        <img src="${button.src}" alt="${button.alt}">
+      </button>
+    `)
+    .join("");
+
   return `
     <section class="chapter" id="${chapter.id}">
       ${chapter.bigTitle ? `<h1>${chapter.bigTitle}</h1>` : ""}
@@ -49,6 +55,7 @@ function createChapter(chapter) {
       ${covers}
       ${texts}
       ${images}
+      ${buttons}
     </section>
   `;
 }
