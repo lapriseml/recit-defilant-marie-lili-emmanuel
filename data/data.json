@@ -342,19 +342,19 @@
         {
           "id": "btn-sun",
           "weather": "sun",
-          "src": "./assets/images/ch-06/sun.webp",
+          "src": "./assets/images/ch-06/sun.svg",
           "alt": "Météo soleil"
         },
         {
           "id": "btn-rain",
           "weather": "rain",
-          "src": "./assets/images/ch-06/rain.webp",
+          "src": "./assets/images/ch-06/rain.svg",
           "alt": "Météo pluie"
         },
         {
           "id": "btn-snow",
           "weather": "snow",
-          "src": "./assets/images/ch-06/snow.webp",
+          "src": "./assets/images/ch-06/snow.svg",
           "alt": "Météo neige"
         }
       ]
