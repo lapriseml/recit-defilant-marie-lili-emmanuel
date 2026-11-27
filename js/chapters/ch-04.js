@@ -1,19 +1,7 @@
 /* Chapitre 4 : Emmanuel */
 
-// Appelée par main.js pendant la construction de la section.
-// Retourne le HTML du média de ce chapitre.
-export function createMedia(chapter) {
-  // Vos données : chapter.contenu (ex. chapter.contenu.sprite)
-  return ``;
-}
- 
-// Appelée par main.js, une fois tout le HTML dans la page.
-// section : l'élément <section> de ce chapitre.
 export function animate(section, chapter) {
-  // Vos animations ici : IntersectionObserver, GSAP...
-  // Cherchez vos éléments DANS la section :
-  // section.querySelector(".foret")
-  
+
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
@@ -70,8 +58,8 @@ export function animate(section, chapter) {
       },
     })
     .set("#sos h2", { autoAlpha: 0 })
-    .set("#sos p:first-of-type", { y: "5vh" })
-    .set("#sos p:last-of-type", { y: "20vh" })
+    .set("#sos p:first-of-type", { y: "0vh" })
+    .set("#sos p:last-of-type", { y: "15vh" })
     .set(".din4", { x: "70vw" })
     .set(".din4 img", { xPercent: -25 })
     .set(".boba4", { scaleX: -1 })
