@@ -1,4 +1,4 @@
-/* Chapitre 7 : Marie-Lili
+/* Chapitre 7 : Marie-Lili */
  
 export function animate(section, chapter) {
 
@@ -8,11 +8,7 @@ export function animate(section, chapter) {
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#outro", { autoAlpha: 0 });
-
-    const text = SplitText.create(".text", {
-      type: "lines",
-      mask: "lines",
-    });
+    const text = SplitText.create("#outro p", { type: "lines", mask: "lines" });
 
     gsap.timeline({
       scrollTrigger: {
@@ -24,13 +20,10 @@ export function animate(section, chapter) {
       },
     })
     .to("#outro", { autoAlpha: 1, duration: 30 })
-
-    .from(text.lines, {
-      yPercent: 100,
-      stagger: 0.2,
-      duration: 30,
-    })
-    
+    .from("#outro h1", { y:"100vh", duration: 200 })
+    .from("#outro p", { y:"100vh", duration: 200 },"<" )
+    .to("#outro h1", { autoAlpha: 0, duration: 30 },"-=10" )
+    .to(text.lines, { autoAlpha: 0, stagger: 10, duration: 30 },"-=20" )
     .to({}, { duration: 50 })
     .to("#outro", { autoAlpha: 0, duration: 200 });
   });
@@ -47,4 +40,4 @@ export function animate(section, chapter) {
     })
     // .set ....
   });
-}*/
+}
