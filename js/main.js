@@ -90,6 +90,7 @@ async function init() {
   createNavigation(chapters);
 
   gsap.registerPlugin(ScrollTrigger, SplitText);
+  await document.fonts.ready;
 
   sections.forEach((section, index) => {
     chapterModules[index]?.animate(section);

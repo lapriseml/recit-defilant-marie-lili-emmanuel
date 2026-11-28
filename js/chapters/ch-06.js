@@ -1,6 +1,6 @@
 /* API Dataviz : Marie-Lili */
 
-export function observeOnce(element, callback, margin = "500px") {
+export function observeOnce(element, callback, margin = "3000px") {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
