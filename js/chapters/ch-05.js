@@ -75,9 +75,9 @@ export function animate(section, chapter) {
     .to(".heart53", { autoAlpha: 1, scale: 1, y: "-7vh", x: "1.5vw", duration: 30 })
     .to(".heart52", { autoAlpha: 1, scale: 1, y: "-4vh", x: "-1.5vw", duration: 30 }, "<5" )
     .to(".heart51", { autoAlpha: 1, scale: 1, y: "-10vh", x: "1vw", duration: 30 }, "<5" )
-    .to(".heart53", { autoAlpha: 0, scale: 0, duration: 30 },"-=10" )
-    .to(".heart52", { autoAlpha: 0, scale: 0, duration: 30 },"-=10" )
-    .to(".heart51", { autoAlpha: 0, scale: 0, duration: 30 },"-=15" )
+    .to(".heart53", { autoAlpha: 0, scale: 0, duration: 30 }, "-=10" )
+    .to(".heart52", { autoAlpha: 0, scale: 0, duration: 30 }, "-=10" )
+    .to(".heart51", { autoAlpha: 0, scale: 0, duration: 30 }, "-=15" )
     .to({}, { duration: 50 })
     .to("#reunion", { autoAlpha: 0, duration: 200 });
   });

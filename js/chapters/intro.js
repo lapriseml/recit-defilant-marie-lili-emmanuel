@@ -1,4 +1,4 @@
-/* Chapitre 1 : Marie-Lili */
+/* Intro : Marie-Lili */
  
 export function animate(section, chapter) {
  
@@ -32,10 +32,10 @@ export function animate(section, chapter) {
     .to(".mandalore", { autoAlpha: 1, duration: 200 })
     .to(".ship", { scale: 1, y: "-20vh", duration: 200 })
     .to(".mandalore", { scale: 0, duration: 200 }, "<" )
-    .to(".ship", { x: "40vw", duration: 200 },"-=5" )
-    .to(".ship", { y: "5vh", scale: 0, duration: 200 },"-=5" )
-    .to(".arvala-7", { scale: 10, duration: 300 },"<5" )
-    .to("#intro", { autoAlpha: 0, duration: 200 }, "<");
+    .to(".ship", { x: "40vw", duration: 200 }, "-=5" )
+    .to(".ship", { y: "5vh", scale: 0, duration: 200 }, "-=5" )
+    .to(".arvala-7", { scale: 10, duration: 300 }, "<5" )
+    .to("#intro", { autoAlpha: 0, duration: 200 }, "<" );
   });
 
   mm.add("(prefers-reduced-motion: reduce)", () => {
@@ -51,8 +51,8 @@ export function animate(section, chapter) {
     .set("#intro h1", { autoAlpha: 0 })
     .set("#intro p", { y: "-25vh" })
     .set(".ship img", { xPercent: -50 })
-    .set(".mandalore", { x: "5vw"})
-    .set(".arvala-7", { x: "20vw"})
+    .set(".mandalore", { x: "5vw" })
+    .set(".arvala-7", { x: "20vw" })
     .set(".ship", { x: "25vw", y: "-20vh" });
   });
 }

@@ -29,7 +29,17 @@ function createChapter(chapter) {
     .join("");
 
   const texts = (chapter.text ?? [])
-    .map((text) => `<p>${text}</p>`)
+    .map((text) => {
+      if (typeof text === "string") {
+        return `<p>${text}</p>`;
+      }
+
+      return `
+        <div class="${text.class}">
+          <p>${text.content}</p>
+        </div>
+      `;
+    })
     .join("");
 
   const images = (chapter.content?.images ?? [])
