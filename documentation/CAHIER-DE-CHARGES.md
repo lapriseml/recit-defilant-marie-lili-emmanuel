@@ -10,14 +10,9 @@
 
 **Notre angle** : L'histoire respecte les moments clés de la saison, racontée en format d'un conte pour enfants.
 
-**Notre identité visuelle** : les couleurs et typographies sont celles de Star Wars pour respecter l'identité de l'univers de Star Wars et les images sont générées dans un style "children book" pour respecter l'identité du conte pour enfants.
-**En une phrase** : L'histoire de la saison 1 de Mandalorian & Grogu  
+**Notre identité visuelle** : Les couleurs et typographies sont celles de Star Wars pour respecter l'identité de l'univers de Star Wars et les images sont générées dans un style "children book" pour respecter l'identité du conte pour enfants.
 
-**Notre angle** : L'histoire respecte les moments clés de la saison, racontée en format d'un conte pour enfants.
-
-**Notre identité visuelle** : les couleurs et typographies sont celles de Star Wars pour respecter l'identité de l'univers de Star Wars et les images sont générées dans un style "children book" pour respecter l'identité du conte pour enfants.
-
-**Notre moment surprenant** : ?  
+**Notre moment surprenant** : L'intro et l'outro sont comme ceux de Star Wars 
 
 ## 2. Le storyboard
 
@@ -29,13 +24,14 @@ L’histoire commence lorsque Din Djarin rencontre Grogu, un petit être magique
 
 | # | Titre | Ce que le chapitre raconte | Animation signature | Technique | Médias | Responsable |
 |---|---|---|---|---|---|---|
-| 0 | STAR WARS | intro de Star Wars et vaisseau de Din change de planète | Animations au défilement | GSAP ScrollTrigger | Spritesheet | Marie-Lili |
+| 0 | STAR WARS | Intro de Star Wars et vaisseau de Din change de planète | Animations au défilement | GSAP ScrollTrigger | Spritesheet | Marie-Lili |
 | 1 | Une rencontre | Rencontre de Din Djarin et Grogu | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Marie-Lili |
 | 2 | Un monstre | Se font attaquer/Grogu sauve Din Djarin | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Emmanuel |
 | 3 | L'enlèvement | Grogu se fait kinapper | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Marie-Lili |
 | 4 | SOS | Din Djarin fait appel à ses amis pour l'aider | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Emmanuel |
 | 5 | La réunion | Din Djarin et ses amis vainquent les méchants | Animations personnages au défilement | GSAP ScrollTrigger | Spritesheet | Marie-Lili |
 | 6 | Fin | Din Djarin sauve Grogu et trouvent la paix | Animations personnages au défilement | CSS au défilement | Images | Emmanuel |
+| 7 | CRÉDITS | Outro de Star Wars (crédits) | Animations au défilement | GSAP ScrollTrigger | aucun | Marie-Lili |
 
 Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, IntersectionObserver) apparaît au moins une fois.
 
@@ -50,7 +46,7 @@ Vérification : chaque technique (CSS au défilement, GSAP + ScrollTrigger, Inte
 | Composant Vue : barre de progression | Marie-Lili | `js/progression.js'` |
 | Composant Vue : navigateur de chapitres | Emmanuel | `js/navigation.js` |
 | Extension GSAP : SplitText, chapitre 1-2-3-4-5-6 | Marie-Lili + Emmanuel | L'effet et son intégration |
-| *Fetch* externe et dataviz | Marie-Lili | |
+| *Fetch* externe et dataviz + IntersectionObserver | Marie-Lili | |
 | Chargement des chapitres (JSON) | Marie-Lili | |
 | Structure commune (HTML, CSS de base, mise en page) | Marie-Lili | |
 
@@ -60,68 +56,38 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 
 ```json
 {
-    "id": "intro",
-    "number": 0,
-    "title": "STAR WARS",
-    "incharge": "Marie-Lili",
-    "text": [
-      "Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."
+  "id": "intro",
+  "number": 0,
+  "bigTitle": "STAR WARS",
+  "incharge": "Marie-Lili",
+  "text": [
+    "Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."
+  ],
+  "content": {
+    "covers": [
+      {
+        "id": "stars-intro"
+      }
     ],
-    "content": {
-      "covers": [
-        {
-          "id": "stars-intro"
-        }
-      ],
-      "images": [
-        {
-          "class": "mandalore",
-          "src": "./assets/images/intro/mandalore.webp",
-          "alt": "Planète Mandalore"
-        },
-        {
-          "class": "tatooine",
-          "src": "./assets/images/intro/tatooine.webp",
-          "alt": "Planète Tatooine"
-        },
-        {
-          "class": "ship",
-          "src": "./assets/images/intro/ship.webp",
-          "alt": "Vaisseau"
-        }
-      ]
-    }
-    "id": "intro",
-    "number": 0,
-    "title": "STAR WARS",
-    "incharge": "Marie-Lili",
-    "text": [
-      "Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."
-    ],
-    "content": {
-      "covers": [
-        {
-          "id": "stars-intro"
-        }
-      ],
-      "images": [
-        {
-          "class": "mandalore",
-          "src": "./assets/images/intro/mandalore.webp",
-          "alt": "Planète Mandalore"
-        },
-        {
-          "class": "tatooine",
-          "src": "./assets/images/intro/tatooine.webp",
-          "alt": "Planète Tatooine"
-        },
-        {
-          "class": "ship",
-          "src": "./assets/images/intro/ship.webp",
-          "alt": "Vaisseau"
-        }
-      ]
-    }
+    "images": [
+      {
+        "class": "mandalore",
+        "src": "./assets/images/intro/mandalore.webp",
+        "alt": "Planète Mandalore"
+      },
+      {
+        "class": "arvala-7",
+        "src": "./assets/images/intro/arvala-7.webp",
+        "alt": "Planète Arvala-7"
+      },
+      {
+        "class": "ship",
+        "src": "./assets/images/intro/ship.webp",
+        "alt": "Vaisseau"
+      }
+    ]
+  }
+}
 ```
 
 [Ajoutez ou retirez des propriétés selon vos besoins, et expliquez en 1 ou 2 phrases vos choix.]
@@ -131,9 +97,12 @@ Un exemple d'objet chapitre, tel qu'il sera dans votre fichier JSON :
 L'API sera choisie au cours du mer. 11 nov. Pour l'instant, décrivez l'idée.
 
 - **Chapitre** : 6
-- **Genre de données souhaitées** : la température heure par heure de Montréal
-- **Ce qu'elles racontent dans le récit** : Le background changera selon la météo (pluie, soleil, neige) et il y aura des animations pour chaque météo
-- **Pistes d'API, si vous en avez trouvé** : N/A
+- **Genre de données souhaitées** : La température heure par heure de Montréal
+- **Ce qu'elles racontent dans le récit** : Le background changera selon la météo (soleil, pluie, neige), les personnages aussi (manteaux imperméables et costumes de papa noel) et il y aura des animations pour chaque météo (soleil, lune, orages, aurores boréales)
+- **Pistes d'API, si vous en avez trouvé** :
+- **Nom API** : Open-Meteo
+- **Lien API** : https://open-meteo.com/
+- **Chemin API** : https://api.open-meteo.com/v1/forecast?latitude=45.5017&longitude=-73.5673&current=rain,snowfall,weather_code&timezone=America/Toronto
 
 ## 7. L'inventaire des médias
 
