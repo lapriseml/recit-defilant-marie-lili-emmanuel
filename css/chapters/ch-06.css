@@ -31,9 +31,9 @@
     position: absolute;
     left: 50%;
     top: 50%;
-    width: 300vw;
-    height: 300vh;
-    transform: translate(-50%, -50%) rotate(-20deg);
+    width: 100vw;
+    height: 100vh;
+    transform: translate(-50%, -50%) rotate(-20deg) scale(1.6);
     transform-origin: center;
     z-index: 50;
 }

@@ -205,7 +205,7 @@ export function animate(section, chapter) {
     .from(text.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to({}, { duration: 200 })
     .to("#circle", { "--circle-radius": "0px", duration: 500 })
-    .to("#end", { autoAlpha: 0, duration: 50 });
+    .to("#end", { autoAlpha: 0, duration: 200 });
   });
 
   mm.add("(prefers-reduced-motion: reduce)", () => {
