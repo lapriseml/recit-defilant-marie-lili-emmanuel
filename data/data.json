@@ -359,5 +359,25 @@
         }
       ]
     }
+  },
+
+  {
+    "id": "outro",
+    "number": 7,
+    "bigTitle": "CRÉDITS",
+    "incharge": "Marie-Lili",
+    "text": [
+      {
+      "class": "crawl",
+      "content": "CRÉDITS<br><br>Programmation:<br>Marie-Lili Laprise<br>Programmation:<br>Emmanuel Ricard<br>Médias:<br>Deepai.org<br>Musique:<br>The Mandalorian by Ludwig Göransson"
+    }
+    ],
+    "content": {
+      "covers": [
+        {
+          "id": "stars-outro"
+        }
+      ]
+    }
   }
 ]

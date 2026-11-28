@@ -9,7 +9,7 @@ import * as ch07 from "./chapters/outro.js";
 import { createProgressBar } from "./progression.js";
 import { createNavigation } from "./navigation.js";
 
-const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06];
+const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06, ch07];
 
 async function loadChapters() {
   const response = await fetch('data/data.json');
@@ -29,7 +29,17 @@ function createChapter(chapter) {
     .join("");
 
   const texts = (chapter.text ?? [])
-    .map((text) => `<p>${text}</p>`)
+    .map((text) => {
+      if (typeof text === "string") {
+        return `<p>${text}</p>`;
+      }
+
+      return `
+        <div class="${text.class}">
+          <p>${text.content}</p>
+        </div>
+      `;
+    })
     .join("");
 
   const images = (chapter.content?.images ?? [])

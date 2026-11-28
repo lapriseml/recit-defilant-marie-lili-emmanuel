@@ -33,7 +33,7 @@ export function animate(section, chapter) {
     .to("#monster p:first-of-type", { autoAlpha: 0, duration: 30 })
     .from(text2.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .set(".din2 img", { xPercent: -33.333 })
-    .set(".grogu2 img", { xPercent: -50})
+    .set(".grogu2 img", { xPercent: -50 })
     .set(".monster2 img", { xPercent: -33.333 })
     .to({}, { duration: 50 })
     .to(".monster2", { rotation: 360, duration: 100 })

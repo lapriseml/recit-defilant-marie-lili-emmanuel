@@ -1,4 +1,4 @@
-/* Chapitre 7 : Marie-Lili
+/* Outro : Marie-Lili */
  
 export function animate(section, chapter) {
 
@@ -8,11 +8,7 @@ export function animate(section, chapter) {
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#outro", { autoAlpha: 0 });
-
-    const text = SplitText.create(".text", {
-      type: "lines",
-      mask: "lines",
-    });
+    const credits = document.querySelector("#outro p");
 
     gsap.timeline({
       scrollTrigger: {
@@ -24,14 +20,17 @@ export function animate(section, chapter) {
       },
     })
     .to("#outro", { autoAlpha: 1, duration: 30 })
-
-    .from(text.lines, {
-      yPercent: 100,
-      stagger: 0.2,
-      duration: 30,
+    .fromTo(credits,
+    {
+      y: window.innerHeight + credits.offsetHeight
+    },
+    {
+      y: -(window.innerHeight + credits.offsetHeight)*2,
+      z: -500,
+      duration: 500,
+      ease: "none"
     })
-    
-    .to({}, { duration: 50 })
+    .to(credits, { autoAlpha: 0, duration: 200 }, "-=200" )
     .to("#outro", { autoAlpha: 0, duration: 200 });
   });
 
@@ -45,6 +44,8 @@ export function animate(section, chapter) {
         scrub: 1,
       },
     })
-    // .set ....
+    .set("#outro", { perspective: "none" })
+    .set(".crawl", { top: "50%", xPercent: -50, yPercent: -50, rotateX: 0 })
+    .set("#outro p", { fontSize: "clamp(12px, 4vw, 50px)" });
   });
-}*/
+}

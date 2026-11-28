@@ -28,6 +28,7 @@ export function animate(section, chapter) {
     .to("#reunion", { autoAlpha: 1, duration: 30 })
     .to("#reunion h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#reunion h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
+    .from(text1.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to(".stormtrooper51, .stormtrooper52, .stormtrooper53, .stormtrooper54", { autoAlpha: 1, duration: 30 })
     .to(".grogu5", { autoAlpha: 1, duration: 30 }, "<" )
     .to(".din5", { autoAlpha: 1, duration: 30 }, "<" )
@@ -59,7 +60,6 @@ export function animate(section, chapter) {
     .set(".boba5 img", { xPercent: -60 })
     .set(".stormtrooper51 img, .stormtrooper52 img, .stormtrooper53 img, .stormtrooper54 img", { xPercent: -33.333 })
     .to({}, { duration: 50 })
-    .from(text1.lines, { yPercent: 100, stagger: 5, duration: 30 })
     .to(".stormtrooper51, .stormtrooper52, .stormtrooper53, .stormtrooper54", { rotation: 90, duration: 30 })
     .set(".din5 img", { xPercent: -40 })
     .set(".boba5 img", { xPercent: -40 })
@@ -75,9 +75,9 @@ export function animate(section, chapter) {
     .to(".heart53", { autoAlpha: 1, scale: 1, y: "-7vh", x: "1.5vw", duration: 30 })
     .to(".heart52", { autoAlpha: 1, scale: 1, y: "-4vh", x: "-1.5vw", duration: 30 }, "<5" )
     .to(".heart51", { autoAlpha: 1, scale: 1, y: "-10vh", x: "1vw", duration: 30 }, "<5" )
-    .to(".heart53", { autoAlpha: 0, scale: 0, duration: 30 },"-=10" )
-    .to(".heart52", { autoAlpha: 0, scale: 0, duration: 30 },"-=10" )
-    .to(".heart51", { autoAlpha: 0, scale: 0, duration: 30 },"-=15" )
+    .to(".heart53", { autoAlpha: 0, scale: 0, duration: 30 }, "-=10" )
+    .to(".heart52", { autoAlpha: 0, scale: 0, duration: 30 }, "-=10" )
+    .to(".heart51", { autoAlpha: 0, scale: 0, duration: 30 }, "-=15" )
     .to({}, { duration: 50 })
     .to("#reunion", { autoAlpha: 0, duration: 200 });
   });
