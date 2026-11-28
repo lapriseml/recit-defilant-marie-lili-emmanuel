@@ -9,18 +9,25 @@ Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référen
 Quelle a été ma principale difficulté et comment je l'ai surmontée? J'ai eu beaucoup de difficultés avec les images mais j'ai réussi à surmonter en payant deepai 
 Qu'est-ce que j'ai appris que je ne savais pas avant? Comment faire le git fetch et merge
 Quelle est ma prochaine étape concrète? Créer l'arborescence du récit
-Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et ensuite je crée tous les spritesheet dans figma moi-même
+Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et background et ensuite je crée tous les spritesheet dans figma moi-même
 
 ## 2
 Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.) J'ai créé l'arborescence du récit défilant
 Quelle a été ma principale difficulté et comment je l'ai surmontée? J'ai eu beaucoup de difficultés avec les différentes branches et pull requests mais j'ai réussi à surmonter avec de la persévérance et de l'entêtement
 Qu'est-ce que j'ai appris que je ne savais pas avant? Animer avec anim.js, comme j'avais appris gsap auparavant
 Quelle est ma prochaine étape concrète? Avancer les animations du récit défilant
-Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et ensuite je crée tous les spritesheet dans figma moi-même
+Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et background et ensuite je crée tous les spritesheet dans figma moi-même
 
 ## 3
 Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.) J'ai avancé énormément d'animations, crée le vue.js, commencé le SplitText
 Quelle a été ma principale difficulté et comment je l'ai surmontée? J'ai énormément de misère avec le SplitText et je n'ai toujours pas réussi à la surmonter
 Qu'est-ce que j'ai appris que je ne savais pas avant? Vue.js car je ne le comprenais clairement pas l'année passée 
 Quelle est ma prochaine étape concrète? Finir le SplitText
-Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et ensuite je crée tous les spritesheet dans figma moi-même
+Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et background et ensuite je crée tous les spritesheet dans figma moi-même
+
+## 4
+Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.) J'ai terminé le outro et finalement décidé de mettre du SplitText dans chacun des chapitres pour une identité visuelle plus cohérante. J'ai aussi complété la partie 2 json pour les chapitres et créé l'api et les boutons qui peuvent override mon api
+Quelle a été ma principale difficulté et comment je l'ai surmontée? J'ai eu beaucoup de difficulté avec mon fetch car je me suis fiée au json à la carte et donc j'étais mélangée quand je suis arrivée au createMedia, mais on m'a dit que c'était accepté quand même. J'ai eu aussi de la difficulé à faire mon outro pour que ce soit comme le opening crawl de Star Wars mais j'ai surmonté en mettant mon texte dans une nouvelle div qui elle a une perspective, ce qui fait que mon texte suit la perspective de ma div au lieu de rotationner sur lui-même
+Qu'est-ce que j'ai appris que je ne savais pas avant? Comment fetch un api externe dataviz
+Quelle est ma prochaine étape concrète? Voir si je veux rajouter quelque chose, les exigences de base ont sont déjà toutes respectées
+Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et background et ensuite je crée tous les spritesheet dans figma moi-même
