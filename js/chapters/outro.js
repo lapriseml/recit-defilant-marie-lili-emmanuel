@@ -31,7 +31,6 @@ export function animate(section, chapter) {
       ease: "none"
     })
     .to(credits, { autoAlpha: 0, duration: 200 }, "-=200" )
-    .to("#outro", { autoAlpha: 0, duration: 200 });
   });
 
   mm.add("(prefers-reduced-motion: reduce)", () => {

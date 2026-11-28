@@ -26,7 +26,7 @@ export function animate(section, chapter) {
     .to("#kidnapping h2", { autoAlpha: 1, scale: 1, duration: 30 })
     .to("#kidnapping h2", { autoAlpha: 0, scale: 0.5, duration: 30 })
     .from(text1.lines, { yPercent: 100, stagger: 5, duration: 30 })
-    .to(".din3", { autoAlpha: 1, duration: 30 }, "<" )
+    .to(".din3", { autoAlpha: 1, duration: 30 })
     .to(".grogu3", { autoAlpha: 1, duration: 30 }, "<" )
     .to({}, { duration: 50 })
     .to(".stormtrooper31, .stormtrooper32, .stormtrooper33, .stormtrooper34", { autoAlpha: 1 }, "<" )
