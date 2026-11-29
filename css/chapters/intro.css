@@ -14,7 +14,9 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 2rem;
+    perspective: 600px;
+    perspective-origin: 50% 0%;
+    overflow: hidden;
 }
 
 #stars-intro {
@@ -23,13 +25,44 @@
     z-index: 10;
 }
 
-#intro p {
+#intro > p:first-of-type {
     width: 75vw;
     position: absolute;
     text-align: left;
     font-family: Arial, "Helvetica Neue", sans-serif;
     color: #4BD5EE;
     font-size: clamp(16px, 5vw, 75px);
+    z-index: 100;
+}
+
+.crawl {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 500%;
+    transform: translateX(-50%) rotateX(75deg);
+    transform-origin: 50% 100%;
+}
+
+#intro .crawl-heading {
+    display: block;
+    text-align: center;
+}
+
+#intro .crawl-subtitle {
+    display: block;
+    text-align: center;
+    font-size: 1.5em;
+}
+
+#intro .crawl > p {
+    position: relative;
+    width: 100%;
+    text-align: justify;
+    font-family: Arial, "Helvetica Neue", sans-serif;
+    color: #FFD54E;
+    font-size: clamp(200px, 15vw, 600px);
+    line-height: 1.5;
     z-index: 100;
 }
 

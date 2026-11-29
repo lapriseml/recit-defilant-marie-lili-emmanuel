@@ -7,6 +7,13 @@
     "text": [
       "Il y a bien longtemps, dans une galaxie lointaine, très lointaine..."
     ],
+    "opening": [
+      {
+        "class": "crawl",
+        "content":
+          "<span class='crawl-heading'>Épisode X</span><br><span class='crawl-subtitle'>MANDALORIAN & GROGU</span><br>L'Empire galactique est tombé. Après des années de guerre, la Nouvelle République tente de rétablir la paix et de restaurer l'ordre dans une galaxie fragilisée par des décennies de conflits.<br><br>Mais aux confins de la galaxie, l'autorité du nouveau gouvernement demeure faible. Les anciens partisans de l'Empire refusent de renoncer à leur pouvoir, et les seigneurs de guerre profitent du chaos pour étendre leur influence.<br><br>Alors que la Nouvelle République s'efforce de consolider ses forces, de nouvelles menaces émergent aux limites des territoires connus. Dans cette galaxie encore tourmentée, la paix reste un espoir lointain..."
+      }
+    ],
     "content": {
       "covers": [
         {
@@ -367,10 +374,12 @@
     "bigTitle": "CRÉDITS",
     "incharge": "Marie-Lili",
     "text": [
-      {
-      "class": "crawl",
-      "content": "CRÉDITS<br><br>Programmation:<br>Marie-Lili Laprise<br>Programmation:<br>Emmanuel Ricard<br>Médias:<br>Deepai.org<br>Musique:<br>The Mandalorian by Ludwig Göransson"
-    }
+      "Programmation par<br><span class='credits'>MARIE-LILI LAPRISE</span> et <span class='credits'>EMMANUEL RICARD</span>",
+      "Dirigé par<br><span class='credits'>DAVE FILONI</span>",
+      "Écrit par<br><span class='credits'>JON FAVREAU</span>",
+      "Basé sur STAR WARS de<br><span class='credits'>GEORGE LUCAS</span>",
+      "Médias par<br><span class='credits'>DEEPAI.ORG</span>",
+      "Musique par<br><span class='credits'>Ludwig Göransson</span>"
     ],
     "content": {
       "covers": [

@@ -42,6 +42,14 @@ function createChapter(chapter) {
     })
     .join("");
 
+  const opening = (chapter.opening ?? [])
+    .map((text) => `
+      <div class="${text.class}">
+        <p>${text.content}</p>
+      </div>
+    `)
+    .join("");
+
   const images = (chapter.content?.images ?? [])
     .map((image) => `
       <div class="${image.class}">
@@ -64,6 +72,7 @@ function createChapter(chapter) {
       ${chapter.title ? `<h2>${chapter.title}</h2>` : ""}
       ${covers}
       ${texts}
+      ${opening}
       ${images}
       ${buttons}
     </section>
