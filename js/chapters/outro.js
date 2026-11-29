@@ -7,8 +7,8 @@ export function animate(section, chapter) {
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
-    gsap.set("#outro", { autoAlpha: 0 });
-    const credits = document.querySelector("#outro p");
+    gsap.set("#outro", { autoAlpha: 0 })
+    gsap.set("#outro p:nth-of-type(2), #outro p:nth-of-type(3), #outro p:nth-of-type(4), #outro p:nth-of-type(5), #outro p:last-of-type", { autoAlpha: 0 });
 
     gsap.timeline({
       scrollTrigger: {
@@ -20,19 +20,20 @@ export function animate(section, chapter) {
       },
     })
     .to("#outro", { autoAlpha: 1, duration: 30 })
-    .fromTo(credits,
-    {
-      y: window.innerHeight + credits.offsetHeight
-    },
-    {
-      y: -(window.innerHeight + credits.offsetHeight)*2,
-      z: -500,
-      duration: 500,
-      ease: "none"
-    })
-    .to(credits, { autoAlpha: 0, duration: 200 }, "-=200" )
+    .to({}, { duration: 200 })
+    .to("#outro p:first-of-type", { autoAlpha: 0, duration: 200 })
+    .to("#outro p:nth-of-type(2)", { autoAlpha: 1, duration: 200 })
+    .to("#outro p:nth-of-type(2)", { autoAlpha: 0, duration: 200 })
+    .to("#outro p:nth-of-type(3)", { autoAlpha: 1, duration: 200 })
+    .to("#outro p:nth-of-type(3)", { autoAlpha: 0, duration: 200 })
+    .to("#outro p:nth-of-type(4)", { autoAlpha: 1, duration: 200 })
+    .to("#outro p:nth-of-type(4)", { autoAlpha: 0, duration: 200 })
+    .to("#outro p:nth-of-type(5)", { autoAlpha: 1, duration: 200 })
+    .to("#outro p:nth-of-type(5)", { autoAlpha: 0, duration: 200 })
+    .to("#outro p:last-of-type", { autoAlpha: 1, duration: 200 })
+    .to("#outro p:last-of-type", { autoAlpha: 0, duration: 200 })
   });
-
+    
   mm.add("(prefers-reduced-motion: reduce)", () => {
     gsap.timeline({
       scrollTrigger: {
@@ -43,8 +44,11 @@ export function animate(section, chapter) {
         scrub: 1,
       },
     })
-    .set("#outro", { perspective: "none" })
-    .set(".crawl", { top: "50%", xPercent: -50, yPercent: -50, rotateX: 0 })
-    .set("#outro p", { fontSize: "clamp(12px, 4vw, 50px)" });
+    .set("#outro p:first-of-type", { y: "-35vh" })
+    .set("#outro p:nth-of-type(2)", { y: "-20vh" })
+    .set("#outro p:nth-of-type(3)", { y: "-5vh" })
+    .set("#outro p:nth-of-type(4)", { y: "10vh" })
+    .set("#outro p:nth-of-type(5)", { y: "25vh" })
+    .set("#outro p:last-of-type", { y: "40vh" });
   });
 }
