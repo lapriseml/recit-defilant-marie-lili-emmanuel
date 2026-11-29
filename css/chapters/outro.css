@@ -6,9 +6,6 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    perspective: 600px;
-    perspective-origin: 50% 0%;
-    overflow: hidden;
 }
 
 #stars-outro {
@@ -21,22 +18,18 @@
     display: none;
 }
 
-.crawl {
-    position: absolute;
-    top: 100%;
-    left: 50%;
-    width: 100%;
-    transform: translateX(-50%) rotateX(75deg);
-    transform-origin: 50% 100%;
+#outro .credits {
+    text-align: center;
+    font-size: 1.4em;
 }
 
 #outro p {
-    position: relative;
+    position: absolute;
     width: 100%;
     text-align: center;
     font-family: Arial, "Helvetica Neue", sans-serif;
-    color: #FFD54E;
-    font-size: clamp(24px, 8vw, 250px);
+    color: #4BD5EE;
+    font-size: clamp(20px, 3vw, 45px);
     line-height: 1.5;
     z-index: 100;
 }
