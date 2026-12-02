@@ -7,7 +7,7 @@ Certaines sections ont du mouvement sans défilement de souris, avec des déplac
 FigJam: *https://www.figma.com/board/RtwaDd8IguQ8HcUDjn0ONg/Sans-titre?node-id=0-1&t=8bxQquX5EAbtbXBs-1*
 
 
-##1
+## 1
 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
 
 J'ai avancé l'histoire, la nomenclature et le cahier de charges de github, pour être prêt à commencer le site.
@@ -29,7 +29,7 @@ Commencer une animation et la mise en page du site, de plus que la nomenclature 
 J'ai préparé le prompt, la façon dont je voulais que les personnages agissent et ressemble, et ça m'a apprit à comprendre comment un générateur d'image avec l'IA fonctionne.
 
 
-##2
+## 2
 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
 
 J'ai avancé la collecte de médias pour les chapitres, et avancé du code. la plupart des images sont faites, surtout pour les personnages principaux, il ne manque que quelques images de fonds, les ennemies et le coéquipier
@@ -51,7 +51,7 @@ concrétiser l'application de l'histoire dans un chapitre en code.
 J'ai préparé le prompt, la façon dont je voulais que les personnages agissent et ressemble, et ça m'a apprit à mieux formuler mes phrases pour mes prompts.
 
 
-##3
+## 3
 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
 
 J'ai avancé le code, comme les animations et transitions de mes chapitres, avec l'intégration des nouveaux mdéias nouvellement créés.
@@ -73,7 +73,7 @@ améliorer la lisibilité et la compatibilité avec mobile
 J'ai préparé le prompt, la façon dont je voulais que les personnages agissent et ressemble, et ça m'a apprit à mieux comprendre le fonctionnement d'un spritesheet.
 
 
-##4
+## 4
 1. Qu'est-ce que j'ai accompli depuis le dernier bloc? (Vous pouvez faire référence à vos commits.)
 
 J'ai avancé le code, pour que ce soit plus responsive, rajouté une animation de cercle se refermant comme outro, m'assurer de tout rajouter les éléments demandés et que ça fonctionne bien.
