@@ -31,7 +31,7 @@
     text-align: left;
     font-family: Arial, "Helvetica Neue", sans-serif;
     color: #4BD5EE;
-    font-size: clamp(16px, 5vw, 75px);
+    font-size: clamp(16px, 4.5vw, 75px);
     z-index: 100;
 }
 

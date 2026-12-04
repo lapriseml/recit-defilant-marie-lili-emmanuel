@@ -58,7 +58,7 @@ export function animate(section, chapter) {
       },
     })
     .set("#sos h2", { autoAlpha: 0 })
-    .set("#sos p:first-of-type", { y: "0vh" })
+    .set("#sos p:first-of-type", { y: "-3vh" })
     .set("#sos p:last-of-type", { y: "15vh" })
     .set(".din4", { x: "70vw" })
     .set(".din4 img", { xPercent: -25 })
