@@ -93,7 +93,7 @@ export function animate(section, chapter) {
       },
     })
     .set("#reunion h2", { autoAlpha: 0 })
-    .set("#reunion p:first-of-type", { y: "0vh" })
+    .set("#reunion p:first-of-type", { y: "-3vh" })
     .set("#reunion p:last-of-type", { y: "15vh" })
     .set(".din5", { x: "80vw", y: "20vh" })
     .set(".din5 img", { xPercent: -80 })

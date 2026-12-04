@@ -55,7 +55,7 @@ export function animate(section, chapter) {
       },
     })
     .set("#monster h2", { autoAlpha: 0 })
-    .set("#monster p:first-of-type", { y: "0vh" })
+    .set("#monster p:first-of-type", { y: "-3vh" })
     .set("#monster p:last-of-type", { y: "15vh" })
     .set(".din2", { scaleX: -1 })
     .set(".din2 img", { xPercent: -66.666 })

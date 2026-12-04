@@ -66,11 +66,10 @@ export function animate(section, chapter) {
       },
     })
     .set("#kidnapping h2", { autoAlpha: 0 })
-    .set("#kidnapping p:first-of-type", { y: "0vh" })
+    .set("#kidnapping p:first-of-type", { y: "-3vh" })
     .set("#kidnapping p:last-of-type", { y: "15vh" })
     .set(".din3 img", { xPercent: -75 })
-    .set(".grogu3", { x: "40vw", y: "-30vh" })
-    .set(".grogu3 img", { xPercent: -50 })
-    .set(".stormtrooper31, .stormtrooper32, .stormtrooper33, .stormtrooper34", { y: "-25vh" })
+    .set(".grogu3", { x: "40vw" })
+    .set(".grogu3 img", { xPercent: -50 });
   });
 }
