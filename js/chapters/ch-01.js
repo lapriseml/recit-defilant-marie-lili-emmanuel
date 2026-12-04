@@ -61,7 +61,7 @@ export function animate(section, chapter) {
       },
     })
     .set("#meeting h2", { autoAlpha: 0 })
-    .set("#meeting p:first-of-type", { y: "0vh" })
+    .set("#meeting p:first-of-type", { y: "-3vh" })
     .set("#meeting p:last-of-type", { x: "-100vw", y: "15vh" })
     .set(".ship1", { autoAlpha: 0 })
     .set(".din1", { x: "18vw" })
