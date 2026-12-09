@@ -184,6 +184,7 @@ export function animate(section, chapter) {
 
   const mm = gsap.matchMedia();
 
+  /* Animations */
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#end", { autoAlpha: 0 });
     gsap.set("#end h2", { autoAlpha: 0, scale: 1.5 });
@@ -208,6 +209,7 @@ export function animate(section, chapter) {
     .to("#end", { autoAlpha: 0, duration: 200 });
   });
 
+  /* Pas d'animations */
   mm.add("(prefers-reduced-motion: reduce)", () => {
     gsap.timeline({
       scrollTrigger: {
