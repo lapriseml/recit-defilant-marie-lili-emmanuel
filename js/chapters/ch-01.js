@@ -1,9 +1,10 @@
 /* Chapitre 1 : Marie-Lili */
- 
+
 export function animate(section, chapter) {
   
   const mm = gsap.matchMedia();
 
+  /* Animations */
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#meeting", { autoAlpha: 0 });
     gsap.set("#meeting h2", { autoAlpha: 0, scale: 1.5 });
@@ -50,6 +51,7 @@ export function animate(section, chapter) {
     .to("#meeting", { autoAlpha: 0, duration: 200 });
   });
 
+  /* Pas d'animations */
   mm.add("(prefers-reduced-motion: reduce)", () => {
     gsap.timeline({
       scrollTrigger: {

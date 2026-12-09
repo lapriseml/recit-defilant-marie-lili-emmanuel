@@ -6,6 +6,7 @@ export function animate(section, chapter) {
 
   const mm = gsap.matchMedia();
 
+  /* Animations */
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#outro", { autoAlpha: 0 })
     gsap.set("#outro p:nth-of-type(2), #outro p:nth-of-type(3), #outro p:nth-of-type(4), #outro p:nth-of-type(5), #outro p:last-of-type", { autoAlpha: 0 });
@@ -34,6 +35,7 @@ export function animate(section, chapter) {
     .to("#outro p:last-of-type", { autoAlpha: 0, duration: 200 })
   });
     
+  /* Pas d'animations */
   mm.add("(prefers-reduced-motion: reduce)", () => {
     gsap.timeline({
       scrollTrigger: {

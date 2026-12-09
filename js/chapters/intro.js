@@ -6,6 +6,7 @@ export function animate(section, chapter) {
 
   const mm = gsap.matchMedia();
 
+  /* Animations */
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.set("#intro > p:first-of-type", { autoAlpha: 0 });
     gsap.set("#intro h1", { autoAlpha: 0, scale: 1.5 });
@@ -49,6 +50,7 @@ export function animate(section, chapter) {
     .to("#intro", { autoAlpha: 0, duration: 200 }, "<" );
   });
 
+  /* Pas d'animations */
   mm.add("(prefers-reduced-motion: reduce)", () => {
     gsap.timeline({
       scrollTrigger: {
