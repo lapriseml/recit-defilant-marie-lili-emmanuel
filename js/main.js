@@ -28,6 +28,7 @@ function createChapter(chapter) {
     })
     .join("");
 
+  /* Création titres, textes, covers, images et boutons */
   const texts = (chapter.text ?? [])
     .map((text) => {
       if (typeof text === "string") {
