@@ -11,13 +11,16 @@ import { createNavigation } from "./navigation.js";
 
 const chapterModules = [ch00, ch01, ch02, ch03, ch04, ch05, ch06, ch07];
 
+// Charge le contenu de toutes les sections depuis le fichier JSON
 async function loadChapters() {
   const response = await fetch('data/data.json');
   const chapters = await response.json();
   return chapters;
 }
 
+// Transforme les données d'un chapitre en élément HTML
 function createChapter(chapter) {
+  // Création covers, titres, textes, images, boutons
   const covers = (chapter.content?.covers ?? [])
     .map((cover) => {
       const elements = (cover.elements ?? [])
@@ -28,7 +31,6 @@ function createChapter(chapter) {
     })
     .join("");
 
-  /* Création titres, textes, covers, images et boutons */
   const texts = (chapter.text ?? [])
     .map((text) => {
       if (typeof text === "string") {
@@ -80,6 +82,7 @@ function createChapter(chapter) {
   `;
 }
 
+// Initialisation au chargement de la page
 async function init() {
   const allChapters = await loadChapters();
 
@@ -96,6 +99,7 @@ async function init() {
     title: section.querySelector("h2, h1").textContent,
   }));
 
+  // Progression et navigation
   createProgressBar(chapters);
   createNavigation(chapters);
 
@@ -106,6 +110,7 @@ async function init() {
     chapterModules[index]?.animate(section);
   });
 
+  // Musique
   const musique = document.querySelector("#backgroundMusic");
 
   document.addEventListener("click", () => {
