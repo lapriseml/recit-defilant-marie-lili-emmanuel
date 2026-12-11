@@ -31,6 +31,7 @@ function createChapter(chapter) {
     })
     .join("");
 
+  // Transforme les textes du chapitre en paragraphes HTML
   const texts = (chapter.text ?? [])
     .map((text) => {
       if (typeof text === "string") {
@@ -45,6 +46,7 @@ function createChapter(chapter) {
     })
     .join("");
 
+  // Construit les textes d'ouverture propres à chaque chapitre
   const opening = (chapter.opening ?? [])
     .map((text) => `
       <div class="${text.class}">
@@ -53,6 +55,7 @@ function createChapter(chapter) {
     `)
     .join("");
 
+  // Crée les images et leurs descriptions alternatives
   const images = (chapter.content?.images ?? [])
     .map((image) => `
       <div class="${image.class}">
@@ -61,6 +64,7 @@ function createChapter(chapter) {
     `)
     .join("");
 
+  // Crée les boutons permettant de choisir un type de météo
   const buttons = (chapter.content?.buttons ?? [])
     .map((button) => `
       <button id="${button.id}" data-weather="${button.weather}">
@@ -86,14 +90,17 @@ function createChapter(chapter) {
 async function init() {
   const allChapters = await loadChapters();
 
+  // Insère tous les chapitres dans le conteneur principal
   const recit = document.querySelector('#recit');
   
   recit.innerHTML = allChapters
     .map(createChapter)
     .join("");
 
+  // Récupère les sections pour préparer la navigation et les animations
   const sections = document.querySelectorAll(".chapter");
  
+  // Associe chaque section à son identifiant et à son titre
   const chapters = Array.from(sections).map((section) => ({
     id: section.id,
     title: section.querySelector("h2, h1").textContent,
@@ -103,9 +110,11 @@ async function init() {
   createProgressBar(chapters);
   createNavigation(chapters);
 
+  // Active les plugins GSAP et attend le chargement des polices
   gsap.registerPlugin(ScrollTrigger, SplitText);
   await document.fonts.ready;
 
+  // Lance l'animation correspondant à chaque chapitre
   sections.forEach((section, index) => {
     chapterModules[index]?.animate(section);
   });
@@ -117,7 +126,9 @@ async function init() {
       musique.play();
   }, { once: true });
 
+  // Recalcule les positions des animations après construction de la page
   ScrollTrigger.refresh();
 }
 
+// Démarre l'initialisation dès que le script est chargé
 init();

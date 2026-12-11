@@ -347,6 +347,7 @@
     90% { transform: translateY(-50%) }
 }
 
+/* Anime la grenouille pendant le défilement entre 75 % et 95 % de la page */
 .frog6 {
     animation: loop 2s ease-in-out infinite;
     animation-timeline: scroll();
