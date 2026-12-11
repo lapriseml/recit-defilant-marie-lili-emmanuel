@@ -1,5 +1,6 @@
 /* Navigation : Emmanuel */
 
+// Crée l'application Vue qui gère le menu et la navigation entre les chapitres
 export function createNavigation(chapters) {
     Vue.createApp({
         data() {
@@ -12,6 +13,7 @@ export function createNavigation(chapters) {
         },
 
     methods: {
+        // Ferme le menu puis déplace la page jusqu'au chapitre dont l'identifiant est reçu
         goTo(id) {
             this.menuOpen = false;
             const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -20,6 +22,7 @@ export function createNavigation(chapters) {
             });
         },
 
+        // Met à jour la progression et le chapitre actif selon la position du défilement
         updateScroll() {
             const max = document.documentElement.scrollHeight - window.innerHeight;
             this.progress = max > 0 ? window.scrollY / max : 0;
@@ -33,6 +36,7 @@ export function createNavigation(chapters) {
         },
     },
 
+        // Écoute le défilement dès que l'application Vue est montée
         mounted() {
             window.addEventListener("scroll", this.updateScroll, {
                 passive: true,

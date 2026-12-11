@@ -162,10 +162,12 @@ function weatherButtons(section) {
 
 /* Chapitre 6 : Emmanuel */
 
+// Configure les effets météo et les animations de la conclusion du récit
 export function animate(section, chapter) {
 
   const circle = section.querySelector("#circle");
 
+  // Place le cercle au centre de la grenouille visible
   function positionCircle() {
     const frog = section.querySelector(".frog6:not([hidden])");
     const sectionRect = section.getBoundingClientRect();
@@ -182,15 +184,18 @@ export function animate(section, chapter) {
   observeOnce(section, (el) => showWeather(el));
   weatherButtons(section);
 
+  // Adapte les animations aux préférences de mouvement de l'utilisateur
   const mm = gsap.matchMedia();
 
   /* Animations */
   mm.add("(prefers-reduced-motion: no-preference)", () => {
+    // Prépare l'écran de fin et découpe son texte en lignes animables
     gsap.set("#end", { autoAlpha: 0 });
     gsap.set("#end h2", { autoAlpha: 0, scale: 1.5 });
     gsap.set("#circle", { "--circle-radius": "200vmax" });
     const text = SplitText.create("#end p", { type: "lines", mask: "lines" });
 
+    // Synchronise l'apparition de l'écran final et la fermeture du cercle au défilement
     gsap.timeline({
       scrollTrigger: {
         trigger: "#end",
@@ -211,6 +216,7 @@ export function animate(section, chapter) {
 
   /* Pas d'animations */
   mm.add("(prefers-reduced-motion: reduce)", () => {
+    // Présente l'écran final avec des effets simplifiés
     gsap.timeline({
       scrollTrigger: {
         trigger: "#end",
