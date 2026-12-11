@@ -93,3 +93,9 @@ Corriger des problèmes s'il y en a et des corrections demandés par la professe
 5. Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris?
 
 Je n'ai pas utilisé l'IA pour ce bloc.
+
+## QA croisée (QA que j'ai fait du récit d'une autre équipe)
+
+- Dépôt testé (Dépot GitHub du récit de l'autre équipe) : https://github.com/t1ctac19/recit-defilant-lucas-yasser
+- Récit testé (Site web live du récit de l'autre équipe) : https://t1ctac19.github.io/recit-defilant-lucas-yasser/
+- Mon rapport de tests croisés : https://github.com/t1ctac19/recit-defilant-lucas-yasser/issues/64
