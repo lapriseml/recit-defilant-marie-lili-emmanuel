@@ -11,9 +11,11 @@ export function observeOnce(element, callback, margin = "3000px") {
   observer.observe(element);
 }
 
+// Prévisions météo actuelles pour Montréal
 const API = "https://api.open-meteo.com/v1/forecast?latitude=45.5017&longitude=-73.5673&current=rain,snowfall,weather_code&timezone=America/Toronto";
 
 let weatherAnimations;
+// Évite de recharger plusieurs fois la configuration des particules pour une même météo
 const loadedParticles = new Set();
 const weatherParticleIds = new Set(["dust", "rain", "snow"]);
 let activeParticleId;
@@ -21,6 +23,7 @@ let activeParticleId;
 function activateWeatherParticles(id) {
   activeParticleId = id;
 
+  // Arrête le rendu des autres effets météo et relance celui qui correspond au temps choisi
   for (const instance of window.pJSDom ?? []) {
     const pJS = instance.pJS;
     const containerId = pJS.canvas.el.parentElement.id;
@@ -38,6 +41,7 @@ function activateWeatherParticles(id) {
 function loadParticlesOnce(id, configPath) {
   activateWeatherParticles(id);
 
+  // La configuration est chargée une seule fois
   if (loadedParticles.has(id)) return;
   loadedParticles.add(id);
 
@@ -47,6 +51,7 @@ function loadParticlesOnce(id, configPath) {
 }
 
 function changeWeather(section, weather) {
+  // Remplace les animations précédentes pour que l'affichage reflète la météo active
   if (weatherAnimations) weatherAnimations.revert();
   weatherAnimations = gsap.matchMedia();
 
@@ -61,6 +66,7 @@ function changeWeather(section, weather) {
   snowWeather.forEach(element => element.hidden = true);
   rainWeather.forEach(element => element.hidden = true);
 
+  // Soleil 
   if (weather === "sun") {
     sunWeather.forEach(element => element.hidden = false);
     loadParticlesOnce("dust", "data/dust-config.json");
@@ -80,10 +86,12 @@ function changeWeather(section, weather) {
     });
   }
 
+  // Pluie
   if (weather === "rain") {
     rainWeather.forEach(element => element.hidden = false);
     section.classList.add("raining");
     loadParticlesOnce("rain", "data/rain-config.json");
+    // Réserve les éclairs et les pulsations aux préférences sans réduction de mouvement.
     weatherAnimations.add("(prefers-reduced-motion: no-preference)", () => {
       const lightning = section.querySelector("#lightning");
       if (lightning) {
@@ -109,10 +117,12 @@ function changeWeather(section, weather) {
     });
   }
 
+  // Neige
   if (weather === "snow") {
     snowWeather.forEach(element => element.hidden = false);
     section.style.backgroundImage = "url('./assets/images/ch-06/fin-snow.webp')";
     loadParticlesOnce("snow", "data/snow-config.json");
+    // Le bouton neige pulse seulement lorsque les animations sont autorisées.
     weatherAnimations.add("(prefers-reduced-motion: no-preference)", () => {
       const btnSnow = section.querySelector("#btn-snow");
       if (btnSnow) {
@@ -127,6 +137,7 @@ function changeWeather(section, weather) {
 async function showWeather(section) {
   let weather;
   try {
+    // Récupère les précipitations et le code météo courant pour sélectionner le thème
     const response = await fetch(API);
     const data = await response.json();
     console.log("API data:", data); //pour tester
@@ -142,6 +153,7 @@ async function showWeather(section) {
     }
   } catch (error) {
     console.error(error);
+    // En cas d'erreur, par défaut la météo sera soleil
     weather = "sun";
   }
   changeWeather(section, weather);
@@ -162,7 +174,6 @@ function weatherButtons(section) {
 
 /* Chapitre 6 : Emmanuel */
 
-// Configure les effets météo et les animations de la conclusion du récit
 export function animate(section, chapter) {
 
   const circle = section.querySelector("#circle");
@@ -181,21 +192,19 @@ export function animate(section, chapter) {
   positionCircle();
   window.addEventListener("resize", positionCircle);
   
+  // Lance la requête météo à l'entrée du chapitre, une seule fois.
   observeOnce(section, (el) => showWeather(el));
   weatherButtons(section);
 
-  // Adapte les animations aux préférences de mouvement de l'utilisateur
   const mm = gsap.matchMedia();
 
   /* Animations */
   mm.add("(prefers-reduced-motion: no-preference)", () => {
-    // Prépare l'écran de fin et découpe son texte en lignes animables
     gsap.set("#end", { autoAlpha: 0 });
     gsap.set("#end h2", { autoAlpha: 0, scale: 1.5 });
     gsap.set("#circle", { "--circle-radius": "200vmax" });
     const text = SplitText.create("#end p", { type: "lines", mask: "lines" });
 
-    // Synchronise l'apparition de l'écran final et la fermeture du cercle au défilement
     gsap.timeline({
       scrollTrigger: {
         trigger: "#end",
@@ -216,7 +225,6 @@ export function animate(section, chapter) {
 
   /* Pas d'animations */
   mm.add("(prefers-reduced-motion: reduce)", () => {
-    // Présente l'écran final avec des effets simplifiés
     gsap.timeline({
       scrollTrigger: {
         trigger: "#end",
