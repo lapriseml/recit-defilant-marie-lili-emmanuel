@@ -44,6 +44,12 @@
     transform-origin: 50% 100%;
 }
 
+@media (max-width: 440px) {
+    .crawl {
+        width: 900%;
+    }
+}
+
 #intro .crawl-heading {
     display: block;
     text-align: center;
