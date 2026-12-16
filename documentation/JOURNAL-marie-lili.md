@@ -31,3 +31,13 @@ Quelle a été ma principale difficulté et comment je l'ai surmontée? J'ai eu 
 Qu'est-ce que j'ai appris que je ne savais pas avant? Comment fetch un api externe dataviz
 Quelle est ma prochaine étape concrète? Voir si je veux rajouter quelque chose, les exigences de base ont sont déjà toutes respectées
 Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé moi-même, et qu'est-ce que ça m'a appris? Je lui demande de faire mes personnages et background et ensuite je crée tous les spritesheet dans figma moi-même
+
+## Bilan final
+1. Mon plus grand défi dans ce projet, et comment je l'ai surmonté.
+Mon plus grand défi a été de travailler ma patience, sans copilot, écrire le code au complet a été très long. J'ai surmonté ce défi grâce à mon amour pour la programmation, même si cela a été long, j'aime beaucoup programmer donc c'est beaucoup moins pire que pour d'autres.
+2. Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code) et pourquoi.
+Ma plus grande fierté est l'API et les animations qui viennent avec, je trouve cela visuellement très joli et j'aime beaucoup la touche des habits qui changent selon la météo également.
+3. Notre collaboration : une chose qui a bien fonctionné en équipe et une chose que je ferais autrement.
+La communication a bien fonctionné. Si je devais refaire un site récit défilant du même style, je préfèrerais le faire seule qu'en équipe.
+4. Ce que j'ai appris dans ce projet et que je vais réutiliser.
+Probablement l'API dataviz.

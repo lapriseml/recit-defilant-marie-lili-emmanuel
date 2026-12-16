@@ -12,7 +12,7 @@
 
 **Notre identité visuelle** : Les couleurs et typographies sont celles de Star Wars pour respecter l'identité de l'univers de Star Wars et les images sont générées dans un style "children book" pour respecter l'identité du conte pour enfants.
 
-**Notre moment surprenant** : L'intro et l'outro sont comme ceux de Star Wars 
+**Notre moment surprenant** : Le changement de météo dans le chapitre 6 avec API
 
 ## 2. Le storyboard
 
