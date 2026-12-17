@@ -34,7 +34,7 @@ Si j'ai utilisé l'IA comme source pour un média : qu'est-ce que j'ai préparé
 
 ## Bilan final
 1. Mon plus grand défi dans ce projet, et comment je l'ai surmonté.
-Mon plus grand défi a été de travailler ma patience, sans copilot, écrire le code au complet a été très long. J'ai surmonté ce défi grâce à mon amour pour la programmation, même si cela a été long, j'aime beaucoup programmer donc c'est beaucoup moins pire que pour d'autres.
+Mon plus grand défi a été la création des images avec DeepAI, cela a été extrêmement long et créer les spritesheet aussi. On a eu aussi plusieurs conflits de merge dans github avec les différentes branches, j'ai du supprimer certaines branches et recommencer. J'ai réussi à régler les conflits survenus par la suite grâce à copilot.
 2. Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code) et pourquoi.
 Ma plus grande fierté est l'API et les animations qui viennent avec, je trouve cela visuellement très joli et j'aime beaucoup la touche des habits qui changent selon la météo également.
 3. Notre collaboration : une chose qui a bien fonctionné en équipe et une chose que je ferais autrement.
