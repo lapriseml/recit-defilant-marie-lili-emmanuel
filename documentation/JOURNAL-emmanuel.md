@@ -99,3 +99,13 @@ Je n'ai pas utilisé l'IA pour ce bloc.
 - Dépôt testé (Dépot GitHub du récit de l'autre équipe) : https://github.com/t1ctac19/recit-defilant-lucas-yasser
 - Récit testé (Site web live du récit de l'autre équipe) : https://t1ctac19.github.io/recit-defilant-lucas-yasser/
 - Mon rapport de tests croisés : https://github.com/t1ctac19/recit-defilant-lucas-yasser/issues/64
+
+## Bilan final
+1. Mon plus grand défi dans ce projet, et comment je l'ai surmonté.
+Mon plus grand défi a été de comprendre comment utiliser le code, apprendre à le manipuler, surtout que le code n'est pas ma tasse de thé donc c'était éprouvant pour moi.
+2. Ma plus grande fierté personnelle (un chapitre, une animation, un bout de code) et pourquoi.
+Ma plus grande fierté personnelle est d'avoir compris le code, en ayant réussi à construire des animations et un site fonctionnel, amusant et divertissant J'ai aussi beaucoup aimé le chapitre 2, avec l'ennemi qui fait une rotation lorsque Grogu l'attaque, ça rendait le tout bien immersif..
+3. Notre collaboration : une chose qui a bien fonctionné en équipe et une chose que je ferais autrement.
+Nous avions la même vision des choses, ce qui faisait avancer le récit grandement et sans grand problèmes. Je changerais le fait de devoir travailler sur deux branches, car ça rendait le tout plus compliqué à travailler en équipe.
+4. Ce que j'ai appris dans ce projet et que je vais réutiliser.
+La gestion des données avec Json, qui peut être pratique pour plusieurs scénarios dans la vie courrante en créant d'autres sites.
